@@ -1,12 +1,12 @@
 {
  "date": "2026-11-28",
  "timezone": "Asia/Seoul",
- "exported_at": "2026-11-28T02:01:28+00:00",
+ "exported_at": "2026-11-29T04:31:10+00:00",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org) — each value keeps its own source (url / source_url)",
  "counts": {
-  "updates": 396,
+  "updates": 388,
   "new_planets": 139,
-  "bulk_added": 26225
+  "bulk_added": 27403
  },
  "updates": [
   {
@@ -129,8 +129,7 @@
     },
     {
      "name": "경기도",
-     "id": "471e81e8-a77b-4a26-8bb2-d7ac246ee8b9",
-     "auto": true
+     "id": null
     }
    ],
    "featuring": [
@@ -595,7 +594,7 @@
    "parent": [
     {
      "id": "2cada87a-30c7-45a6-b4dc-0aeb15f23d92",
-     "category": "작품",
+     "category": "인물",
      "name": "Hatsune Miku"
     }
    ],
@@ -750,7 +749,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "Rei Sawamura",
+     "name": "사와무라 레이",
      "id": "81354088-79f5-4850-8389-1a99300e4ad1"
     },
     {
@@ -774,82 +773,6 @@
     ]
    },
    "url": "https://news.yahoo.co.jp/articles/80ee74e387112b490ae6e335ba3fdbcd13fe010d?source=rss",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
-   "id": "f9d1e0c8-6a79-4596-a4ed-5951fd38e3b8",
-   "title": "CBS 「엔비디아 칩 대량 구매 실리콘밸리 업체 2곳, 실소유는 중국」",
-   "type": "경과",
-   "date": "2026-11-26",
-   "parent": [
-    {
-     "id": "016de458-5e8d-421c-8654-0e9023f4b206",
-     "category": "단체",
-     "name": "Nvidia"
-    }
-   ],
-   "summary": "엔비디아 선호 파트너 리클라우드AI와 엘리트 파트너 에이브리스가 중국 기업 소유로 드러남",
-   "why": null,
-   "how": "리클라우드AI는 선전 위싱 인포테크 자회사로 설립 10주 만에 파트너 자격, B300 서버 300대를 대만 위스키 수입업체에 임대. 에이브리스는 제재 대상 인스퍼 자회사로 30억 달러 서버를 메가스피드 등에 수출",
-   "content": null,
-   "places": [
-    {
-     "name": "새너제이",
-     "id": null
-    },
-    {
-     "name": "China",
-     "id": "49386dfc-092b-4a70-ae69-e361d1116300",
-     "auto": true
-    }
-   ],
-   "featuring": [
-    {
-     "name": "앨리스 황",
-     "id": null
-    },
-    {
-     "name": "Jensen Huang",
-     "id": "8505e922-0921-452c-8ce2-25c88f761d81"
-    }
-   ],
-   "other_fields": {
-    "prev_record": "b1b67b6b-584f-427e-b16b-a5f850aea6fa",
-    "prev_auto": "함께 ['앨리스 황'] · 단어 ['기업', '엔비디아', '중국']",
-    "sources": [
-     "https://www.yna.co.kr/view/AKR20261127004500091",
-     "https://www.joongang.co.kr/article/25482512",
-     "https://www.joongang.co.kr/article/25482617"
-    ],
-    "orgs": [
-     {
-      "name": "C4ADS",
-      "id": null
-     },
-     {
-      "name": "리클라우드AI",
-      "id": null
-     },
-     {
-      "name": "에이브리스",
-      "id": null
-     },
-     {
-      "name": "인스퍼",
-      "id": null
-     },
-     {
-      "name": "메가스피드",
-      "id": null
-     },
-     {
-      "name": "CBS",
-      "id": "f2de7b99-cbba-4c5f-9def-61bd207952bf"
-     }
-    ]
-   },
-   "url": "https://www.yna.co.kr/view/AKR20261127004500091",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -985,6 +908,44 @@
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
   {
+   "id": "f7f48ac4-6496-4393-b7d5-441654061e4a",
+   "title": "FIN.K.L 「화이트」 리메이크 스페셜 앨범 비디오 티저",
+   "type": "기타",
+   "date": "2026-11-27",
+   "parent": [
+    {
+     "id": "d61a7336-88de-4fdb-a58f-3e41c3fae2d5",
+     "category": "단체",
+     "name": "온앤오프"
+    }
+   ],
+   "summary": "27일 0시 트리 앞 파티 분위기의 비디오 티저로 리메이크 시즌송 일부를 들려줌",
+   "why": null,
+   "how": "1월 9~10일 서울 KBS아레나 단독 콘서트로 새해를 엶",
+   "content": null,
+   "places": [
+    {
+     "name": "KBS 아레나",
+     "id": "48fa9dd0-d222-4159-9e48-58af0a11e879"
+    }
+   ],
+   "featuring": [
+    {
+     "name": "FIN.K.L",
+     "id": "3af0a682-3696-46df-b9b4-1ba55b2a7b1a"
+    }
+   ],
+   "other_fields": {
+    "sources": [
+     "https://www.chosun.com/entertainments/music/2026/11/27/MRTDGNBWGYYGMNLDGZTGMZTEGQ/"
+    ],
+    "prev_record": "896ca32e-46f8-4f03-a577-93a8cd28d589"
+   },
+   "url": "https://www.chosun.com/entertainments/music/2026/11/27/MRTDGNBWGYYGMNLDGZTGMZTEGQ/",
+   "source": "뉴스",
+   "added_at": "2026-11-28T01:51:25.208825+00:00"
+  },
+  {
    "id": "9205b58f-5e4a-4bda-8a13-4dac5ae11b74",
    "title": "FT아일랜드, 2027년 1월 아시아 콘서트 「FTSODE」",
    "type": "콘서트",
@@ -1052,9 +1013,49 @@
    "other_fields": {
     "sources": [
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724732"
-    ]
+    ],
+    "related_coverage": "2026-11-28 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725139\n2026-11-28 · 연합뉴스 · https://www.yna.co.kr/view/AKR20261128028800017\n2026-11-28 · 연합뉴스 · https://www.yna.co.kr/view/AKR20261128025100001\n2026-11-28 · 연합뉴스 · https://www.yna.co.kr/view/AKR20261128025700001\n2026-11-28 · YTN · https://www.ytn.co.kr/_ln/0101_202611282229158845"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724732",
+   "source": "뉴스",
+   "added_at": "2026-11-28T01:51:25.208825+00:00"
+  },
+  {
+   "id": "4286e49e-85d3-4c3c-addc-355fe72ca55c",
+   "title": "ILLIT 모카, 활동 중단 5개월 만에 복귀 알림",
+   "type": "활동 중단·복귀",
+   "date": "2026-11-27",
+   "parent": [
+    {
+     "id": "a464cf7f-465c-472e-99d0-02101698fc4a",
+     "category": "인물",
+     "name": "모카"
+    }
+   ],
+   "summary": "위버스에 「기다려준 글릿 덕분에 다시 인사드린다」는 글을 올려 활동 재개를 직접 알림",
+   "why": "4월 건강 문제로 잠정 중단했다가 5월 말 일부 음악방송에 섰으나 불안 증세로 6월 다시 중단",
+   "how": "빌리프랩은 꾸준한 치료로 회복이 긍정적이라 팬 소통부터 재개하며 구체 활동은 건강을 보고 정한다고 밝힘. 그동안 ILLIT은 윤아 · 민주 · 원희 · 이로하 4인 체제",
+   "content": null,
+   "places": [],
+   "featuring": [
+    {
+     "name": "ILLIT",
+     "id": "d3d08386-5a28-4a4d-96a1-644a41658282"
+    }
+   ],
+   "other_fields": {
+    "sources": [
+     "https://www.yna.co.kr/view/AKR20261127147300005",
+     "https://www.chosun.com/entertainments/broadcast/2026/11/27/MQZTOM3FGE2TCMZRMJSTEYLGME/"
+    ],
+    "orgs": [
+     {
+      "name": "빌리프랩",
+      "id": "8c39d89c-5297-47ea-96d7-073157b36270"
+     }
+    ]
+   },
+   "url": "https://www.yna.co.kr/view/AKR20261127147300005",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -1537,6 +1538,39 @@
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
   {
+   "id": "20a2fa19-e794-4b96-b99d-9e5120068d3f",
+   "title": "The Killers 데이브 큐닝, 뇌졸중 이겨 냈다고 밝힘",
+   "type": "뉴스",
+   "date": "2026-11-26",
+   "parent": [
+    {
+     "id": "6e1ed2fd-85bd-4444-9281-e31fc434e908",
+     "category": "인물",
+     "name": "Dave Keuning"
+    }
+   ],
+   "summary": "The Killers 기타리스트가 2주 전 큰 뇌졸중으로 수술을 받았고 의사가 생존 확률을 40%로 봤다고 인스타그램에 씀",
+   "why": "뇌혈전이 오른쪽 뇌의 피를 막음",
+   "how": "병원 도착 때 한쪽 눈이 안 보이고 왼쪽 몸이 마비됐으나 회복. 수술 뒤 기타부터 쳐 봤고 예전처럼 친다고 함. 아내 · 밴드 동료에게 감사",
+   "content": null,
+   "places": [],
+   "featuring": [
+    {
+     "name": "The Killers",
+     "id": "e0728cdc-3a86-4e1a-9533-cb629848c3ff"
+    }
+   ],
+   "other_fields": {
+    "sources": [
+     "https://www.nme.com/news/music/the-killers-dave-keuning-speaks-out-after-surviving-a-life-threatening-stroke-3977135",
+     "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/"
+    ]
+   },
+   "url": "https://www.nme.com/news/music/the-killers-dave-keuning-speaks-out-after-surviving-a-life-threatening-stroke-3977135",
+   "source": "뉴스",
+   "added_at": "2026-11-28T01:51:25.208825+00:00"
+  },
+  {
    "id": "4ef78734-4f04-4da7-b13a-cc3fa48894a4",
    "title": "V9! 삼성라이온즈 한국시리즈 우승 카퍼레이드",
    "type": "행사",
@@ -1616,7 +1650,7 @@
   },
   {
    "id": "0793e0f3-9e07-42f1-ae07-029339241412",
-   "title": "「1박 2일」 강화도 「어른 방학」 1편, 리센느 깜짝 등장",
+   "title": "「1박 2일」 강화도 「어른 방학」 1편, RESCENE 깜짝 등장",
    "type": "회차",
    "date": "2026-11-29",
    "parent": [
@@ -1626,9 +1660,9 @@
      "name": "1박 2일"
     }
    ],
-   "summary": "29일 방송에서 KBS 별관 오프닝 촬영장에 「뮤직뱅크」 사전 녹화를 마친 리센느가 찾아옴",
+   "summary": "29일 방송에서 KBS 별관 오프닝 촬영장에 「뮤직뱅크」 사전 녹화를 마친 RESCENE가 찾아옴",
    "why": null,
-   "how": "딘딘은 리센느를 보자 멤버들 뒤로 숨음. 멤버들은 인천 강화군으로 2027년 트렌드 「언어덜팅」 여행을 떠남",
+   "how": "딘딘은 RESCENE를 보자 멤버들 뒤로 숨음. 멤버들은 인천 강화군으로 2027년 트렌드 「언어덜팅」 여행을 떠남",
    "content": null,
    "places": [
     {
@@ -1638,7 +1672,7 @@
    ],
    "featuring": [
     {
-     "name": "리센느 RESCENE",
+     "name": "RESCENE",
      "id": "24fd11b0-5180-470f-816a-f56bddacc5ce"
     },
     {
@@ -1655,7 +1689,8 @@
       "name": "KBS",
       "id": "2935a9ed-d83f-4d69-9598-2c17999ccb84"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-29 · www.chosun.com · https://www.chosun.com/entertainments/broadcast/2026/11/28/GJTDEODDGE3TOOBSMUYDEYRRGY/"
    },
    "url": "https://www.chosun.com/entertainments/broadcast/2026/11/27/G5QWIOJTG4ZDQYJTGYYWKOJUGI/",
    "source": "뉴스",
@@ -1836,7 +1871,7 @@
   },
   {
    "id": "46bc75b2-578b-459b-b4c6-8cc1d5188965",
-   "title": "「Dune: Part Three」 새 티저, 로버트 패틴슨 스키테일 목소리 화제",
+   "title": "「Dune: Part Three」 새 티저, 로버트 패틴슨의 악역 스키테일 목소리 첫 공개",
    "type": "뉴스",
    "date": "2026-11-27",
    "parent": [
@@ -1853,14 +1888,15 @@
    "places": [],
    "featuring": [
     {
-     "name": "Robert Pattinson",
+     "name": "로버트 패틴슨",
      "id": "47df9ac6-47e3-4394-96db-cbf6f56eefac"
     }
    ],
    "other_fields": {
     "sources": [
      "https://www.nme.com/news/film/robert-pattinson-dune-part-3-voice-viral-scytale-3977096"
-    ]
+    ],
+    "prev_record": "985b2a80-e843-402f-929c-f8c3c032d0de"
    },
    "url": "https://www.nme.com/news/film/robert-pattinson-dune-part-3-voice-viral-scytale-3977096",
    "source": "뉴스",
@@ -1979,7 +2015,7 @@
    ],
    "summary": "「Grand Theft Auto VI: The Album」이 ARIA 앨범 차트 1위에 오름",
    "why": null,
-   "how": "34곡. 대표곡 「Flower In A Hurricane」(저스티스 · 테임 임팔라 · SZA · 킹 기저드)은 싱글 차트 17위→5위, 영국 싱글 차트는 3위",
+   "how": "34곡. 대표곡 「Flower In A Hurricane」(Justice · Tame Impala · 시저 · 킹 기저드)은 싱글 차트 17위→5위, 영국 싱글 차트는 3위",
    "content": null,
    "places": [],
    "featuring": [
@@ -1992,7 +2028,7 @@
      "id": "3ab4702b-56fb-4147-b8a1-be0009d978be"
     },
     {
-     "name": "SZA",
+     "name": "시저",
      "id": "c6339b52-6db3-4a0f-b11e-fa1775689f0e"
     }
    ],
@@ -2009,7 +2045,7 @@
   },
   {
    "id": "c83fe08b-229e-45e5-b26b-34c9ec28f9ca",
-   "title": "「Hexed」 일본판 이미지송에 래퍼 LANA 「Like a Flower」",
+   "title": "「Hexed」 일본판 이미지송에 래퍼 라나 「Like a Flower」",
    "type": "뉴스",
    "date": "2026-11-27",
    "parent": [
@@ -2019,14 +2055,14 @@
      "name": "Hexed"
     }
    ],
-   "summary": "12월 4일 일본 개봉하는 디즈니 애니메이션 「ビリーと魔法のはじまり」 이미지송으로 LANA의 곡이 정해짐",
+   "summary": "12월 4일 일본 개봉하는 디즈니 애니메이션 「ビリーと魔法のはじまり」 이미지송으로 라나의 곡이 정해짐",
    "why": "자기다움을 힘으로 바꾸는 주인공 이야기가 곡 내용과 겹쳐서",
    "how": "곡을 쓴 스페셜 PV도 공개. 일본어 더빙은 하타 메이(빌리) · 이쿠타 도마(고양이 비프)",
    "content": null,
    "places": [],
    "featuring": [
     {
-     "name": "LANA",
+     "name": "라나",
      "id": "224d9438-e594-4e1b-9590-ffede81dfb0e"
     }
    ],
@@ -2067,7 +2103,8 @@
       "name": "Team Cherry",
       "id": "308a603c-db26-4e0d-bd36-f1010a50e483"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-27 · Eurogamer · https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame"
    },
    "url": "https://www.ign.com/articles/excitement-builds-for-hollow-knight-silksong-news-ahead-of-cherry-time-special-presentation",
    "source": "뉴스",
@@ -2315,42 +2352,10 @@
    "other_fields": {
     "sources": [
      "https://news.yahoo.co.jp/articles/8b8952a2f0b7fe1933e6fc578144cb814517a6a9?source=rss"
-    ]
+    ],
+    "prev_record": "e409b119-2cf4-4518-8684-2f678a90b7c2"
    },
    "url": "https://news.yahoo.co.jp/articles/8b8952a2f0b7fe1933e6fc578144cb814517a6a9?source=rss",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
-   "id": "c2a6cd33-5773-4897-af6f-53569b338331",
-   "title": "「Sunrise on the Reaping」 추수감사절 전날 1,500만 달러로 1위",
-   "type": "흥행 기록",
-   "date": "2026-11-25",
-   "parent": [
-    {
-     "id": "3de26a28-8764-4606-a247-d10f70076b83",
-     "category": "작품",
-     "name": "The Hunger Games: Sunrise on the Reaping"
-    }
-   ],
-   "summary": "지난 주말 개봉한 「헝거 게임」 프리퀄이 수요일 하루 1,500만 달러로 새 개봉작들을 앞섬",
-   "why": "입소문",
-   "how": "닷새 연휴 8,500만 달러 예상, 그러면 북미 누적 2억 3,300만 달러. 같은 날 개봉한 디즈니 「Hexed」 760만, 유니버설 「Focker In-Law」 530만 달러",
-   "content": null,
-   "places": [],
-   "featuring": [],
-   "other_fields": {
-    "sources": [
-     "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-leads-thanksgiving-eve-focker-in-law-opening-day-1236958999/"
-    ],
-    "orgs": [
-     {
-      "name": "Lionsgate",
-      "id": "63b90ae3-67ad-41fd-a4f6-3183980d4550"
-     }
-    ]
-   },
-   "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-leads-thanksgiving-eve-focker-in-law-opening-day-1236958999/",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -2465,11 +2470,11 @@
    "places": [],
    "featuring": [
     {
-     "name": "Ikoi Hayase",
+     "name": "하야세 이코이",
      "id": "d7f688e1-333d-4f42-be10-9ccba7126600"
     },
     {
-     "name": "Hiyori Sakurada",
+     "name": "사쿠라다 히요리",
      "id": "70e5f692-5306-4eb8-a5f3-6a317b1d6ad9"
     }
    ],
@@ -2574,7 +2579,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "Mei Nagano",
+     "name": "나가노 메이",
      "id": "de752205-925e-4b4c-b8de-ebf2f727832f"
     }
    ],
@@ -2612,7 +2617,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "Sho Sakurai",
+     "name": "사쿠라이 쇼",
      "id": "5fce7a83-efeb-46e8-aadd-8f4c47f27d64"
     },
     {
@@ -2620,7 +2625,7 @@
      "id": "828c9e14-c56e-4e35-97d0-63b0c51f77b3"
     },
     {
-     "name": "아일릿",
+     "name": "ILLIT",
      "id": "d3d08386-5a28-4a4d-96a1-644a41658282"
     }
    ],
@@ -2638,7 +2643,8 @@
       "name": "Nippon Television",
       "id": "0194427e-ab8f-403d-8a60-c29e83c82749"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-28 · ENCOUNT · https://news.yahoo.co.jp/articles/c37fb92aa6420e3b39491000803a0a9f61c911ae"
    },
    "url": "https://news.yahoo.co.jp/articles/5b9e37387f89586e5a534806c235a0f9e606d094?source=rss",
    "source": "뉴스",
@@ -2663,15 +2669,15 @@
    "places": [],
    "featuring": [
     {
-     "name": "Ryo Yoshizawa",
+     "name": "요시자와 료",
      "id": "a998e95e-329b-43b1-b005-8afaa85a0060"
     },
     {
-     "name": "Ryūsei Yokohama",
+     "name": "요코하마 류세이",
      "id": "5cb7e73f-23d0-4df6-9d71-dc9f67b8a383"
     },
     {
-     "name": "Lee Sang-il",
+     "name": "이상일",
      "id": "f5bd096e-216f-4264-b3d0-ea4e006fc181"
     }
    ],
@@ -2736,7 +2742,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "Sho Sakurai",
+     "name": "사쿠라이 쇼",
      "id": "5fce7a83-efeb-46e8-aadd-8f4c47f27d64"
     }
    ],
@@ -2757,7 +2763,7 @@
   },
   {
    "id": "5f370b97-8faa-4bfc-b96c-6dba6b77a040",
-   "title": "「誰も知らない明石家さんま」 12번째, 12월 13일 방송",
+   "title": "「誰も知らない아카시야 산마」 12번째, 12월 13일 방송",
    "type": "개봉·방영",
    "date": "2026-12-13",
    "parent": [
@@ -2774,7 +2780,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "Sanma Akashiya",
+     "name": "아카시야 산마",
      "id": "0bbe2fbc-1351-4d20-bbd5-c2f425b56d48"
     }
    ],
@@ -3168,7 +3174,7 @@
    ],
    "summary": "SBS가 2027년 1월 22일 밤 11시 10분 첫 방송을 정하고 한국 · 일본 마스터진을 발표, 후지TV · BS후지에서도 방송",
    "why": null,
-   "how": "한국 윤도현 · 이홍기 · 적재 · 김우성(더로즈) · 강남 · 강지영, 일본 요스케(스파이에어) · 타케나카 유다이(노벨브라이트) · 오오츠카 아이 · 에일. 서혜진 사단과 「슈퍼밴드」 제작진이 만듦",
+   "how": "한국 윤도현 · 이홍기 · 적재 · 김우성(더로즈) · 강남 · 강지영, 일본 요스케(SPYAIR) · 타케나카 유다이(Novelbright) · 오오츠카 아이 · 에일. 서혜진 사단과 「슈퍼밴드」 제작진이 만듦",
    "content": null,
    "places": [],
    "featuring": [
@@ -3177,19 +3183,19 @@
      "id": null
     },
     {
-     "name": "Yosuke",
+     "name": "요스케",
      "id": "e6d054e9-4c7e-472d-b478-4c52d698aedc"
     },
     {
-     "name": "Yudai Takenaka",
+     "name": "타케나카 유다이",
      "id": "0224572d-afc0-447b-b1c3-103d21634d66"
     },
     {
-     "name": "Ai Otsuka",
+     "name": "오오츠카 아이",
      "id": "513f9bbe-f341-4413-b495-074ce7c12092"
     },
     {
-     "name": "eill",
+     "name": "에일",
      "id": "654bb843-53b8-4cf0-b578-4b3c445ffd63"
     },
     {
@@ -3328,7 +3334,8 @@
       "name": "SBS",
       "id": "c3e9d1a6-7f24-4b08-9a53-1b8e4c7d6f02"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-28 · OSEN(조선) · https://www.chosun.com/entertainments/broadcast/2026/11/28/MU4TQZBUGU2DSZRZGU3GGNTCGM/\n2026-11-28 · 뉴시스 · https://www.newsis.com/view/NISX20261128_0003886999"
    },
    "url": "https://sports.donga.com/ent/article/all/20261127/135102631/1",
    "source": "뉴스",
@@ -3381,54 +3388,6 @@
     ]
    },
    "url": "https://sports.donga.com/ent/article/all/20261127/135102960/1",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
-   "id": "ad28aecd-8818-407d-b242-d355eaf412ca",
-   "title": "「젠슨 황 복귀 직전 콜옵션으로 9천% 수익」 소문, 거래 기록 없어",
-   "type": "경과",
-   "date": "2026-11-25",
-   "parent": [
-    {
-     "id": "016de458-5e8d-421c-8654-0e9023f4b206",
-     "category": "단체",
-     "name": "Nvidia"
-    }
-   ],
-   "summary": "엑스에 퍼진 내부자 거래 주장에 대해 NYT가 옵션 체결 기록으로는 그런 거래가 확인되지 않는다고 보도",
-   "why": "트럼프 행정부가 이사회를 압박해 황 CEO 복귀를 도운 상황에서 누군가 미리 알고 이익을 봤다는 의혹이 나옴",
-   "how": "게시글은 20일 만기 23일·행사가 160달러 콜옵션 340만 달러 매수를 주장. 추적 업체 언유주얼 웨일스·마켓 카멜레온은 해당 조건 거래가 10만 달러 미만이었다고 밝힘. OPRA·블룸버그도 흔적을 찾지 못함. 엔비디아는 23일 31.5% 급등",
-   "content": null,
-   "places": [],
-   "featuring": [
-    {
-     "name": "Jensen Huang",
-     "id": "8505e922-0921-452c-8ce2-25c88f761d81"
-    }
-   ],
-   "other_fields": {
-    "prev_record": "0bed04ce-011f-4992-bbd7-f6a4e5a727ac",
-    "sources": [
-     "https://www.yna.co.kr/view/AKR20261127065300009",
-     "https://www.ytn.co.kr/_ln/0104_202611271445152465"
-    ],
-    "orgs": [
-     {
-      "name": "Nvidia",
-      "id": "016de458-5e8d-421c-8654-0e9023f4b206"
-     },
-     {
-      "name": "The New York Times Company",
-      "id": "dccd6004-ea6b-4e03-a6f7-6bc01d49ab48"
-     },
-     {
-      "name": "Bloomberg",
-      "id": "2c7683c6-ee2b-4618-8c27-f79c2edff1f7"
-     }
-    ]
-   },
-   "url": "https://www.yna.co.kr/view/AKR20261127065300009",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -4090,7 +4049,7 @@
    "summary": "도내 8개 시 신청 가운데 대규모(5만 석)에 광명시, 중규모(3만 석)에 수원시를 골라 문체부에 통보",
    "why": "광명은 KTX 광명역 중심 광역교통망 · 인천공항 접근성과 3기 신도시 연계 개발, 수원은 KT 위즈 연고지 · 수원종합운동장 등 기존 체육시설 연계를 강점으로 봄",
    "how": "광명은 광명시흥 3기 신도시 부지, 수원은 장안구 조원동 수원종합운동장 일대. 화성 · 하남 · 부천 · 고양 · 구리 · 파주도 신청했음. 12월 8일까지 제안서 보완 뒤 문체부 평가 · 현장실사를 거쳐 연말 규모별 1곳 선정, 2034년 준공 목표",
-   "content": null,
+   "content": "2026-11-25 · yna.co.kr: 문체부 돔구장 건립 공모의 도내 후보로 광명(4만 석 이상 대규모)과 수원(2만∼4만 석 중규모)을 골라 다음 달 8일까지 제출. 8개 시가 응모. 문체부는 전국에서 대규모 · 중규모 1곳씩 골라 다음 달 말 발표. 국비 규모 · 도 예산 투입은 미정. 광명은 KTX 광명역 등 광역교통, 수원은 서울과 가까운 입지와 프로야구단 연고지라는 점이 높게 평가됨",
    "places": [
     {
      "name": "광명시",
@@ -4114,7 +4073,8 @@
       "name": "문화체육관광부",
       "id": "b9f0b495-0d2d-4343-80a5-c00b61071800"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-25 · yna.co.kr · https://www.yna.co.kr/view/AKR20261126091600061"
    },
    "url": "https://www.etoday.co.kr/news/view/2652903",
    "source": "뉴스",
@@ -4207,7 +4167,7 @@
   },
   {
    "id": "0ef3487f-066e-45ff-a4ca-073b4afd3e98",
-   "title": "경남도, 거제 남부관광단지 조성계획 승인 고시…환경단체 반발",
+   "title": "경남도, 거제 남부관광단지 조성계획 승인 고시 · 환경단체 반발",
    "type": "뉴스",
    "date": "2026-11-26",
    "parent": [
@@ -4224,8 +4184,7 @@
    "places": [
     {
      "name": "노자산",
-     "id": "139ec148-6145-45c1-9fc4-0773882d47ef",
-     "auto": true
+     "id": "139ec148-6145-45c1-9fc4-0773882d47ef"
     },
     {
      "name": "거제시",
@@ -4383,8 +4342,7 @@
     },
     {
      "name": "기림사",
-     "id": "c010bdbd-2fae-493f-83d5-9d4ff9d759f1",
-     "auto": true
+     "id": "c010bdbd-2fae-493f-83d5-9d4ff9d759f1"
     },
     {
      "name": "안동시",
@@ -4445,6 +4403,48 @@
     ]
    },
    "url": "https://www.yna.co.kr/view/AKR20261127068300053",
+   "source": "뉴스",
+   "added_at": "2026-11-28T01:51:25.208825+00:00"
+  },
+  {
+   "id": "d36b2948-ad79-4989-95dc-1c413366317e",
+   "title": "경찰, 같은 반 여학생 텀블러에 소변 본 김해 고교생에 강제추행 적용 검토",
+   "type": "뉴스",
+   "date": "2026-11-27",
+   "parent": [
+    {
+     "id": "bddea644-38eb-4b44-8ce3-ebfebaac5f42",
+     "category": "장소",
+     "name": "김해시"
+    }
+   ],
+   "summary": "재물손괴로 수사하던 경찰이 강제추행 혐의 적용도 검토하고 국과수에 성분 감정을 맡김",
+   "why": "9월 남학생이 체육 시간 빈 교실에서 여학생 텀블러에 몰래 소변을 봤고 여학생은 이를 마셔 병원 치료를 받음",
+   "how": "김해교육지원청 학폭위가 지난달 30일 학급 교체 · 접촉 금지 · 출석정지 5일을 처분했고, 처분이 가볍다고 항의한 피해 학생은 자퇴",
+   "content": null,
+   "places": [
+    {
+     "name": "김해시",
+     "id": "bddea644-38eb-4b44-8ce3-ebfebaac5f42"
+    }
+   ],
+   "featuring": [],
+   "other_fields": {
+    "sources": [
+     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724238"
+    ],
+    "orgs": [
+     {
+      "name": "김해교육지원청",
+      "id": null
+     },
+     {
+      "name": "경상남도교육청",
+      "id": null
+     }
+    ]
+   },
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724238",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -5233,7 +5233,7 @@
   },
   {
    "id": "b5173b1d-caab-41f6-ad16-ff7f625dc4b6",
-   "title": "금감원, 은행 1~3분기 순이익 21조5천억원…보험사 대출 연체율 1.27%로 상승",
+   "title": "금감원, 은행 1~3분기 순이익 21조5천억 원 · 보험사 대출 연체율 1.27%로 올랐다고 발표",
    "type": "뉴스",
    "date": "2026-11-27",
    "parent": [
@@ -5642,48 +5642,6 @@
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
   {
-   "id": "d36b2948-ad79-4989-95dc-1c413366317e",
-   "title": "김해 고교생, 같은 반 여학생 텀블러에 소변…경찰 강제추행 적용 검토",
-   "type": "뉴스",
-   "date": "2026-11-27",
-   "parent": [
-    {
-     "id": "bddea644-38eb-4b44-8ce3-ebfebaac5f42",
-     "category": "장소",
-     "name": "김해시"
-    }
-   ],
-   "summary": "재물손괴로 수사하던 경찰이 강제추행 혐의 적용도 검토하고 국과수에 성분 감정을 맡김",
-   "why": "9월 남학생이 체육 시간 빈 교실에서 여학생 텀블러에 몰래 소변을 봤고 여학생은 이를 마셔 병원 치료를 받음",
-   "how": "김해교육지원청 학폭위가 지난달 30일 학급 교체 · 접촉 금지 · 출석정지 5일을 처분했고, 처분이 가볍다고 항의한 피해 학생은 자퇴",
-   "content": null,
-   "places": [
-    {
-     "name": "김해시",
-     "id": "bddea644-38eb-4b44-8ce3-ebfebaac5f42"
-    }
-   ],
-   "featuring": [],
-   "other_fields": {
-    "sources": [
-     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724238"
-    ],
-    "orgs": [
-     {
-      "name": "김해교육지원청",
-      "id": null
-     },
-     {
-      "name": "경상남도교육청",
-      "id": null
-     }
-    ]
-   },
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724238",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
    "id": "000a1b29-5f16-4a7c-8ed6-ccf3f64b479a",
    "title": "끄바요란 바루 영국식 펍 「Primrose Public House」",
    "type": "뉴스",
@@ -5825,7 +5783,8 @@
      "https://sports.donga.com/ent/article/all/20261127/135101724/1",
      "https://www.chosun.com/entertainments/broadcast/2026/11/27/GNRTCNTDMUZWKMBRMQ2TONDFGM/",
      "https://www.yna.co.kr/view/AKR20261126189600004"
-    ]
+    ],
+    "related_coverage": "2026-11-28 · 스포츠조선(조선) · https://www.chosun.com/entertainments/enter_general/2026/11/28/MVSWMZBTGBSGEYJRGBRDCMZZGI/\n2026-11-28 · OSEN(조선) · https://www.chosun.com/entertainments/broadcast/2026/11/28/MNSDQYTFGY3DCNTCGBRTMYJWGY/"
    },
    "url": "https://www.chosun.com/entertainments/broadcast/2026/11/27/G5SDOMJZGUZGCOJUGU4WENTEGQ/",
    "source": "뉴스",
@@ -5966,7 +5925,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "Takayuki Yamada",
+     "name": "야마다 다카유키",
      "id": "05258932-bda2-4c4a-b025-ef3bccc177c4"
     }
    ],
@@ -6087,38 +6046,6 @@
     ]
    },
    "url": "https://www.yna.co.kr/view/AKR20261127110200009",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
-   "id": "d8d0cd73-f66a-4daf-9ef9-90723acb2458",
-   "title": "니시무라 도모미 데뷔 40주년 관객 참여형 라이브",
-   "type": "콘서트",
-   "date": "2027-03-07",
-   "parent": [
-    {
-     "id": "fe646993-f6e5-413e-84e8-109e419ccd12",
-     "category": "인물",
-     "name": "Tomomi Nishimura"
-    }
-   ],
-   "summary": "관객 선택에 따라 노래와 결말이 바뀌는 이머시브 라이브를 낮 · 밤 2회로 엶",
-   "why": "3월 솔로 라이브가 추첨이라 못 온 팬들을 다시 만나려고",
-   "how": "제목 「1986년부터의 편지」. 낮 「왕신」 · 밤 「반신」 두 공연이 한 이야기. 1986년 영화 「ドン松五郎の生活」로 데뷔",
-   "content": null,
-   "places": [
-    {
-     "name": "Kanda Myojin Hall",
-     "id": "07242c95-33f9-46fe-b2b9-dba8e0bd75b1"
-    }
-   ],
-   "featuring": [],
-   "other_fields": {
-    "sources": [
-     "https://news.yahoo.co.jp/articles/6237c81587acf3c6a1c470c9cdef00ba9f971a2f?source=rss"
-    ]
-   },
-   "url": "https://news.yahoo.co.jp/articles/6237c81587acf3c6a1c470c9cdef00ba9f971a2f?source=rss",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -6255,7 +6182,6 @@
     }
    ],
    "other_fields": {
-    "prev_record": "bdb44cee-c88a-4db2-be62-3d2eaa4e8365",
     "sources": [
      "https://www.yna.co.kr/view/AKR20261127060300056",
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724860"
@@ -6290,7 +6216,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "Catherine, Princess of Wales",
+     "name": "케이트 미들턴",
      "id": "dcf2fc3e-ab05-47f3-ad9c-da3fe852e307"
     }
    ],
@@ -6300,57 +6226,6 @@
     ]
    },
    "url": "https://www.rollingstone.com/culture/culture-news/kate-middleton-cancer-journey-heal-documentary-clip-1235665195/",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
-   "id": "58506bb9-d0cb-478d-a264-4c6ad201d9a5",
-   "title": "대구 · 경북 4자 회담 공동합의문 50일째 이행 계획 없어",
-   "type": "뉴스",
-   "date": "2026-11-27",
-   "parent": [
-    {
-     "id": "44215e3d-3c20-4168-929c-552fe86092d8",
-     "category": "장소",
-     "name": "대구광역시"
-    }
-   ],
-   "summary": "KBS 정보공개 청구 결과 지난달 6일 서명한 상생 협력 합의문을 챙기는 이행 계획이 시 · 도 어디에도 없었음",
-   "why": "대구시장 · 경북도지사 · 두 의회 의장이 행정통합 · 신공항 등에 함께 대응하자며 합의문을 채택",
-   "how": "11월 중 열겠다던 지역 국회의원 연석회의는 조율 중, 신공항 실무 협의 2차례는 회의록이 없고 필수의료 협력기구는 회의가 한 번도 안 열림. 대구시는 건의문 일정 조율 중, 경북도는 공동 건의 중이라고 설명",
-   "content": null,
-   "places": [
-    {
-     "name": "대구광역시",
-     "id": "44215e3d-3c20-4168-929c-552fe86092d8"
-    },
-    {
-     "name": "경상북도",
-     "id": "22fe2cea-cdc5-4cbb-860f-5d652ddf2f46"
-    }
-   ],
-   "featuring": [
-    {
-     "name": "추경호",
-     "id": null
-    }
-   ],
-   "other_fields": {
-    "sources": [
-     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724211"
-    ],
-    "orgs": [
-     {
-      "name": "대구광역시의회",
-      "id": null
-     },
-     {
-      "name": "경상북도의회",
-      "id": null
-     }
-    ]
-   },
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724211",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -6461,33 +6336,6 @@
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
   {
-   "id": "a34a8c7e-6286-4a9f-bf1d-5e17ab78bcf1",
-   "title": "대구시, 전국 처음 소방대원 전원에 산불 진화용 안전화 보급",
-   "type": "뉴스",
-   "date": "2026-11-27",
-   "parent": [
-    {
-     "id": "44215e3d-3c20-4168-929c-552fe86092d8",
-     "category": "장소",
-     "name": "대구광역시"
-    }
-   ],
-   "summary": "재난관리기금 6억 원으로 방수 · 미끄럼 방지 · 난연 기능을 높인 특수 안전화 2천여 켤레를 보급할 계획",
-   "why": "최근 10년간 지역에서 산불 150여 건이 나 대원 안전과 산불 대응력을 높이려고",
-   "how": null,
-   "content": null,
-   "places": [],
-   "featuring": [],
-   "other_fields": {
-    "sources": [
-     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724439"
-    ]
-   },
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724439",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
    "id": "7228feeb-145a-4b41-8f13-ee5fdca96403",
    "title": "대구시, 초기 창업기업 투자상담회",
    "type": "뉴스",
@@ -6521,7 +6369,7 @@
   },
   {
    "id": "27720367-d48d-4050-a9ed-5437b88c318d",
-   "title": "대만, 올해 성장률 전망 13.28%로 상향…48년 만에 최고",
+   "title": "대만, 올해 성장률 전망 13.28%로 올려 48년 만에 최고",
    "type": "뉴스",
    "date": "2026-11-27",
    "parent": [
@@ -6669,7 +6517,8 @@
       "name": "좌파당",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-11-28 · YTN · https://www.ytn.co.kr/_ln/0104_202611280409553792"
    },
    "url": "https://www.yna.co.kr/view/AKR20261128002300082",
    "source": "뉴스",
@@ -6701,7 +6550,8 @@
    "other_fields": {
     "sources": [
      "https://www.nme.com/news/music/substance-at-don-toliver-coop-live-show-could-be-linked-to-jewellery-thefts-police-say-3977049"
-    ]
+    ],
+    "prev_record": "4fda79fd-fa22-4bad-bbbd-5d941f5d6450"
    },
    "url": "https://www.nme.com/news/music/substance-at-don-toliver-coop-live-show-could-be-linked-to-jewellery-thefts-police-say-3977049",
    "source": "뉴스",
@@ -6812,7 +6662,8 @@
     "sources": [
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724956",
      "https://www.ytn.co.kr/_ln/0103_202611272259132726"
-    ]
+    ],
+    "related_coverage": "2026-11-27 · www.yna.co.kr · https://www.yna.co.kr/view/AKR20261128007100061"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724956",
    "source": "뉴스",
@@ -6837,7 +6688,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "Denis Villeneuve",
+     "name": "드니 빌뇌브",
      "id": "041fc59a-6341-4542-bc77-5acd04b411b7"
     }
    ],
@@ -7085,13 +6936,11 @@
     },
     {
      "name": "United States",
-     "id": "701995af-5ddd-4c45-ace1-65f35d106d58",
-     "auto": true
+     "id": "701995af-5ddd-4c45-ace1-65f35d106d58"
     },
     {
      "name": "China",
-     "id": "49386dfc-092b-4a70-ae69-e361d1116300",
-     "auto": true
+     "id": "49386dfc-092b-4a70-ae69-e361d1116300"
     }
    ],
    "featuring": [
@@ -7163,7 +7012,7 @@
      "id": null
     },
     {
-     "name": "Jensen Huang",
+     "name": "젠슨 황",
      "id": "8505e922-0921-452c-8ce2-25c88f761d81"
     }
    ],
@@ -7308,7 +7157,7 @@
   },
   {
    "id": "eb6fc85e-d061-415d-a500-067ea567ebc5",
-   "title": "매드 쿨 2027 출연진 발표, 스트록스 · 테임 임팔라 · 엔하이픈",
+   "title": "매드 쿨 2027 출연진 발표, The Strokes · Tame Impala · ENHYPEN",
    "type": "축제",
    "date": "2027-07-07",
    "parent": [
@@ -7320,7 +7169,7 @@
    ],
    "summary": "스페인 마드리드 음악 축제가 내년 7월 7~10일 출연 71팀과 날짜별 배치를 발표",
    "why": null,
-   "how": "첫날 헤드라이너는 재결성한 페이스 노 모어. 디 엑스엑스 · 레이 · 플라시보 등. 취리히와 손잡고 이름을 「Mad Cool Zurich」로 바꾸고 무대를 넓힘",
+   "how": "첫날 헤드라이너는 재결성한 Faith No More. The xx · 레이 · Placebo 등. 취리히와 손잡고 이름을 「Mad Cool Zurich」로 바꾸고 무대를 넓힘",
    "content": null,
    "places": [
     {
@@ -7350,11 +7199,11 @@
      "id": "3ab4702b-56fb-4147-b8a1-be0009d978be"
     },
     {
-     "name": "엔하이픈",
+     "name": "ENHYPEN",
      "id": "99efd09a-70b3-47f8-bfa6-9e05b088daed"
     },
     {
-     "name": "RAYE",
+     "name": "레이",
      "id": "682dfc5d-b6e7-4ac0-ad12-b3e155dca137"
     }
    ],
@@ -7393,7 +7242,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "Elon Musk",
+     "name": "일론 머스크",
      "id": "cb501f5f-169b-4a28-92f5-c8fa2d68c7a9"
     }
    ],
@@ -7419,7 +7268,7 @@
   },
   {
    "id": "7732b04a-b64f-4b83-99c0-15e7618032b9",
-   "title": "멜론 「글로벌 K차트」 분석, 한국 리센느 · 중국 에스파 · 일본 BTS 1위 최다",
+   "title": "멜론 「글로벌 K차트」 분석, 한국 RESCENE · 중국 aespa · 일본 BTS 1위 최다",
    "type": "뉴스",
    "date": "2026-11-27",
    "parent": [
@@ -7431,12 +7280,12 @@
    ],
    "summary": "5~9월 멜론 · 텐센트 뮤직 · 라인 뮤직 일간 차트에서 나라별 1위를 가장 많이 한 K팝 가수가 갈림",
    "why": null,
-   "how": "한국은 리센느(7월부터 「러브어택」 역주행), 중국은 에스파, 일본은 방탄소년단. 멜론은 나라마다 K팝 소비 지형이 다르다고 설명",
+   "how": "한국은 RESCENE(7월부터 「러브어택」 역주행), 중국은 aespa, 일본은 BTS. 멜론은 나라마다 K팝 소비 지형이 다르다고 설명",
    "content": null,
    "places": [],
    "featuring": [
     {
-     "name": "리센느 RESCENE",
+     "name": "RESCENE",
      "id": "24fd11b0-5180-470f-816a-f56bddacc5ce"
     },
     {
@@ -7444,7 +7293,7 @@
      "id": "57b442e5-3c43-46fa-978b-afc43acefc79"
     },
     {
-     "name": "방탄소년단",
+     "name": "BTS",
      "id": "94266f27-5abe-4ee1-ad0b-703230ec364d"
     }
    ],
@@ -7486,8 +7335,7 @@
    "places": [
     {
      "name": "목포한국병원",
-     "id": "2341cdf3-e622-4241-81cb-cc5912dcfc86",
-     "auto": true
+     "id": "2341cdf3-e622-4241-81cb-cc5912dcfc86"
     },
     {
      "name": "서울아산병원",
@@ -7648,13 +7496,11 @@
     },
     {
      "name": "Texas",
-     "id": "c45c1404-ee08-4e7a-b6f3-dbcd01e86807",
-     "auto": true
+     "id": "c45c1404-ee08-4e7a-b6f3-dbcd01e86807"
     },
     {
      "name": "경기도",
-     "id": "471e81e8-a77b-4a26-8bb2-d7ac246ee8b9",
-     "auto": true
+     "id": null
     }
    ],
    "featuring": [],
@@ -7955,7 +7801,8 @@
       "name": "기획예산처",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-11-27 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725255"
    },
    "url": "https://www.yna.co.kr/view/AKR20261127130152001",
    "source": "뉴스",
@@ -8087,7 +7934,7 @@
   {
    "id": "0034ff18-62a9-43f0-a20c-a91d940ca263",
    "title": "범LG가 3세 구본현, 주가조작 · 8년 해외 도피 끝 구속 기소",
-   "type": "경과",
+   "type": "뉴스",
    "date": "2026-11-26",
    "parent": [
     {
@@ -8108,8 +7955,6 @@
    ],
    "featuring": [],
    "other_fields": {
-    "prev_record": "9985b7ea-4819-4afa-ac28-d95a6f80c4ca",
-    "prev_auto": "함께 [] · 단어 ['3세', '구속', '기소']",
     "sources": [
      "https://www.yna.co.kr/view/AKR20261127087700004",
      "https://www.hani.co.kr/arti/society/society_general/1289432.html"
@@ -8285,8 +8130,7 @@
     },
     {
      "name": "Georgia",
-     "id": "69655057-abab-43f1-bf4d-397676f6e0f4",
-     "auto": true
+     "id": null
     }
    ],
    "featuring": [
@@ -8311,6 +8155,54 @@
     ]
    },
    "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869205_37004.html",
+   "source": "뉴스",
+   "added_at": "2026-11-28T01:51:25.208825+00:00"
+  },
+  {
+   "id": "ad28aecd-8818-407d-b242-d355eaf412ca",
+   "title": "복귀 직전 콜옵션 9천% 수익 소문, 거래 기록으론 확인 안 돼",
+   "type": "경과",
+   "date": "2026-11-25",
+   "parent": [
+    {
+     "id": "016de458-5e8d-421c-8654-0e9023f4b206",
+     "category": "단체",
+     "name": "Nvidia"
+    }
+   ],
+   "summary": "엑스에 퍼진 내부자 거래 주장에 대해 NYT가 옵션 체결 기록으로는 그런 거래가 확인되지 않는다고 보도",
+   "why": "트럼프 행정부가 이사회를 압박해 황 CEO 복귀를 도운 상황에서 누군가 미리 알고 이익을 봤다는 의혹이 나옴",
+   "how": "게시글은 20일 만기 23일·행사가 160달러 콜옵션 340만 달러 매수를 주장. 추적 업체 언유주얼 웨일스·마켓 카멜레온은 해당 조건 거래가 10만 달러 미만이었다고 밝힘. OPRA·블룸버그도 흔적을 찾지 못함. 엔비디아는 23일 31.5% 급등",
+   "content": null,
+   "places": [],
+   "featuring": [
+    {
+     "name": "젠슨 황",
+     "id": "8505e922-0921-452c-8ce2-25c88f761d81"
+    }
+   ],
+   "other_fields": {
+    "prev_record": "903392c9-5327-44db-8ee0-0c84f0d35e6a",
+    "sources": [
+     "https://www.yna.co.kr/view/AKR20261127065300009",
+     "https://www.ytn.co.kr/_ln/0104_202611271445152465"
+    ],
+    "orgs": [
+     {
+      "name": "Nvidia",
+      "id": "016de458-5e8d-421c-8654-0e9023f4b206"
+     },
+     {
+      "name": "The New York Times Company",
+      "id": "dccd6004-ea6b-4e03-a6f7-6bc01d49ab48"
+     },
+     {
+      "name": "Bloomberg",
+      "id": "2c7683c6-ee2b-4618-8c27-f79c2edff1f7"
+     }
+    ]
+   },
+   "url": "https://www.yna.co.kr/view/AKR20261127065300009",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -8479,8 +8371,7 @@
    "places": [
     {
      "name": "북항 친수공원",
-     "id": "f74aa7cd-b1f5-48a8-b0e6-34eb634991ec",
-     "auto": true
+     "id": "f74aa7cd-b1f5-48a8-b0e6-34eb634991ec"
     }
    ],
    "featuring": [],
@@ -8488,7 +8379,8 @@
     "end_date": "2026-11-29",
     "sources": [
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724743"
-    ]
+    ],
+    "related_coverage": "2026-11-28 · news.kbs.co.kr · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725209"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724743",
    "source": "뉴스",
@@ -9004,7 +8896,8 @@
     "sources": [
      "https://www.yna.co.kr/view/AKR20261127017751004",
      "https://www.ytn.co.kr/_ln/0103_202611271130512470"
-    ]
+    ],
+    "prev_record": "4dc7ef8f-49b3-416b-8db3-e264fa45f31d"
    },
    "url": "https://www.yna.co.kr/view/AKR20261127017751004",
    "source": "뉴스",
@@ -9158,7 +9051,6 @@
    ],
    "other_fields": {
     "prev_record": "8449e4eb-eebe-45d8-91a5-ea4ae3434a6e",
-    "prev_auto": "함께 [] · 단어 ['선관위', '압수수색', '잡고', '정황을', '특검']",
     "sources": [
      "https://www.yna.co.kr/view/AKR20261127156751004",
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724796"
@@ -9489,8 +9381,7 @@
     },
     {
      "name": "서울특별시",
-     "id": "aa2194a0-e5ff-4435-9fcb-b3413d2b49a2",
-     "auto": true
+     "id": "aa2194a0-e5ff-4435-9fcb-b3413d2b49a2"
     }
    ],
    "featuring": [
@@ -9774,7 +9665,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "Sydney Sweeney",
+     "name": "시드니 스위니",
      "id": "5ec2dfb2-0c51-42c9-ad78-174c868bc37a"
     }
    ],
@@ -9958,22 +9849,22 @@
      "name": "Darwin's Game"
     }
    ],
-   "summary": "나카가와 다이시 주연 영화의 본예고 · 포스터와 함께 최강 악역 왕 역에 라울이 나온다고 발표",
+   "summary": "나카가와 타이시 주연 영화의 본예고 · 포스터와 함께 최강 악역 왕 역에 라울이 나온다고 발표",
    "why": null,
    "how": "2027년 3월 12일 개봉. 소리 후미히코 감독, 누적 1천만 부 만화 원작. 코키 · 하타 메이 · 가미오 후주 · 야마모토 고지 출연",
    "content": null,
    "places": [],
    "featuring": [
     {
-     "name": "Raul",
+     "name": "라울",
      "id": "a96ee571-60e2-4d58-accc-0bedb6070470"
     },
     {
-     "name": "Kōki,",
+     "name": "코우키",
      "id": "0374589c-8a0b-4b8b-8432-8eb3cbccf037"
     },
     {
-     "name": "Taishi Nakagawa",
+     "name": "나카가와 타이시",
      "id": "ada829ed-03bf-4071-b525-4e8647a5158d"
     }
    ],
@@ -10079,45 +9970,6 @@
     ]
    },
    "url": "https://boutiquehotelnews.com/news/branded-residences/armani-hotels-egypt-debut/",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
-   "id": "4286e49e-85d3-4c3c-addc-355fe72ca55c",
-   "title": "아일릿 모카, 활동 중단 5개월 만에 복귀 알림",
-   "type": "활동 중단·복귀",
-   "date": "2026-11-27",
-   "parent": [
-    {
-     "id": "a464cf7f-465c-472e-99d0-02101698fc4a",
-     "category": "인물",
-     "name": "모카"
-    }
-   ],
-   "summary": "위버스에 「기다려준 글릿 덕분에 다시 인사드린다」는 글을 올려 활동 재개를 직접 알림",
-   "why": "4월 건강 문제로 잠정 중단했다가 5월 말 일부 음악방송에 섰으나 불안 증세로 6월 다시 중단",
-   "how": "빌리프랩은 꾸준한 치료로 회복이 긍정적이라 팬 소통부터 재개하며 구체 활동은 건강을 보고 정한다고 밝힘. 그동안 아일릿은 윤아 · 민주 · 원희 · 이로하 4인 체제",
-   "content": null,
-   "places": [],
-   "featuring": [
-    {
-     "name": "아일릿",
-     "id": "d3d08386-5a28-4a4d-96a1-644a41658282"
-    }
-   ],
-   "other_fields": {
-    "sources": [
-     "https://www.yna.co.kr/view/AKR20261127147300005",
-     "https://www.chosun.com/entertainments/broadcast/2026/11/27/MQZTOM3FGE2TCMZRMJSTEYLGME/"
-    ],
-    "orgs": [
-     {
-      "name": "빌리프랩",
-      "id": "8c39d89c-5297-47ea-96d7-073157b36270"
-     }
-    ]
-   },
-   "url": "https://www.yna.co.kr/view/AKR20261127147300005",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -10349,8 +10201,7 @@
    "places": [
     {
      "name": "인스파이어 아레나",
-     "id": "b85505df-09b1-4436-b7dd-23c0cf038e03",
-     "auto": true
+     "id": "b85505df-09b1-4436-b7dd-23c0cf038e03"
     }
    ],
    "featuring": [],
@@ -10375,7 +10226,7 @@
   },
   {
    "id": "70c92ac0-553a-46aa-ac1b-94ef4ed08ac4",
-   "title": "엔비디아 판매상, 중국에 조금이라도 임대하는 클라우드에 칩 공급 중단",
+   "title": "엔비디아 칩 판매상들, 중국에 연산 빌려주는 클라우드엔 공급 중단",
    "type": "뉴스",
    "date": "2026-11-26",
    "parent": [
@@ -10406,9 +10257,84 @@
       "name": "CNBC",
       "id": null
      }
-    ]
+    ],
+    "prev_record": "ebff6a8f-9b32-4bbf-9c2e-046b3cdaee52"
    },
    "url": "https://www.yna.co.kr/view/AKR20261127002700091",
+   "source": "뉴스",
+   "added_at": "2026-11-28T01:51:25.208825+00:00"
+  },
+  {
+   "id": "f9d1e0c8-6a79-4596-a4ed-5951fd38e3b8",
+   "title": "엔비디아 파트너 두 곳의 실소유가 중국이라는 CBS 보도",
+   "type": "경과",
+   "date": "2026-11-26",
+   "parent": [
+    {
+     "id": "016de458-5e8d-421c-8654-0e9023f4b206",
+     "category": "단체",
+     "name": "Nvidia"
+    }
+   ],
+   "summary": "엔비디아 선호 파트너 리클라우드AI와 엘리트 파트너 에이브리스가 중국 기업 소유로 드러남",
+   "why": null,
+   "how": "리클라우드AI는 선전 위싱 인포테크 자회사로 설립 10주 만에 파트너 자격, B300 서버 300대를 대만 위스키 수입업체에 임대. 에이브리스는 제재 대상 인스퍼 자회사로 30억 달러 서버를 Megaspeed 등에 수출",
+   "content": null,
+   "places": [
+    {
+     "name": "새너제이",
+     "id": null
+    },
+    {
+     "name": "China",
+     "id": "49386dfc-092b-4a70-ae69-e361d1116300"
+    }
+   ],
+   "featuring": [
+    {
+     "name": "앨리스 황",
+     "id": null
+    },
+    {
+     "name": "젠슨 황",
+     "id": "8505e922-0921-452c-8ce2-25c88f761d81"
+    }
+   ],
+   "other_fields": {
+    "prev_record": "b1b67b6b-584f-427e-b16b-a5f850aea6fa",
+    "sources": [
+     "https://www.yna.co.kr/view/AKR20261127004500091",
+     "https://www.joongang.co.kr/article/25482512",
+     "https://www.joongang.co.kr/article/25482617"
+    ],
+    "orgs": [
+     {
+      "name": "C4ADS",
+      "id": null
+     },
+     {
+      "name": "리클라우드AI",
+      "id": null
+     },
+     {
+      "name": "에이브리스",
+      "id": null
+     },
+     {
+      "name": "인스퍼",
+      "id": null
+     },
+     {
+      "name": "Megaspeed",
+      "id": null
+     },
+     {
+      "name": "CBS",
+      "id": "f2de7b99-cbba-4c5f-9def-61bd207952bf"
+     }
+    ]
+   },
+   "url": "https://www.yna.co.kr/view/AKR20261127004500091",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -10511,7 +10437,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "Claudia Winkleman",
+     "name": "클로디아 윙클먼",
      "id": "8cb27f56-9048-4c41-8ab3-332059113257"
     }
    ],
@@ -10635,7 +10561,7 @@
   {
    "id": "e396796f-d6ab-4e11-b950-00e0b26ed75a",
    "title": "오세훈, 한강버스 허위사실 공표 혐의로 경찰 조사",
-   "type": "경과",
+   "type": "뉴스",
    "date": "2026-11-21",
    "parent": [
     {
@@ -10665,8 +10591,6 @@
     }
    ],
    "other_fields": {
-    "prev_record": "0c76389e-41e3-41ee-96b8-07520856f85f",
-    "prev_auto": "함께 [] · 단어 ['공표', '서울', '허위사실']",
     "sources": [
      "https://www.yna.co.kr/view/AKR20261127116300004",
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724654"
@@ -10774,79 +10698,10 @@
       "name": "Amazon",
       "id": "4e080210-3649-4468-aa3a-59f71cb7472d"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-27 · Pitchfork · https://pitchfork.com/story/olivia-rodrigo-delivers-another-christmas-song/"
    },
    "url": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-miss-this-christmas-amazon-music-1235664984/",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
-   "id": "9d227bd3-c0b3-4226-8cab-0c441dc6724f",
-   "title": "올해 주택분 종부세 대상자 72만 6천 명, 18만 7천 명 늘어",
-   "type": "뉴스",
-   "date": "2026-11-27",
-   "parent": [
-    {
-     "id": "3376fec8-ad3e-45f7-906f-d8b16e5c8970",
-     "category": "국가",
-     "name": "Korea"
-    }
-   ],
-   "summary": "집값 상승으로 주택분 종부세 대상이 34.5% 늘고 고지 세액은 2조 3천억 원으로 6천억 원 증가",
-   "why": "제도 변화 없이 지난해 수도권 중심 집값 상승이 공시가격에 반영됨",
-   "how": "서울 공시가격 상승률 18.6%로 최고, 서울 고지 인원 45만 9천 명(40% 넘게 증가). 1인당 평균 199만 4천 원",
-   "content": null,
-   "places": [
-    {
-     "name": "서울특별시",
-     "id": "aa2194a0-e5ff-4435-9fcb-b3413d2b49a2"
-    }
-   ],
-   "featuring": [],
-   "other_fields": {
-    "sources": [
-     "https://news.kbs.co.kr/news/view.do?ncd=8724353&ref=DA"
-    ]
-   },
-   "url": "https://news.kbs.co.kr/news/view.do?ncd=8724353&ref=DA",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
-   "id": "56830248-bcf2-482e-901e-9c10b81edfdf",
-   "title": "완주 소양면 송전선로 입지 소송, 주민 1심 각하",
-   "type": "뉴스",
-   "date": "2026-11-27",
-   "parent": [
-    {
-     "id": "84f384e8-dfcc-4211-8a8a-d13380d0d7d8",
-     "category": "장소",
-     "name": "완주군"
-    }
-   ],
-   "summary": "한전 입지선정위원회 결의 무효 확인 소송에서 법원이 내부 지침일 뿐이라며 주민 200여 명 청구 각하",
-   "why": "주민들은 공무원이 주민 대표로 들어가는 등 위원회 구성 · 통보에 문제가 있다고 주장",
-   "how": "주민 측 항소 예정. 전북 곳곳에서 용인 반도체 산단행 초고압 송전선로 반대가 이어짐",
-   "content": null,
-   "places": [
-    {
-     "name": "소양면",
-     "id": "d7b36fa0-b20b-4a28-9cbe-4e8b66210ad6"
-    }
-   ],
-   "featuring": [],
-   "other_fields": {
-    "sources": [
-     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724122"
-    ],
-    "orgs": [
-     {
-      "name": "한국전력공사",
-      "id": "37aedfed-2011-449a-bf61-fb8c4cc9fe03"
-     }
-    ]
-   },
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724122",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -10935,48 +10790,6 @@
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
   {
-   "id": "a86624f7-286b-45b6-a410-d11cb5b4ec41",
-   "title": "울산 2027학년도 초등학교 통학구역 확정…5개 학교 조정",
-   "type": "뉴스",
-   "date": "2026-11-27",
-   "parent": [
-    {
-     "id": "2fe09321-a0ad-46d6-91de-13af845996e5",
-     "category": "장소",
-     "name": "울산광역시"
-    }
-   ],
-   "summary": "강북 · 강남교육지원청이 새 공동주택에 맞춰 양사초 · 함월초 · 선암초 · 굴화초 · 서사초 통학구역을 조정",
-   "why": "신규 입주 예정 · 개발 중인 공동주택이 생김",
-   "how": null,
-   "content": null,
-   "places": [
-    {
-     "name": "울산광역시",
-     "id": "2fe09321-a0ad-46d6-91de-13af845996e5"
-    }
-   ],
-   "featuring": [],
-   "other_fields": {
-    "sources": [
-     "https://news.kbs.co.kr/news/view.do?ncd=8724267&ref=DA"
-    ],
-    "orgs": [
-     {
-      "name": "울산강북교육지원청",
-      "id": null
-     },
-     {
-      "name": "울산강남교육지원청",
-      "id": null
-     }
-    ]
-   },
-   "url": "https://news.kbs.co.kr/news/view.do?ncd=8724267&ref=DA",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
    "id": "4ce7ee76-ab89-4e29-8623-73f05ec1d521",
    "title": "울산 웨일즈, 첫 「울산 쿼터」로 투수 이강혁 · 박동규 영입",
    "type": "뉴스",
@@ -11021,6 +10834,48 @@
     ]
    },
    "url": "https://www.yna.co.kr/view/AKR20261127086000007",
+   "source": "뉴스",
+   "added_at": "2026-11-28T01:51:25.208825+00:00"
+  },
+  {
+   "id": "a86624f7-286b-45b6-a410-d11cb5b4ec41",
+   "title": "울산, 2027학년도 초등학교 통학구역 확정하고 5개 학교 조정",
+   "type": "뉴스",
+   "date": "2026-11-27",
+   "parent": [
+    {
+     "id": "2fe09321-a0ad-46d6-91de-13af845996e5",
+     "category": "장소",
+     "name": "울산광역시"
+    }
+   ],
+   "summary": "강북 · 강남교육지원청이 새 공동주택에 맞춰 양사초 · 함월초 · 선암초 · 굴화초 · 서사초 통학구역을 조정",
+   "why": "신규 입주 예정 · 개발 중인 공동주택이 생김",
+   "how": null,
+   "content": null,
+   "places": [
+    {
+     "name": "울산광역시",
+     "id": "2fe09321-a0ad-46d6-91de-13af845996e5"
+    }
+   ],
+   "featuring": [],
+   "other_fields": {
+    "sources": [
+     "https://news.kbs.co.kr/news/view.do?ncd=8724267&ref=DA"
+    ],
+    "orgs": [
+     {
+      "name": "울산강북교육지원청",
+      "id": null
+     },
+     {
+      "name": "울산강남교육지원청",
+      "id": null
+     }
+    ]
+   },
+   "url": "https://news.kbs.co.kr/news/view.do?ncd=8724267&ref=DA",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -11228,14 +11083,15 @@
    "places": [],
    "featuring": [
     {
-     "name": "Masaaki Yuasa",
+     "name": "유아사 마사아키",
      "id": "5b4c66fc-c866-4e9a-9f53-c5720cd2b94d"
     }
    ],
    "other_fields": {
     "sources": [
      "https://www.animenewsnetwork.com/news/2026-11-27/masaaki-yuasa-daisy-life-anime-film-reveals-clip-2027-delay/.244239"
-    ]
+    ],
+    "related_coverage": "2026-11-27 · The Hollywood Reporter · https://www.hollywoodreporter.com/movies/movie-news/masaaki-yuasas-daisys-life-first-look-1236764141/"
    },
    "url": "https://www.animenewsnetwork.com/news/2026-11-27/masaaki-yuasa-daisy-life-anime-film-reveals-clip-2027-delay/.244239",
    "source": "뉴스",
@@ -11300,7 +11156,8 @@
       "name": "더불어민주당 윤리심판원",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-11-28 · SBS · https://news.sbs.co.kr/news/endPage.do?news_id=N1008867470&plink=ORI&cooper=ETC\n2026-11-28 · 뉴시스 · https://www.newsis.com/view/NISX20261127_0003886911"
    },
    "url": "https://www.yna.co.kr/view/AKR20261127148351001",
    "source": "뉴스",
@@ -11406,8 +11263,7 @@
    "places": [
     {
      "name": "청와대",
-     "id": "5a4daf53-6e50-46b3-878b-5501d1370c44",
-     "auto": true
+     "id": "5a4daf53-6e50-46b3-878b-5501d1370c44"
     }
    ],
    "featuring": [
@@ -11474,7 +11330,7 @@
   {
    "id": "834c9667-cb6d-43dd-90fb-737becbe9fc9",
    "title": "이병선 속초시장, 「상대 후보 허위 사실 공표」 혐의 불기소",
-   "type": "경과",
+   "type": "뉴스",
    "date": "2026-11-27",
    "parent": [
     {
@@ -11504,8 +11360,6 @@
     }
    ],
    "other_fields": {
-    "prev_record": "0c76389e-41e3-41ee-96b8-07520856f85f",
-    "prev_auto": "함께 [] · 단어 ['공표', '사실', '허위', '혐의', '후보']",
     "sources": [
      "https://www.yna.co.kr/view/AKR20261127076700062"
     ],
@@ -11723,7 +11577,8 @@
       "name": "인터넷우체국",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-11-28 · MBC · https://imnews.imbc.com/replay/2026/nw1200/article/6869282_36967.html"
    },
    "url": "https://www.yna.co.kr/view/AKR20261128000900017",
    "source": "뉴스",
@@ -11765,7 +11620,7 @@
   },
   {
    "id": "ca594fa7-25ec-42fb-ab59-fba7ee768d9d",
-   "title": "일본 경시청, 마운자로 무허가 판매 40대 체포…정부 · 학회 부작용 경고",
+   "title": "일본 경시청, 마운자로 무허가 판매한 40대 체포 · 정부와 학회는 부작용 경고",
    "type": "뉴스",
    "date": "2026-11-27",
    "parent": [
@@ -12056,14 +11911,14 @@
      "name": "Justin Timberlake"
     }
    ],
-   "summary": "지미 팰런의 「투나잇 쇼」에서 애플 TV 4부작 다큐 출연을 처음엔 무척 망설였다고 털어놓음",
+   "summary": "지미 펄론의 「투나잇 쇼」에서 애플 TV 4부작 다큐 출연을 처음엔 무척 망설였다고 털어놓음",
    "why": null,
    "how": "다큐는 피셔 스티븐스 감독, 12월 11일 애플 TV 공개. 쇼에서 팰런 · 더 루츠와 히트곡 메들리와 콩트도 함. 「FutureSex/LoveSounds」 20주년 홍보 겸",
    "content": null,
    "places": [],
    "featuring": [
     {
-     "name": "Jimmy Fallon",
+     "name": "지미 펄론",
      "id": "9378fa54-a1bc-4a74-baac-1a55283b9d08"
     }
    ],
@@ -12077,7 +11932,8 @@
       "name": "Apple TV",
       "id": "7b9a88cf-b297-44db-ae0a-34c497a7e882"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-27 · Deadline · https://deadline.com/2026/11/justin-timberlake-jimmy-fallon-thanksgiving-1237234321/"
    },
    "url": "https://variety.com/2026/music/news/justin-timberlake-reluctant-doc-big-revelations-1236959282/",
    "source": "뉴스",
@@ -12499,7 +12355,8 @@
       "name": "아티스트컴퍼니",
       "id": "305c3efe-cfc0-4991-87e0-033913a2d161"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-28 · OSEN(조선) · https://www.chosun.com/entertainments/broadcast/2026/11/28/GYZWGMZTMU4GENZSMIZTMMTBGA/"
    },
    "url": "https://www.yna.co.kr/view/AKR20261127133500005",
    "source": "뉴스",
@@ -12540,43 +12397,6 @@
     ]
    },
    "url": "https://www.yna.co.kr/view/AKR20261127041900055",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
-   "id": "3875f546-8209-406d-9937-a3cbd7424b9a",
-   "title": "제100회 메이시스 추수감사절 퍼레이드, 날씨로 토요일 연기",
-   "type": "행사",
-   "date": "2026-11-28",
-   "parent": [
-    {
-     "id": "5ba9cee0-49c3-45c3-bb9a-45b536781a6c",
-     "category": "단체",
-     "name": "Macy's"
-    }
-   ],
-   "summary": "100년 역사에서 처음으로 날씨 때문에 추수감사절 당일이 아닌 토요일로 미뤄 열림",
-   "why": "동부 해안 폭풍으로 뉴욕시 바람이 시속 25~35마일 예상돼 풍선 · 꽃수레가 위험",
-   "how": "메이시스는 시 · 관계 기관과 협의해 결정했다고 성명. 공동 진행자 호다 코트브는 「레이트 나이트」에서 「안심된다」고 말함",
-   "content": null,
-   "places": [
-    {
-     "name": "New York City",
-     "id": "f02579db-1fc5-4376-995f-1ecc94a86a20"
-    }
-   ],
-   "featuring": [
-    {
-     "name": "Hoda Kotb",
-     "id": "792e3851-0cda-4709-a866-f86584c5c0b8"
-    }
-   ],
-   "other_fields": {
-    "sources": [
-     "https://www.rollingstone.com/tv-movies/tv-movie-news/hoda-kotb-macys-thanksgiving-parade-meyers-interview-1235664863/"
-    ]
-   },
-   "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/hoda-kotb-macys-thanksgiving-parade-meyers-interview-1235664863/",
    "source": "뉴스",
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
@@ -12809,8 +12629,7 @@
     "orgs": [
      {
       "name": "행정안전부",
-      "id": "b5a53446-9a45-4206-9482-17699beca2f9",
-      "auto": true
+      "id": "b5a53446-9a45-4206-9482-17699beca2f9"
      }
     ]
    },
@@ -13256,7 +13075,7 @@
    "places": [],
    "featuring": [
     {
-     "name": "있지",
+     "name": "ITZY",
      "id": "9ce3e091-8357-4900-92e2-2f2ab03933c5"
     }
    ],
@@ -13377,7 +13196,7 @@
   {
    "id": "fa9136ac-26c4-42b1-8114-369ce3adf74d",
    "title": "청와대 류덕현 「미래대응기금 104조원은 사라지는 돈 아냐」",
-   "type": "경과",
+   "type": "뉴스",
    "date": "2026-11-27",
    "parent": [
     {
@@ -13398,8 +13217,6 @@
     }
    ],
    "other_fields": {
-    "prev_record": "0dd792ad-8358-4ecd-9a28-e6b86b88cb30",
-    "prev_auto": "함께 [] · 단어 ['반박', '아냐', '엑스에서']",
     "sources": [
      "https://www.joongang.co.kr/article/25482508"
     ],
@@ -13777,48 +13594,6 @@
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
   {
-   "id": "0532fba6-49b8-4d73-95af-9e3752d11fad",
-   "title": "충북교육청 조직개편, 기획안전국 · 교육안심국",
-   "type": "뉴스",
-   "date": "2026-11-26",
-   "parent": [
-    {
-     "id": "8ebdcce2-d86a-40a1-92ae-0ab743d808e3",
-     "category": "장소",
-     "name": "충청북도"
-    }
-   ],
-   "summary": "충북교육청이 기획국 · 교육국을 기획안전국 · 교육안심국으로 바꾸는 조직개편안을 발표",
-   "why": null,
-   "how": "안전총괄과 · 인공지능미래교육과 등으로 재편, 공보관은 대변인제로. 청주 · 충주에 교육활동보호지원센터 설치, 교육지원청 정원 10명 확대. 조례 입법예고 · 의회 심의를 거쳐 내년 3월 1일 시행",
-   "content": null,
-   "places": [
-    {
-     "name": "청주시",
-     "id": "09717372-08d9-4d15-bd31-70f274f85ce1"
-    },
-    {
-     "name": "충주시",
-     "id": "68eecf17-743f-45d3-a79f-9e3554951343"
-    }
-   ],
-   "featuring": [],
-   "other_fields": {
-    "sources": [
-     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724177"
-    ],
-    "orgs": [
-     {
-      "name": "충청북도교육청",
-      "id": null
-     }
-    ]
-   },
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724177",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
    "id": "9addf9eb-3d6b-4ce0-8647-beaaac0d3920",
    "title": "충북도, 내년 축사 현대화 · 산란계 사육공간 확충에 328억",
    "type": "뉴스",
@@ -14071,7 +13846,6 @@
    "featuring": [],
    "other_fields": {
     "prev_record": "bb4f6e91-425b-4591-a637-923dbe2c9a24",
-    "prev_auto": "함께 [] · 단어 ['무인', '수색', '수중', '해광호', '해군']",
     "sources": [
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724736",
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724647"
@@ -14085,7 +13859,8 @@
       "name": "대한민국 해군",
       "id": "b2ac2449-0386-41df-a6f9-7326e60d38ef"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-28 · YTN · https://www.ytn.co.kr/_ln/0115_202611280433070673"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724736",
    "source": "뉴스",
@@ -14433,39 +14208,6 @@
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
   {
-   "id": "20a2fa19-e794-4b96-b99d-9e5120068d3f",
-   "title": "킬러스 데이브 큐닝, 뇌졸중 이겨 냈다고 밝힘",
-   "type": "뉴스",
-   "date": "2026-11-26",
-   "parent": [
-    {
-     "id": "6e1ed2fd-85bd-4444-9281-e31fc434e908",
-     "category": "인물",
-     "name": "Dave Keuning"
-    }
-   ],
-   "summary": "킬러스 기타리스트가 2주 전 큰 뇌졸중으로 수술을 받았고 의사가 생존 확률을 40%로 봤다고 인스타그램에 씀",
-   "why": "뇌혈전이 오른쪽 뇌의 피를 막음",
-   "how": "병원 도착 때 한쪽 눈이 안 보이고 왼쪽 몸이 마비됐으나 회복. 수술 뒤 기타부터 쳐 봤고 예전처럼 친다고 함. 아내 · 밴드 동료에게 감사",
-   "content": null,
-   "places": [],
-   "featuring": [
-    {
-     "name": "The Killers",
-     "id": "e0728cdc-3a86-4e1a-9533-cb629848c3ff"
-    }
-   ],
-   "other_fields": {
-    "sources": [
-     "https://www.nme.com/news/music/the-killers-dave-keuning-speaks-out-after-surviving-a-life-threatening-stroke-3977135",
-     "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/"
-    ]
-   },
-   "url": "https://www.nme.com/news/music/the-killers-dave-keuning-speaks-out-after-surviving-a-life-threatening-stroke-3977135",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
    "id": "7ef104a5-90da-4b86-b83e-0724959a9271",
    "title": "태백 구문소동 버섯 재배농장 화재",
    "type": "뉴스",
@@ -14569,8 +14311,7 @@
    "places": [
     {
      "name": "달아항",
-     "id": "bc304c57-b38a-4185-9c8b-be0d98b3fc4b",
-     "auto": true
+     "id": "bc304c57-b38a-4185-9c8b-be0d98b3fc4b"
     },
     {
      "name": "산양읍",
@@ -14652,7 +14393,8 @@
       "name": "더불어민주당",
       "id": "ad10c0cf-7884-490a-82b1-feb9d72682c2"
      }
-    ]
+    ],
+    "prev_record": "b27070cb-2949-42d3-afe2-2753e7485f75"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724270",
    "source": "뉴스",
@@ -14690,7 +14432,7 @@
      "id": null
     },
     {
-     "name": "Jensen Huang",
+     "name": "젠슨 황",
      "id": "8505e922-0921-452c-8ce2-25c88f761d81"
     }
    ],
@@ -14793,7 +14535,7 @@
      "id": null
     },
     {
-     "name": "Jensen Huang",
+     "name": "젠슨 황",
      "id": "8505e922-0921-452c-8ce2-25c88f761d81"
     }
    ],
@@ -14945,7 +14687,7 @@
     ],
     "orgs": [
      {
-      "name": "내란특별검사팀",
+      "name": "내란 특별검사팀",
       "id": null
      }
     ]
@@ -15015,8 +14757,7 @@
    "places": [
     {
      "name": "킨텍스",
-     "id": "b36f89dc-adb9-4cfe-809e-818c5b877716",
-     "auto": true
+     "id": "b36f89dc-adb9-4cfe-809e-818c5b877716"
     }
    ],
    "featuring": [
@@ -15215,7 +14956,7 @@
    ],
    "summary": "포켓몬 컴퍼니가 리코와 로이가 나오는 새 시즌을 2027년 10월 TV 도쿄에서 시작한다고 발표",
    "why": null,
-   "how": "지금 「Wonder Voyage」 편은 12월 4 · 11 · 18일 3화 남음. 애니 30주년 기념 새 프로그램이 1월 8일 시작, 나니와단시 · 레인보우가 MC",
+   "how": "지금 「Wonder Voyage」 편은 12월 4 · 11 · 18일 3화 남음. 애니 30주년 기념 새 프로그램이 1월 8일 시작, なにわ男子 · 레인보우가 MC",
    "content": null,
    "places": [],
    "featuring": [
@@ -15237,7 +14978,8 @@
       "name": "TV Tokyo",
       "id": "0863ae00-2112-4160-9a67-dd8af2d3cded"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-27 · www.polygon.com · https://www.polygon.com/new-pokemon-anime/"
    },
    "url": "https://www.animenewsnetwork.com/news/2026-11-27/pokemon-anime-gets-new-season-featuring-liko-roy-in-october-2027/.244257",
    "source": "뉴스",
@@ -15441,44 +15183,6 @@
    "added_at": "2026-11-28T01:51:25.208825+00:00"
   },
   {
-   "id": "f7f48ac4-6496-4393-b7d5-441654061e4a",
-   "title": "핑클 「화이트」 리메이크 스페셜 앨범 비디오 티저",
-   "type": "기타",
-   "date": "2026-11-27",
-   "parent": [
-    {
-     "id": "d61a7336-88de-4fdb-a58f-3e41c3fae2d5",
-     "category": "단체",
-     "name": "온앤오프"
-    }
-   ],
-   "summary": "27일 0시 트리 앞 파티 분위기의 비디오 티저로 리메이크 시즌송 일부를 들려줌",
-   "why": null,
-   "how": "1월 9~10일 서울 KBS 아레나 단독 콘서트로 새해를 엶",
-   "content": null,
-   "places": [
-    {
-     "name": "KBS 아레나",
-     "id": "48fa9dd0-d222-4159-9e48-58af0a11e879",
-     "auto": true
-    }
-   ],
-   "featuring": [
-    {
-     "name": "핑클",
-     "id": "3af0a682-3696-46df-b9b4-1ba55b2a7b1a"
-    }
-   ],
-   "other_fields": {
-    "sources": [
-     "https://www.chosun.com/entertainments/music/2026/11/27/MRTDGNBWGYYGMNLDGZTGMZTEGQ/"
-    ]
-   },
-   "url": "https://www.chosun.com/entertainments/music/2026/11/27/MRTDGNBWGYYGMNLDGZTGMZTEGQ/",
-   "source": "뉴스",
-   "added_at": "2026-11-28T01:51:25.208825+00:00"
-  },
-  {
    "id": "8daf1aad-e91b-46c4-84da-fd65a95edc9b",
    "title": "하하 첫 단독 팬콘서트 12월 5일 대구 공연 연기",
    "type": "뉴스",
@@ -15582,8 +15286,7 @@
    "places": [
     {
      "name": "여의도공원",
-     "id": "37c93d1d-b7d6-4d3f-9ce3-2f5fa8d1e876",
-     "auto": true
+     "id": "37c93d1d-b7d6-4d3f-9ce3-2f5fa8d1e876"
     }
    ],
    "featuring": [],
@@ -15980,7 +15683,8 @@
       "name": "두산에너빌리티",
       "id": "0ef56f1e-a516-4aaa-88ff-fbd9d04b955f"
      }
-    ]
+    ],
+    "prev_record": "4b35d471-a5ed-4875-b10a-d42e96004406"
    },
    "url": "https://www.yna.co.kr/view/AKR20261127031300003",
    "source": "뉴스",
@@ -16221,8 +15925,7 @@
    "places": [
     {
      "name": "청와대",
-     "id": "5a4daf53-6e50-46b3-878b-5501d1370c44",
-     "auto": true
+     "id": "5a4daf53-6e50-46b3-878b-5501d1370c44"
     }
    ],
    "featuring": [
@@ -16319,8 +16022,7 @@
     },
     {
      "name": "China",
-     "id": "49386dfc-092b-4a70-ae69-e361d1116300",
-     "auto": true
+     "id": "49386dfc-092b-4a70-ae69-e361d1116300"
     }
    ],
    "featuring": [
@@ -16606,7 +16308,7 @@
     ],
     "orgs": [
      {
-      "name": "인천서부경찰서",
+      "name": "인천 서부경찰서",
       "id": null
      }
     ]
@@ -16667,7 +16369,6 @@
    "places": [],
    "featuring": [],
    "other_fields": {
-    "prev_record": "b1f7e426-aca5-4cbc-94eb-d792109aa05d",
     "sources": [
      "https://www.bbc.co.uk/news/articles/c38x05jrjnx7o?at_medium=RSS&at_campaign=rss",
      "https://www.bbc.co.uk/news/articles/c60mdl2y2w3do?at_medium=RSS&at_campaign=rss"
@@ -17869,7 +17570,7 @@
   {
    "id": "2cada87a-30c7-45a6-b4dc-0aeb15f23d92",
    "name": "Hatsune Miku",
-   "category": "작품",
+   "category": "인물",
    "alias": "初音ミク, 하츠네 미쿠, 하쓰네 미쿠, 미쿠, CV01, Miku",
    "disambig": "크립톤 퓨처 미디어의 음성 합성 소프트웨어 · 버추얼 싱어 캐릭터(2007~)",
    "country_tags": [
@@ -17879,20 +17580,24 @@
     "name_local": "初音ミク",
     "name_en": "Hatsune Miku",
     "name_ko": "하츠네 미쿠",
-    "medium": "기타",
-    "genre": "음악",
-    "release_date": "2007-08-31",
-    "production": "クリプトン・フューチャー・メディア(Crypton Future Media)",
-    "creator": "KEI(캐릭터 그림)",
-    "cast": "藤田咲(목소리 원천)",
-    "synopsis": "야마하 보컬로이드 2 엔진으로 만든 음성 합성 소프트웨어이자, 청록색 트윈테일의 16세 소녀로 그려진 캐릭터다. 성우 후지타 사키의 목소리를 바탕으로 하며, 수많은 창작곡과 홀로그램 콘서트로 버추얼 아이돌이 됐다.",
+    "medium": "",
+    "genre": "",
+    "release_date": "",
+    "production": "",
+    "creator": "",
+    "cast": "",
+    "synopsis": "",
     "website": "https://ec.crypton.co.jp/pages/prod/vocaloid/cv01_us",
-    "summary": "2007-08-31 발매한 보컬로이드 음원 · 캐릭터. 최신판 Hatsune Miku V6(2026-04)",
+    "summary": "2007-08-31 발매한 보컬로이드 음원 · 캐릭터(버추얼 가수) — 목소리 원천 성우 후지타 사키(藤田咲), 캐릭터 그림 KEI. 최신판 Hatsune Miku V6(2026-04)",
     "sources": [
      "https://www.wikidata.org/wiki/Q552682",
      "https://en.wikipedia.org/wiki/Hatsune_Miku",
      "https://news.yahoo.co.jp/articles/eb063071adcc4ebe63d01f21b85730496fee7614"
-    ]
+    ],
+    "occupation": "가수",
+    "organization": "Crypton Future Media",
+    "debut_date": "2007-08-31",
+    "activity": "솔로"
    },
    "source_url": "https://www.wikidata.org/wiki/Q552682",
    "links": [
@@ -19587,6 +19292,12 @@
    },
    "source_url": "https://www.wikidata.org/wiki/Q1075328",
    "links": [
+    {
+     "id": "567c5b69-55b4-4a5e-8d21-3ae7f74b1cff",
+     "category": "작품",
+     "name": "Akashiya Santa no Shijō Saidai no Christmas Present Show",
+     "rel": "APPEARED_IN"
+    },
     {
      "id": "382fbd45-82db-45a4-8199-e51d8ce6d0f0",
      "category": "허브",
@@ -22214,7 +21925,7 @@
   {
    "batch": "참가격",
    "category": "위성",
-   "count": 25620
+   "count": 26798
   }
  ]
 }
