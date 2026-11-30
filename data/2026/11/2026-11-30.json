@@ -1,11 +1,11 @@
 {
  "date": "2026-11-30",
  "timezone": "Asia/Seoul",
- "exported_at": "2026-11-30T02:07:43+00:00",
+ "exported_at": "2026-11-30T02:41:23+00:00",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org) — each value keeps its own source (url / source_url)",
  "counts": {
-  "updates": 213,
-  "new_planets": 111,
+  "updates": 214,
+  "new_planets": 114,
   "bulk_added": 0
  },
  "updates": [
@@ -1809,7 +1809,7 @@
    "featuring": [
     {
      "name": "린",
-     "id": null
+     "id": "bbf73e34-0a91-44b3-9bac-5070209700d7"
     },
     {
      "name": "김장훈",
@@ -8224,6 +8224,76 @@
    "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
    "source": "뉴스",
    "added_at": "2026-11-30T01:46:26.641635+00:00"
+  },
+  {
+   "id": "f05983ef-5630-491a-80ed-b849040bd73b",
+   "title": "「魔法の姉妹ルルットリリィ」 전국 로프트 5곳 순회 POP UP STORE",
+   "type": "행사",
+   "date": "2026-12-25",
+   "parent": [
+    {
+     "id": "ab843345-576b-47be-ad70-92df683d9166",
+     "category": "작품",
+     "name": "Magical Sisters LuluttoLilly"
+    }
+   ],
+   "summary": "우메다 로프트를 시작으로 기치조지 · 사카에 · 요코하마 · 센다이 로프트를 돌며 여는 팝업, 메인 비주얼은 모아 · 원스모아",
+   "why": null,
+   "how": "우메다 12-25~1-17 · 기치조지 1-26~2-11 · 사카에 2-20~3-8 · 요코하마 3-19~4-4 · 센다이 4-15~4-29. 미니 캐릭터 「착ぐるみ ver.」 · 「아이돌 ver.」 공개, 최종화 전 12-18 감독 X 스페이스",
+   "content": null,
+   "places": [
+    {
+     "name": "梅田ロフト",
+     "id": null
+    },
+    {
+     "name": "吉祥寺ロフト",
+     "id": null
+    },
+    {
+     "name": "栄ロフト",
+     "id": null
+    },
+    {
+     "name": "横浜ロフト",
+     "id": null
+    },
+    {
+     "name": "仙台ロフト",
+     "id": null
+    },
+    {
+     "name": "Osaka",
+     "id": "c8d2cb1c-5e86-424a-96e7-24f59e87e5c6"
+    },
+    {
+     "name": "Musashino",
+     "id": "26443e21-807c-48bb-be2e-39c411410919"
+    },
+    {
+     "name": "Nagoya",
+     "id": "a2f64a0e-f2fc-4ad3-bffe-698fa01f0b9f"
+    },
+    {
+     "name": "Yokohama",
+     "id": "654ffe51-fcd9-4e7c-a9aa-3ddfd20513ef"
+    },
+    {
+     "name": "Sendai",
+     "id": "068aa323-570c-4867-8aa0-c377063a7756"
+    }
+   ],
+   "featuring": [],
+   "other_fields": {
+    "end_date": "2027-04-29",
+    "sources": [
+     "https://news.yahoo.co.jp/articles/6a337cf6a5d9a1c0a97a7b5499b44501055ceeec",
+     "https://v-storage.jp/anime/etc-anime/291897/"
+    ]
+   },
+   "url": "https://news.yahoo.co.jp/articles/6a337cf6a5d9a1c0a97a7b5499b44501055ceeec",
+   "source": "뉴스",
+   "added_at": "2026-11-30T02:32:36.807202+00:00"
   }
  ],
  "new_planets": [
@@ -13205,6 +13275,156 @@
     }
    ],
    "added_at": "2026-11-30T01:37:14.967415+00:00"
+  },
+  {
+   "id": "ab843345-576b-47be-ad70-92df683d9166",
+   "name": "Magical Sisters LuluttoLilly",
+   "category": "작품",
+   "alias": "魔法の姉妹ルルットリリィ, 마법의 자매 루룻토리리, 마법의 자매 루루토리리, LuluttoLilly, ルルットリリィ",
+   "disambig": "스튜디오 피에로 「피에로 마법소녀 시리즈」 여섯째 작품인 일본 TV 애니(2026-04-05~ 도쿄MX, 분할 2쿨, 제2쿨 10-04~)",
+   "country_tags": [
+    "Japan"
+   ],
+   "fields": {
+    "name_en": "Magical Sisters LuluttoLilly",
+    "medium": "애니메이션",
+    "genre": "판타지, 일상",
+    "release_date": "2026-04-05",
+    "platform": "Tokyo MX",
+    "production": "Studio Pierrot",
+    "director": "道解慎太郎(도게 신타로)",
+    "creator": "柿原優子(시리즈 구성 · 각본), 原作 スタジオぴえろ · バンダイナムコフィルムワークス",
+    "cast": "橘めい(노노야마 후 · 콘페토 릴리), 小鹿なお(노노야마 루이 · 마슈 룰루), 七海ひろき(우구이스), 茅野愛衣(아즈키), 和泉風花(간다치 도코), 廣原ふう(아오조노 세나), 根本京里(아라키 아사히), 八乙女光(미터), 天﨑滉平(세오 쇼타), 杉田智和(간다치 야스오)",
+    "synopsis": "초등학생 후와 중학생 루이는 한때 사이좋던 자매였지만 요즘은 마음의 거리가 멀어졌다. 어느 날 두 사람은 각자 마법의 힘을 얻어 어른 모습으로 변신해 아이돌로 활동하게 되는데, 마법은 1년 동안만 쓸 수 있고 누구에게도 들켜선 안 된다. 둘은 서로가 상대 아이돌이라는 사실을 모른 채 무대에 선다.",
+    "website": "https://www.luluttolilly.com/",
+    "summary": "「크리미 마미」로 시작한 피에로 마법소녀 시리즈의 「팬시 라라」(1998) 뒤 28년 만의 새 작품, 오프닝은 ILLIT 「Bubee」(제1쿨) · 「Swingin' Magic」(제2쿨)",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Magical_Sisters_LuluttoLilly",
+     "https://ja.wikipedia.org/wiki/魔法の姉妹ルルットリリィ",
+     "https://v-storage.jp/anime/etc-anime/291897/",
+     "https://www.luluttolilly.com/",
+     "https://www.wikidata.org/wiki/Q126936172",
+     "https://www.oricon.co.jp/anime/1241/"
+    ]
+   },
+   "source_url": "https://www.wikidata.org/wiki/Q126936172",
+   "links": [
+    {
+     "id": "65c07ebb-6edc-4aae-8c1b-f6bf39657fa8",
+     "category": "허브",
+     "name": "Japan Animation",
+     "rel": "IS_A"
+    }
+   ],
+   "added_at": "2026-11-30T02:32:08.887781+00:00"
+  },
+  {
+   "id": "2ee197d0-a4d1-4a23-bd39-a1f688a0b278",
+   "name": "May Tachibana",
+   "category": "인물",
+   "alias": "橘めい, 橘 めい, たちばな めい, 다치바나 메이, 타치바나 메이, Tachibana May, Mei Tachibana",
+   "disambig": "일본의 성우(2008년생, 도쿄 출신, 아뮤즈 크리에이티브 스튜디오 소속), 「魔法の姉妹ルルットリリィ」 노노야마 후 · 콘페토 릴리 역(첫 주연)",
+   "country_tags": [
+    "Japan"
+   ],
+   "fields": {
+    "name_ko": "다치바나 메이",
+    "name_en": "May Tachibana",
+    "birth_date": "2008-11-19",
+    "birthplace": "東京都",
+    "nationality": "일본",
+    "gender": "여성",
+    "occupation": "성우",
+    "organization": "アミューズクリエイティブスタジオ(Amuse Creative Studio, 아뮤즈)",
+    "active_years": "2025~",
+    "debut_date": "2025",
+    "debut_work": "VIRTUAL GIRL @ WORLD'S END(マキ, 게임)",
+    "notable_works": "ハニーレモンソーダ(2025, ミカリン, 첫 TV 애니), 魔法の姉妹ルルットリリィ(2026, 野々山風 · こんぺとリリィ, 첫 주연), 鉄道娘(テツリョー!)(2026, 佐多みさき), BanG Dream! Our Notes(須賀蕾華, 게임)",
+    "website": "https://www.amuse.co.jp/artist/A9019/index.html",
+    "sns": "https://x.com/May_o_o_T",
+    "summary": "2025년 고등학생 때 게임 「VIRTUAL GIRL @ WORLD'S END」로 데뷔한 아뮤즈 소속 성우, 「루룻토리리」 노노야마 후 역으로 첫 주연",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/橘めい",
+     "https://en.wikipedia.org/wiki/May_Tachibana",
+     "https://www.amuse.co.jp/artist/A9019/index.html",
+     "https://www.wikidata.org/wiki/Q137169157"
+    ]
+   },
+   "source_url": "https://www.wikidata.org/wiki/Q137169157",
+   "links": [
+    {
+     "id": "e7efda87-9377-4f0e-983f-aa4a5d42b2ca",
+     "category": "장소",
+     "name": "Tokyo",
+     "rel": "BORN_IN"
+    },
+    {
+     "id": "ab843345-576b-47be-ad70-92df683d9166",
+     "category": "작품",
+     "name": "Magical Sisters LuluttoLilly",
+     "rel": "APPEARED_IN"
+    },
+    {
+     "id": "382fbd45-82db-45a4-8199-e51d8ce6d0f0",
+     "category": "허브",
+     "name": "Japan Entertainer",
+     "rel": "IS_A"
+    }
+   ],
+   "added_at": "2026-11-30T02:32:08.887781+00:00"
+  },
+  {
+   "id": "4a71239a-0e96-4db6-937c-1e3d616fdda0",
+   "name": "Nao Ojika",
+   "category": "인물",
+   "alias": "小鹿なお, 小鹿 なお, おじか なお, 오지카 나오, Ojika Nao, OJIKA NAO",
+   "disambig": "일본의 성우(8월 9일생, 아이치현 출신, 아이엠엔터프라이즈 소속), 「学園アイドルマスター」 쓰키무라 데마리 · 「魔法の姉妹ルルットリリィ」 노노야마 루이 · 마슈 룰루 역",
+   "country_tags": [
+    "Japan"
+   ],
+   "fields": {
+    "name_ko": "오지카 나오",
+    "name_en": "Nao Ojika",
+    "birthplace": "愛知県",
+    "nationality": "일본",
+    "gender": "여성",
+    "occupation": "성우",
+    "organization": "アイムエンタープライズ(I'm Enterprise)",
+    "active_years": "2021~",
+    "education": "日本ナレーション演技研究所",
+    "notable_works": "SSSS.DYNAZENON(2021, 女子生徒β), 学園アイドルマスター(月村手毬), 魔法の姉妹ルルットリリィ(2026, 野々山流 · ましゅールル), ゴーストコンサート missing Songs(西園寺楓), 恋せよまやかし天使ども(桂おとぎ)",
+    "website": "https://www.imenterprise.jp/profile.php?id=149",
+    "sns": "https://x.com/ojikanao0809",
+    "summary": "2019년 아이엠엔터프라이즈에 들어간 성우, 「학원 아이돌마스터」 쓰키무라 데마리 · 「루룻토리리」 노노야마 루이 역",
+    "sources": [
+     "https://ja.wikipedia.org/wiki/小鹿なお",
+     "https://www.imenterprise.jp/profile.php?id=149",
+     "https://dic.nicovideo.jp/a/小鹿なお",
+     "https://www.wikidata.org/wiki/Q124884944"
+    ]
+   },
+   "source_url": "https://www.wikidata.org/wiki/Q124884944",
+   "links": [
+    {
+     "id": "2e742e33-fc01-48d6-9a2c-d08b27476da3",
+     "category": "장소",
+     "name": "Aichi",
+     "rel": "BORN_IN"
+    },
+    {
+     "id": "382fbd45-82db-45a4-8199-e51d8ce6d0f0",
+     "category": "허브",
+     "name": "Japan Entertainer",
+     "rel": "IS_A"
+    },
+    {
+     "id": "ab843345-576b-47be-ad70-92df683d9166",
+     "category": "작품",
+     "name": "Magical Sisters LuluttoLilly",
+     "rel": "APPEARED_IN"
+    }
+   ],
+   "added_at": "2026-11-30T02:32:08.887781+00:00"
   }
  ],
  "bulk_added": []
