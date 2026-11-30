@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "timezone": "Asia/Seoul",
- "exported_at": "2026-11-29T04:31:12+00:00",
+ "exported_at": "2026-11-30T02:07:41+00:00",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org) — each value keeps its own source (url / source_url)",
  "counts": {
   "updates": 181,
@@ -58,7 +58,8 @@
     "sources": [
      "https://news.yahoo.co.jp/articles/443c2737abe4d7171671b1b7c6e96c1ca36853a8",
      "https://news.yahoo.co.jp/articles/77693d41b3aa8bc18b1b5425d98674ca9460c88f"
-    ]
+    ],
+    "related_coverage": "2026-11-29 · リアルサウンド · https://news.yahoo.co.jp/articles/e1bbec890ef9923c44b65ac86a79eb91326ee8ae"
    },
    "url": "https://news.yahoo.co.jp/articles/443c2737abe4d7171671b1b7c6e96c1ca36853a8",
    "source": "뉴스",
@@ -157,7 +158,8 @@
       "name": "CBS",
       "id": "f2de7b99-cbba-4c5f-9def-61bd207952bf"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-28 · Rolling Stone · https://www.rollingstone.com/music/music-country/dolly-parton-tribute-soul-train-awards-mickey-guyton-1235665570/"
    },
    "url": "https://www.billboard.com/lists/soul-train-awards-2026-recap-tyla-partynextdoor/",
    "source": "뉴스",
@@ -749,7 +751,8 @@
     "sources": [
      "https://sports.donga.com/ent/article/all/20261128/135106955/1",
      "https://www.chosun.com/entertainments/broadcast/2026/11/28/GZRTINLEMU3WIOBYHAYTINRYMY/"
-    ]
+    ],
+    "related_coverage": "2026-11-29 · 조선일보(OSEN) · https://www.chosun.com/entertainments/broadcast/2026/11/29/HFRGKMJTGZTGMZRWMM2TCNRSMM/\n2026-11-29 · 조선일보(OSEN) · https://www.chosun.com/entertainments/broadcast/2026/11/29/GZSDQYLGMZRDEYJYHAYDANJYG4/\n2026-11-29 · 스포츠동아 · https://sports.donga.com/ent/article/all/20261129/135110420/1\n2026-11-29 · 조선일보(OSEN) · https://www.chosun.com/entertainments/broadcast/2026/11/29/MRTGKMBZGBSTEZBSME4DSNZRG4/\n2026-11-29 · 스포츠동아 · https://sports.donga.com/ent/article/all/20261129/135110947/1"
    },
    "url": "https://sports.donga.com/ent/article/all/20261128/135106955/1",
    "source": "뉴스",
@@ -1001,7 +1004,8 @@
       "name": "Nippon Television",
       "id": "0194427e-ab8f-403d-8a60-c29e83c82749"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-29 · vois ヴォイス · https://news.yahoo.co.jp/articles/08eacf57d6088333c1695849be530e84236d0591"
    },
    "url": "https://news.yahoo.co.jp/articles/3754d535fe268bfb266fee99b6dbbcd17eb2fe33",
    "source": "뉴스",
@@ -1178,7 +1182,8 @@
       "name": "Fuji Television",
       "id": "c830f7b0-7e8d-4445-a2f0-954fe93a5def"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-29 · TV LIFE web · https://news.yahoo.co.jp/articles/0e1c063406ed8df2cdeac11673bbdbc0c7cbfe5e"
    },
    "url": "https://news.yahoo.co.jp/articles/57e07757c09e276fdc3bc1ccbae64c8f39451a63",
    "source": "뉴스",
@@ -1727,7 +1732,8 @@
    "other_fields": {
     "sources": [
      "https://sports.donga.com/ent/article/all/20261128/135107309/1"
-    ]
+    ],
+    "related_coverage": "2026-11-29 · 조선일보(OSEN) · https://www.chosun.com/entertainments/broadcast/2026/11/29/GQZTAMBSMIZTQNTEMU3DMMBSGU/\n2026-11-29 · 뉴시스 · https://www.newsis.com/view/NISX20261129_0003887825"
    },
    "url": "https://sports.donga.com/ent/article/all/20261128/135107309/1",
    "source": "뉴스",
@@ -1759,7 +1765,8 @@
    "other_fields": {
     "sources": [
      "https://www.chosun.com/entertainments/broadcast/2026/11/28/MNSDOMLEGU3DAMJWMU4TSZJXGQ/"
-    ]
+    ],
+    "related_coverage": "2026-11-28 · 조선일보(OSEN) · https://www.chosun.com/entertainments/broadcast/2026/11/29/G4ZDKNDDMU4TEMLEGE2GMNTFGM/"
    },
    "url": "https://www.chosun.com/entertainments/broadcast/2026/11/28/MNSDOMLEGU3DAMJWMU4TSZJXGQ/",
    "source": "뉴스",
@@ -1796,7 +1803,8 @@
     "sources": [
      "https://www.chosun.com/entertainments/broadcast/2026/11/28/G4ZTQMZXME4TMZJUMFRTSNTBGI/",
      "https://www.newsis.com/view/NISX20261128_0003887234"
-    ]
+    ],
+    "related_coverage": "2026-11-28 · 뉴시스 · https://www.newsis.com/view/NISX20261129_0003887408\n2026-11-28 · 조선일보(OSEN) · https://www.chosun.com/entertainments/broadcast/2026/11/29/GYZTCNRSGVSGENTDGYYTMZBUGI/\n2026-11-28 · 조선일보(OSEN) · https://www.chosun.com/entertainments/broadcast/2026/11/30/GYYTIYJVMU3DSYTCGNQWCNLFGA/\n2026-11-28 · 중앙일보 · https://www.joongang.co.kr/article/25482928\n2026-11-28 · 노컷뉴스 · https://www.nocutnews.co.kr/news/6614083"
    },
    "url": "https://www.chosun.com/entertainments/broadcast/2026/11/28/G4ZTQMZXME4TMZJUMFRTSNTBGI/",
    "source": "뉴스",
@@ -1857,7 +1865,8 @@
     "sources": [
      "https://sports.donga.com/ent/article/all/20261128/135107376/1",
      "https://sports.donga.com/ent/article/all/20261128/135106916/1"
-    ]
+    ],
+    "related_coverage": "2026-11-28 · 조선일보(OSEN) · https://www.chosun.com/entertainments/broadcast/2026/11/29/GM2GIMBYMNSTQNZYGRSDQYRRGM/"
    },
    "url": "https://sports.donga.com/ent/article/all/20261128/135107376/1",
    "source": "뉴스",
@@ -1913,7 +1922,8 @@
      "https://sports.donga.com/ent/article/all/20261128/135107031/1",
      "https://www.chosun.com/entertainments/broadcast/2026/11/29/HAZTEN3CMY3TCMLCMFSTGZBYGI/",
      "https://www.chosun.com/entertainments/broadcast/2026/11/29/HA3GGNJUG44TGMTDGE2DEMDFHA/"
-    ]
+    ],
+    "related_coverage": "2026-11-28 · 조선일보(OSEN) · https://www.chosun.com/entertainments/broadcast/2026/11/29/HAZTEN3CMY3TCMLCMFSTGZBYGI/\n2026-11-28 · 스포츠동아 · https://sports.donga.com/ent/article/all/20261129/135108072/1"
    },
    "url": "https://sports.donga.com/ent/article/all/20261128/135106781/1",
    "source": "뉴스",
@@ -2175,7 +2185,8 @@
     "sources": [
      "https://sports.donga.com/ent/article/all/20261128/135106849/1",
      "https://sports.donga.com/ent/article/all/20261128/135107397/1"
-    ]
+    ],
+    "related_coverage": "2026-11-28 · 스포츠동아 · https://sports.donga.com/ent/article/all/20261129/135110692/1"
    },
    "url": "https://sports.donga.com/ent/article/all/20261128/135106849/1",
    "source": "뉴스",
@@ -2682,7 +2693,8 @@
     "sources": [
      "https://www.chosun.com/entertainments/broadcast/2026/11/28/GI4WGMJYMVRGEZTGMUYDCZJWGE/",
      "https://www.newsis.com/view/NISX20261128_0003887026"
-    ]
+    ],
+    "related_coverage": "2026-11-29 · 뉴시스 · https://www.newsis.com/view/NISX20261127_0003886928\n2026-11-28 · 스포츠동아 · https://sports.donga.com/ent/article/all/20261129/135108244/1\n2026-11-28 · 조선일보(OSEN) · https://www.chosun.com/entertainments/music/2026/11/29/GU3TOZLCMFRDMMRWGZRTSNJZGQ/\n2026-11-28 · 조선일보(OSEN) · https://www.chosun.com/entertainments/broadcast/2026/11/29/MIZTOOJSHA4TSZTEGBSTOZRUGU/\n2026-11-28 · 조선일보(OSEN) · https://www.chosun.com/entertainments/broadcast/2026/11/29/MY2DMOJUGYYTAOBVHE4TSYRVG4/"
    },
    "url": "https://www.chosun.com/entertainments/broadcast/2026/11/28/GI4WGMJYMVRGEZTGMUYDCZJWGE/",
    "source": "뉴스",
@@ -2932,7 +2944,8 @@
       "name": "청와대",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-11-29 · MBC · https://imnews.imbc.com/replay/2026/nwtoday/article/6869378_37012.html"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725113",
    "source": "뉴스",
@@ -3494,11 +3507,11 @@
    "featuring": [
     {
      "name": "알리",
-     "id": null
+     "id": "5a2d2e54-4938-4313-afad-efd72aa9e981"
     },
     {
      "name": "유엔젤보이스",
-     "id": null
+     "id": "f58f3ab1-7384-4807-bd22-d7b124b2a615"
     }
    ],
    "other_fields": {
@@ -3825,7 +3838,8 @@
      "https://www.yna.co.kr/view/AKR20261128004300099",
      "https://www.ytn.co.kr/_ln/0104_202611280435350050",
      "https://www.ytn.co.kr/_ln/0134_202611281417178673"
-    ]
+    ],
+    "related_coverage": "2026-11-29 · 연합뉴스 · https://www.yna.co.kr/view/AKR20261129041700704"
    },
    "url": "https://www.yna.co.kr/view/AKR20261128004300099",
    "source": "뉴스",
@@ -4549,7 +4563,8 @@
       "name": "부산대학교",
       "id": "9c2f4330-16cc-494e-a19b-9fa6788fc131"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-29 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725330\n2026-11-29 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725490"
    },
    "url": "https://www.yna.co.kr/view/AKR20261128040851051",
    "source": "뉴스",
@@ -4673,7 +4688,8 @@
       "name": "부산항만공사",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-11-29 · 노컷뉴스 · https://www.nocutnews.co.kr/news/6614212"
    },
    "url": "https://www.yna.co.kr/view/AKR20261127075100051",
    "source": "뉴스",
@@ -4770,7 +4786,8 @@
       "name": "Bloomberg",
       "id": "2c7683c6-ee2b-4618-8c27-f79c2edff1f7"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-29 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8725353"
    },
    "url": "https://www.yna.co.kr/view/AKR20261128002400072",
    "source": "뉴스",
@@ -4890,7 +4907,8 @@
       "name": "산림청",
       "id": "33b86790-655e-4437-a35c-8f30c92fe2e7"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-29 · MBC · https://imnews.imbc.com/replay/2026/nwtoday/article/6869380_37012.html\n2026-11-29 · 중앙일보 · https://www.joongang.co.kr/article/25482885"
    },
    "url": "https://www.yna.co.kr/view/AKR20261128034700063",
    "source": "뉴스",
@@ -5721,7 +5739,8 @@
       "name": "개인정보보호위원회",
       "id": "1571bb4f-7c39-4332-b2d9-cb410ea8c485"
      }
-    ]
+    ],
+    "related_coverage": "2026-11-29 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8725302\n2026-11-29 · 노컷뉴스 · https://www.nocutnews.co.kr/news/6614145"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725155",
    "source": "뉴스",
@@ -6524,7 +6543,8 @@
       "name": "미국 의회",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-11-29 · 뉴시스 · https://www.newsis.com/view/NISX20261129_0003887429\n2026-11-29 · 한겨레 · https://www.hani.co.kr/arti/international/america/1289571.html"
    },
    "url": "https://www.ytn.co.kr/_ln/0104_202611282259075125",
    "source": "뉴스",
@@ -6672,7 +6692,8 @@
       "name": "이밋하우스",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-11-29 · 스포츠동아 · https://sports.donga.com/ent/article/all/20261129/135108407/1"
    },
    "url": "https://www.newsis.com/view/NISX20261128_0003886979",
    "source": "뉴스",
@@ -7466,7 +7487,8 @@
       "name": "드림어스컴퍼니",
       "id": "e17167b7-329f-42a5-8109-2c2c8df3feea"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-03 · 스포츠동아 · https://sports.donga.com/ent/article/all/20261129/135109251/1"
    },
    "url": "https://www.newsis.com/view/NISX20261127_0003886937",
    "source": "뉴스",
@@ -11381,6 +11403,12 @@
    },
    "source_url": "https://www.wikidata.org/wiki/Q5355565",
    "links": [
+    {
+     "id": "2c7ca656-8f32-44a2-a454-358082490601",
+     "category": "단체",
+     "name": "Kis-My-Ft2",
+     "rel": "MEMBER_OF"
+    },
     {
      "id": "ea9ba2ee-8781-4076-9d7d-736040917f47",
      "category": "허브",
