@@ -1,7 +1,7 @@
 {
  "date": "2026-12-02",
  "timezone": "Asia/Seoul",
- "exported_at": "2026-12-02T03:04:36+00:00",
+ "exported_at": "2026-12-03T01:58:11+00:00",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org) — each value keeps its own source (url / source_url)",
  "counts": {
   "updates": 545,
@@ -233,7 +233,8 @@
     "sources": [
      "https://www.yna.co.kr/view/AKR20261201130000053",
      "https://www.nocutnews.co.kr/news/6615527"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · YTN · https://www.ytn.co.kr/_ln/0115_202612021335468671"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201130000053",
    "source": "뉴스",
@@ -473,7 +474,8 @@
     "end_date": "2026-12-10",
     "sources": [
      "https://www.lucianopignataro.it/a/avpn-la-pizza-ci-mette-la-faccia-220-volti-di-16-paesi-nelle-strade-di-napoli/305944/"
-    ]
+    ],
+    "related_coverage": "2026-12-01 · Luciano Pignataro Wine & Food Blog · https://www.lucianopignataro.it/a/da-martedi-1-a-giovedi-10-dicembre-avpn-presenta-la-pizza-ci-mette-la-faccia-i-maestri-pizzaioli-di-tutto-il-mondo-si-raccontano-in-una-mostra-fotografica-tra-le-strade-d/305748/"
    },
    "url": "https://www.lucianopignataro.it/a/avpn-la-pizza-ci-mette-la-faccia-220-volti-di-16-paesi-nelle-strade-di-napoli/305944/",
    "source": "뉴스",
@@ -840,7 +842,8 @@
    "other_fields": {
     "sources": [
      "https://www.ytn.co.kr/_ln/0103_202612012311276650"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · YTN · https://www.ytn.co.kr/_ln/0103_202612020811260829"
    },
    "url": "https://www.ytn.co.kr/_ln/0103_202612012311276650",
    "source": "뉴스",
@@ -1010,7 +1013,8 @@
     "sources": [
      "https://magazine.tabelog.com/articles/510914",
      "https://magazine.tabelog.com/articles/510914/2"
-    ]
+    ],
+    "related_coverage": "2026-11-10 · 食べログマガジン · https://magazine.tabelog.com/articles/511432"
    },
    "url": "https://magazine.tabelog.com/articles/510914",
    "source": "뉴스",
@@ -1137,7 +1141,8 @@
     "sources": [
      "https://www.yna.co.kr/view/AKR20261201117900057",
      "https://news.kbs.co.kr/news/view.do?ncd=8727581"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · news.kbs.co.kr · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727912"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201117900057",
    "source": "뉴스",
@@ -1183,7 +1188,8 @@
       "name": "ITV",
       "id": "733bb341-81d0-4ea9-88a8-88f8d52cb014"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · BBC · https://www.bbc.co.uk/news/articles/cvkg5990k5w5o?at_medium=RSS&at_campaign=rss"
    },
    "url": "https://deadline.com/2026/12/itv-majesty-michael-sheen-henry-viii-jenna-coleman-cbs-1237236771/",
    "source": "뉴스",
@@ -1511,7 +1517,8 @@
     "end_date": "2027-01-10",
     "sources": [
      "https://www.nocutnews.co.kr/news/6615283"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728093"
    },
    "url": "https://www.nocutnews.co.kr/news/6615283",
    "source": "뉴스",
@@ -1642,7 +1649,8 @@
    "other_fields": {
     "sources": [
      "https://www.ytn.co.kr/_ln/0102_202612011734092876"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · 중앙일보 · https://www.joongang.co.kr/article/25483721"
    },
    "url": "https://www.ytn.co.kr/_ln/0102_202612011734092876",
    "source": "뉴스",
@@ -1802,7 +1810,8 @@
       "name": "MBN",
       "id": "950a3028-8d2c-417a-bb80-22fc3f9b9600"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · OSEN(조선) · https://www.chosun.com/entertainments/broadcast/2026/12/02/GM2GKYJQMYYGEMBXG5RDOZLCMQ/"
    },
    "url": "https://sports.donga.com/ent/article/all/20261201/135123081/1",
    "source": "뉴스",
@@ -1978,7 +1987,8 @@
      "https://ent.ltn.com.tw/news/breakingnews/5659116",
      "https://ent.ltn.com.tw/news/breakingnews/5659205",
      "https://znews.vn/nghe-si-nono-chap-hanh-an-2-5-nam-tu-giam-post1700466.html"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · 自由時報 · https://ent.ltn.com.tw/news/breakingnews/5660822"
    },
    "url": "https://ent.ltn.com.tw/news/breakingnews/5659116",
    "source": "뉴스",
@@ -3650,7 +3660,8 @@
       "name": "Olga",
       "id": "819367f8-bef4-49db-be5c-db2d6a93d33f"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-01 · Infobae Teleshow · https://www.infobae.com/teleshow/2026/12/01/migue-granados-anuncio-en-vivo-que-termina-su-programa-de-olga-retirarse-del-casino-con-lo-ganado-es-una-gran-eleccion/"
    },
    "url": "https://www.lanacion.com.ar/espectaculos/personajes/migue-granados-anuncio-en-final-de-sone-que-volaba-vamos-a-cumplir-con-nuestra-palabra-nid01122026/",
    "source": "뉴스",
@@ -3746,7 +3757,8 @@
       "name": "ZDF",
       "id": "21db5766-3d02-43cc-974d-9a0473dfd7b4"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · BILD · https://www.bild.de/unterhaltung/tv-fernsehformate/wetten-dass-kaulitz-brueder-verraten-ihre-kuriose-saalwette-6b0fd022741a4ef94785bc78"
    },
    "url": "https://www.bild.de/unterhaltung/stars-und-leute/wetten-dass-karoline-herfurth-und-jessica-schwarz-kommen-6b0ecde1dc1375407706c3d6",
    "source": "뉴스",
@@ -4937,7 +4949,8 @@
    "other_fields": {
     "sources": [
      "https://travel.ettoday.net/article/3281561.htm"
-    ]
+    ],
+    "related_coverage": "2026-12-01 · ETtoday 旅遊 · https://travel.ettoday.net/article/3281966.htm"
    },
    "url": "https://travel.ettoday.net/article/3281561.htm",
    "source": "뉴스",
@@ -5002,7 +5015,8 @@
    "other_fields": {
     "sources": [
      "https://www.joongang.co.kr/article/25483661"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · 중앙일보 · https://www.joongang.co.kr/article/25483733"
    },
    "url": "https://www.joongang.co.kr/article/25483661",
    "source": "뉴스",
@@ -5102,7 +5116,8 @@
    "other_fields": {
     "sources": [
      "https://news.kbs.co.kr/news/view.do?ncd=8727387&ref=DA"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727836&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8727387&ref=DA",
    "source": "뉴스",
@@ -5339,7 +5354,8 @@
     "sources": [
      "https://www.ytn.co.kr/_ln/0115_202612011629249998",
      "https://www.yna.co.kr/view/AKR20261201026700060"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727792&ref=DA"
    },
    "url": "https://www.ytn.co.kr/_ln/0115_202612011629249998",
    "source": "뉴스",
@@ -6533,7 +6549,8 @@
    "other_fields": {
     "sources": [
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727347"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727835&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727347",
    "source": "뉴스",
@@ -6785,7 +6802,8 @@
      "https://news.kbs.co.kr/news/view.do?ncd=8727498&ref=DA",
      "https://www.ytn.co.kr/_ln/0101_202612012206055400",
      "https://www.nocutnews.co.kr/news/6615600"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727712&ref=DA\n2026-12-02 · MBC · https://imnews.imbc.com/replay/2026/nwtoday/article/6870191_37012.html"
    },
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8727498&ref=DA",
    "source": "뉴스",
@@ -7101,7 +7119,8 @@
     "sources": [
      "https://www.yna.co.kr/view/AKR20261201067100064",
      "https://www.nocutnews.co.kr/news/6615204"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727818&ref=DA"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201067100064",
    "source": "뉴스",
@@ -7275,7 +7294,8 @@
    "other_fields": {
     "sources": [
      "https://www.newsis.com/view/NISX20261201_0003890509"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · SBS · https://news.sbs.co.kr/news/endPage.do?news_id=N1008873011&plink=ORI&cooper=ETC"
    },
    "url": "https://www.newsis.com/view/NISX20261201_0003890509",
    "source": "뉴스",
@@ -7740,7 +7760,8 @@
    "other_fields": {
     "sources": [
      "https://www.ytn.co.kr/_ln/0115_202612012332526434"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728177"
    },
    "url": "https://www.ytn.co.kr/_ln/0115_202612012332526434",
    "source": "뉴스",
@@ -7931,7 +7952,8 @@
       "name": "DL이앤씨",
       "id": "b184c472-fa66-48ce-b12c-325e3b0e61c3"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · 중앙일보 · https://www.joongang.co.kr/article/25483709"
    },
    "url": "https://www.ytn.co.kr/_ln/0103_202612012307458814",
    "source": "뉴스",
@@ -8002,7 +8024,8 @@
    "other_fields": {
     "sources": [
      "https://www.ytn.co.kr/_ln/0107_202612012342454358"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · YTN · https://www.ytn.co.kr/_ln/0107_202612020846010525\n2026-12-02 · 연합뉴스 · https://www.yna.co.kr/view/AKR20261202026100007"
    },
    "url": "https://www.ytn.co.kr/_ln/0107_202612012342454358",
    "source": "뉴스",
@@ -8186,7 +8209,8 @@
       "name": "雞湯大叔",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-12-01 · ETtoday 旅遊 · https://travel.ettoday.net/article/3282340.htm"
    },
    "url": "https://travel.ettoday.net/article/3281649.htm",
    "source": "뉴스",
@@ -8286,7 +8310,8 @@
       "name": "동물자유연대",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8728676&ref=DA"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201180100053",
    "source": "뉴스",
@@ -8733,7 +8758,8 @@
      "https://www.joongang.co.kr/article/25483405",
      "https://www.yna.co.kr/view/AKR20261201068800009",
      "https://news.kbs.co.kr/news/view.do?ncd=8727640&ref=DA"
-    ]
+    ],
+    "related_coverage": "2026-11-30 · yna.co.kr · https://www.yna.co.kr/view/AKR20261202094400073"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201068851009",
    "source": "뉴스",
@@ -8767,7 +8793,8 @@
       "name": "동군산병원",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8728181&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727375",
    "source": "뉴스",
@@ -9003,7 +9030,8 @@
    "other_fields": {
     "sources": [
      "https://news.yahoo.co.jp/articles/e3a5441af04c56d47250781d9a7c16a509e07112"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · MusicVoice · https://voisjp.me/news/322974/"
    },
    "url": "https://news.yahoo.co.jp/articles/e3a5441af04c56d47250781d9a7c16a509e07112",
    "source": "뉴스",
@@ -9297,7 +9325,8 @@
    "other_fields": {
     "sources": [
      "https://news.kbs.co.kr/news/view.do?ncd=8727602"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727930&ref=DA\n2026-12-02 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727930"
    },
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8727602",
    "source": "뉴스",
@@ -9369,7 +9398,8 @@
      "https://www.yna.co.kr/view/AKR20261201127900004",
      "https://news.kbs.co.kr/news/view.do?ncd=8727172&ref=DA",
      "https://www.hani.co.kr/arti/society/society_general/1290005.html"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · YTN · https://www.ytn.co.kr/_ln/0103_202612020050119369"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201127900004",
    "source": "뉴스",
@@ -10817,7 +10847,8 @@
       "name": "사랑제일교회",
       "id": "6b1954a3-548f-4c14-8e01-45a6ae445516"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · MBC · https://imnews.imbc.com/replay/2026/nwtoday/article/6870207_37012.html"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727517",
    "source": "뉴스",
@@ -11256,7 +11287,8 @@
     "sources": [
      "https://news.kbs.co.kr/news/view.do?ncd=8727605&ref=DA",
      "https://www.yna.co.kr/view/AKR20261201020600051"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727931&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8727605&ref=DA",
    "source": "뉴스",
@@ -11290,7 +11322,8 @@
       "name": "부산시설공단",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727933&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8727608&ref=DA",
    "source": "뉴스",
@@ -11841,7 +11874,8 @@
       "name": "EIZO",
       "id": "873b5ad1-f6fe-4009-920c-48008b85fd7a"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · 중앙일보 · https://www.joongang.co.kr/article/25483707"
    },
    "url": "https://www.joongang.co.kr/article/25483513",
    "source": "뉴스",
@@ -13166,7 +13200,8 @@
       "name": "농림축산식품부",
       "id": "4ab7382f-c86d-438c-b7e0-3ffe2acc4079"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727790&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8727503&ref=DA",
    "source": "뉴스",
@@ -13262,7 +13297,8 @@
       "name": "Apple TV",
       "id": "7b9a88cf-b297-44db-ae0a-34c497a7e882"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-01 · IGN · https://www.ign.com/articles/the-studio-season-2-release-date-guest-star-emma-stone-madonna-asap-rocky-channing-tatum"
    },
    "url": "https://deadline.com/2026/12/the-studio-season-2-release-date-apple-emma-stone-teaser-1237236090/",
    "source": "뉴스",
@@ -13778,7 +13814,8 @@
     "sources": [
      "https://www.ytn.co.kr/_ln/0115_202612012350275580",
      "https://www.yna.co.kr/view/AKR20261201194800062"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · 연합뉴스 · https://www.yna.co.kr/view/AKR20261201194851062"
    },
    "url": "https://www.ytn.co.kr/_ln/0115_202612012350275580",
    "source": "뉴스",
@@ -13837,7 +13874,8 @@
       "name": "국민의힘",
       "id": "73223290-920b-403e-be26-e5107d0b30b4"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · 뉴시스 · https://www.newsis.com/view/NISX20261202_0003891545"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201087651001",
    "source": "뉴스",
@@ -14684,7 +14722,8 @@
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726894",
      "https://www.ytn.co.kr/_ln/0103_202612011549250004",
      "https://www.hani.co.kr/arti/society/women/1289972.html"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727989&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726990",
    "source": "뉴스",
@@ -14947,7 +14986,8 @@
    "other_fields": {
     "sources": [
      "https://www.yna.co.kr/view/AKR20261201162100005"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · 노컷뉴스 · https://www.nocutnews.co.kr/news/6615816"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201162100005",
    "source": "뉴스",
@@ -15146,7 +15186,8 @@
    "other_fields": {
     "sources": [
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727456"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727770"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727456",
    "source": "뉴스",
@@ -15389,7 +15430,8 @@
    "other_fields": {
     "sources": [
      "https://news.kbs.co.kr/news/view.do?ncd=8727384&ref=DA"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728191"
    },
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8727384&ref=DA",
    "source": "뉴스",
@@ -15417,7 +15459,8 @@
     "sources": [
      "https://www.ytn.co.kr/_ln/0103_202612011053351027",
      "https://www.yna.co.kr/view/AKR20261130105600051"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727925&ref=DA"
    },
    "url": "https://www.ytn.co.kr/_ln/0103_202612011053351027",
    "source": "뉴스",
@@ -15590,7 +15633,8 @@
     "sources": [
      "https://www.hani.co.kr/arti/area/honam/1289915.html",
      "https://www.yna.co.kr/view/AKR20261201149600057"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727881&ref=DA"
    },
    "url": "https://www.hani.co.kr/arti/area/honam/1289915.html",
    "source": "뉴스",
@@ -15633,7 +15677,8 @@
       "name": "한국환경공단",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727878"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201110000054",
    "source": "뉴스",
@@ -15881,7 +15926,8 @@
     "sources": [
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727449",
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727272"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727775&ref=DA\n2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8728131&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727449",
    "source": "뉴스",
@@ -16141,7 +16187,8 @@
    "other_fields": {
     "sources": [
      "https://news.kbs.co.kr/news/view.do?ncd=8727401&ref=DA"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727793&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8727401&ref=DA",
    "source": "뉴스",
@@ -16203,7 +16250,8 @@
       "name": "산업통상부",
       "id": "8370c3d8-9066-414e-a263-77190e0ffe09"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · SBS · https://news.sbs.co.kr/news/endPage.do?news_id=N1008873115&plink=ORI&cooper=ETC"
    },
    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872749&plink=ORI&cooper=ETC",
    "source": "뉴스",
@@ -16630,7 +16678,8 @@
     "sources": [
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726966",
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727418"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8728176&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726966",
    "source": "뉴스",
@@ -16768,7 +16817,8 @@
     "sources": [
      "https://www.yna.co.kr/view/AKR20261130146000064",
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727328"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728090"
    },
    "url": "https://www.yna.co.kr/view/AKR20261130146000064",
    "source": "뉴스",
@@ -17019,7 +17069,8 @@
     "sources": [
      "https://www.yna.co.kr/view/AKR20261201162200083",
      "https://www.joongang.co.kr/article/25483628"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · 중앙일보 · https://www.joongang.co.kr/article/25483812"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201162200083",
    "source": "뉴스",
@@ -17052,7 +17103,8 @@
       "name": "오크컴퍼니",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · 뉴시스 · https://www.newsis.com/view/NISX20261202_0003892216"
    },
    "url": "https://sports.donga.com/ent/article/all/20261201/135119837/1",
    "source": "뉴스",
@@ -17353,7 +17405,8 @@
      "https://www.ytn.co.kr/_ln/0115_202612011742122485",
      "https://www.yna.co.kr/view/AKR20261201042900055",
      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727248"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727777"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201163700055",
    "source": "뉴스",
@@ -17416,7 +17469,8 @@
     "sources": [
      "https://www.ytn.co.kr/_ln/0103_202612011425594747",
      "https://news.kbs.co.kr/news/view.do?ncd=8727631&ref=DA"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · SBS · https://news.sbs.co.kr/news/endPage.do?news_id=N1008872960&plink=ORI&cooper=ETC"
    },
    "url": "https://www.ytn.co.kr/_ln/0103_202612011425594747",
    "source": "뉴스",
@@ -17570,7 +17624,8 @@
    "other_fields": {
     "sources": [
      "https://news.kbs.co.kr/news/view.do?ncd=8727529&ref=DA"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8728078&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8727529&ref=DA",
    "source": "뉴스",
@@ -17597,7 +17652,8 @@
    "other_fields": {
     "sources": [
      "https://news.kbs.co.kr/news/view.do?ncd=8727292&ref=DA"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/view.do?ncd=8727837&ref=DA"
    },
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8727292&ref=DA",
    "source": "뉴스",
@@ -17672,7 +17728,8 @@
       "name": "한국과학기술원",
       "id": "8ed5ebf2-36c5-4e39-a4ff-9b3669bcecc8"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727814"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201122100064",
    "source": "뉴스",
@@ -17731,7 +17788,8 @@
    "other_fields": {
     "sources": [
      "https://www.yna.co.kr/view/AKR20261201093500064"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727816"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201093500064",
    "source": "뉴스",
@@ -17797,7 +17855,8 @@
    "other_fields": {
     "sources": [
      "https://news.kbs.co.kr/news/view.do?ncd=8727606&ref=DA"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · KBS · https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728096"
    },
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8727606&ref=DA",
    "source": "뉴스",
@@ -18044,7 +18103,8 @@
      "https://www.chosun.com/entertainments/broadcast/2026/12/01/GI2DKOLCGEYTKOBSG5SDOYLFMM/",
      "https://www.chosun.com/entertainments/broadcast/2026/12/01/MJRGCNDEGUZDAMBRGE3WMZDCGI/",
      "https://www.chosun.com/entertainments/broadcast/2026/12/01/GBSGGYLGGJRDANJVMY3DMNBXMI/"
-    ]
+    ],
+    "related_coverage": "2026-12-01 · chosun.com · https://www.chosun.com/entertainments/entertain_photo/2026/12/01/MUZWEZBQGI3TSYJXGYYWMMBTGM/"
    },
    "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/01/GE3DINRTGVSTSYTCHAYTOYLEMY/",
    "source": "뉴스",
@@ -18640,7 +18700,8 @@
       "name": "야샤르당",
       "id": null
      }
-    ]
+    ],
+    "related_coverage": "2026-12-02 · YTN · https://www.ytn.co.kr/_ln/0104_202612020718288220"
    },
    "url": "https://www.newsis.com/view/NISX20261201_0003891033",
    "source": "뉴스",
@@ -19441,7 +19502,8 @@
     "sources": [
      "https://www.yna.co.kr/view/AKR20261201159400064",
      "https://www.nocutnews.co.kr/news/6615534"
-    ]
+    ],
+    "related_coverage": "2026-12-02 · news.kbs.co.kr · https://news.kbs.co.kr/news/view.do?ncd=8728731&ref=DA"
    },
    "url": "https://www.yna.co.kr/view/AKR20261201159400064",
    "source": "뉴스",
@@ -19534,7 +19596,8 @@
       "name": "기아",
       "id": "892c07c9-f12d-4883-8660-f90a7403f440"
      }
-    ]
+    ],
+    "related_coverage": "2026-12-01 · joongang.co.kr · https://www.joongang.co.kr/article/25483720"
    },
    "url": "https://www.ytn.co.kr/_ln/0102_202612011732394083",
    "source": "뉴스",
