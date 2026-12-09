@@ -1,0 +1,1056 @@
+{
+ "date": "2026-10-24",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 106,
+  "new_planets": 14,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "10월 소비자심리 5개월 만에 최저",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/2af37780-003b-4806-ac40-51b8c895b32b"
+  },
+  {
+   "title": "13년 만의 방한",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Justin Bieber"
+   ],
+   "url": "https://thealibrary.org/p/c135563b-c070-4f77-a4dc-7c3fcd7ae7a5"
+  },
+  {
+   "title": "2026 강원 펫메이커 페스타",
+   "type": "행사",
+   "date": "2026-10-23",
+   "about": [
+    "사천면"
+   ],
+   "url": "https://thealibrary.org/p/9e805fe5-ac9a-4af4-8ce2-8fc9b84eebc5"
+  },
+  {
+   "title": "2026 독서 인문 주간",
+   "type": "행사",
+   "date": "2026-10-24",
+   "about": [
+    "울산광역시"
+   ],
+   "url": "https://thealibrary.org/p/f8102658-9f3f-4545-8f34-dcc1881e9b77"
+  },
+  {
+   "title": "2026 순천 국제포럼",
+   "type": "행사",
+   "date": "2026-10-26",
+   "about": [
+    "순천시"
+   ],
+   "url": "https://thealibrary.org/p/347d1aa1-a7eb-4866-90c8-7bd7c3b77d67"
+  },
+  {
+   "title": "2026 입법 박람회",
+   "type": "행사",
+   "date": "2026-11-05",
+   "about": [
+    "여의도동"
+   ],
+   "url": "https://thealibrary.org/p/0974f18c-de43-445f-96f9-953e8fd5f864"
+  },
+  {
+   "title": "2026 창극 작가 프로젝트 시연회",
+   "type": "행사",
+   "date": "2026-11-07",
+   "about": [
+    "중구"
+   ],
+   "url": "https://thealibrary.org/p/d9adc9fa-9f45-4a4a-b8ee-63f2320d5c5d"
+  },
+  {
+   "title": "2027 동아시아 문화도시 선정",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "밀양시"
+   ],
+   "url": "https://thealibrary.org/p/e0d856a3-f0b1-42ae-a4ff-32aec3eafaec"
+  },
+  {
+   "title": "2027 제9회 세계인문학포럼 공동 개최지",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "포천시"
+   ],
+   "url": "https://thealibrary.org/p/d17e5027-7706-49b3-8b29-347a24139c89"
+  },
+  {
+   "title": "Circle",
+   "type": "싱글",
+   "date": "2026-10-23",
+   "about": [
+    "김필"
+   ],
+   "url": "https://thealibrary.org/p/bf5e77e0-4994-4afc-9196-d74841b73f5f"
+  },
+  {
+   "title": "Confessions of a Lonely Heart",
+   "type": "앨범",
+   "date": "2026-10-16",
+   "about": [
+    "에릭남"
+   ],
+   "url": "https://thealibrary.org/p/20adca06-d162-41a0-88ef-b8f1667c2fba"
+  },
+  {
+   "title": "DESERVE",
+   "type": "싱글",
+   "date": "2026-10-23",
+   "about": [
+    "베이비몬스터"
+   ],
+   "url": "https://thealibrary.org/p/de47eb38-6997-44d5-954e-7aa245bcc5df"
+  },
+  {
+   "title": "JOURNEY",
+   "type": "앨범",
+   "date": "2026-10-29",
+   "about": [
+    "김필"
+   ],
+   "url": "https://thealibrary.org/p/4ac31812-6eb0-46e3-8839-36340fcaeba8"
+  },
+  {
+   "title": "KTX · SRT 통합 뒤 부사관 · 군무원 운임 할인 폐지",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/7e4a92d4-f7ec-47a4-8f65-7c9574a9f44e"
+  },
+  {
+   "title": "Love Me Hard",
+   "type": "싱글",
+   "date": "2026-10-30",
+   "about": [
+    "폴킴"
+   ],
+   "url": "https://thealibrary.org/p/c13fdf57-bdf1-4bf1-b37a-7dc06ec4956f"
+  },
+  {
+   "title": "PRESS PLAY",
+   "type": "미니앨범",
+   "date": "2026-10-23",
+   "about": [
+    "리사"
+   ],
+   "url": "https://thealibrary.org/p/1fbf0cc7-d8aa-4f79-a661-3e87d86b7974"
+  },
+  {
+   "title": "SIDC 포스트 APEC 공연 「연경당 진작례」",
+   "type": "행사",
+   "date": "2026-10-29",
+   "about": [
+    "광진구"
+   ],
+   "url": "https://thealibrary.org/p/1565fa7d-2bfa-4bbb-b0a9-ffa67dd4e03b"
+  },
+  {
+   "title": "WHO 사무총장과 헌혈 캠페인 면담",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "엔하이픈"
+   ],
+   "url": "https://thealibrary.org/p/669ca49e-afac-45d9-8336-545ac4f702ef"
+  },
+  {
+   "title": "「2.0」 뮤직비디오 2억 뷰",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "방탄소년단"
+   ],
+   "url": "https://thealibrary.org/p/0ed794c5-841b-4cc4-af29-2c93d9a3a946"
+  },
+  {
+   "title": "「3D」 뮤직비디오 3억 뷰",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "정국"
+   ],
+   "url": "https://thealibrary.org/p/0a1dc2d3-20b7-4610-bd49-e7584811a558"
+  },
+  {
+   "title": "「춤이 말하다: 문소리x리아킴」",
+   "type": "기타",
+   "date": "2026-10-24",
+   "about": [
+    "문소리"
+   ],
+   "url": "https://thealibrary.org/p/5362ecb1-8874-4cdf-ae5e-cbb84d3023b4"
+  },
+  {
+   "title": "「춤이 말하다: 문소리x리아킴」",
+   "type": "행사",
+   "date": "2026-10-24",
+   "about": [
+    "울주군"
+   ],
+   "url": "https://thealibrary.org/p/0ff2bc8c-a967-4456-9211-70b964a603a4"
+  },
+  {
+   "title": "가족뮤지컬 「푸른 사자 와니니」 실황 상영",
+   "type": "행사",
+   "date": "2026-10-31",
+   "about": [
+    "나주시"
+   ],
+   "url": "https://thealibrary.org/p/13ccc1e7-8a2a-4fd9-908b-9f33f770a5c5"
+  },
+  {
+   "title": "개봉",
+   "type": "개봉·방영",
+   "date": "2026-10-28",
+   "about": [
+    "메릴 스트립 프로젝트"
+   ],
+   "url": "https://thealibrary.org/p/f5d3ac01-2ecb-4b2b-ae33-be3004191113"
+  },
+  {
+   "title": "개봉 · 박스오피스 2위",
+   "type": "개봉·방영",
+   "date": "2026-10-21",
+   "about": [
+    "실낙원"
+   ],
+   "url": "https://thealibrary.org/p/f9402aa4-1ecb-4261-9877-d731f8477882"
+  },
+  {
+   "title": "건국대 비대면 중간고사 AI 부정행위 의혹 · 대면 재시험",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "광진구"
+   ],
+   "url": "https://thealibrary.org/p/99377518-5f74-4e07-9453-8ac68791744e"
+  },
+  {
+   "title": "경기 버스노조 파업 가결",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "경기도"
+   ],
+   "url": "https://thealibrary.org/p/68859418-e3ea-48d2-8160-1f11dabbfcaa"
+  },
+  {
+   "title": "경제회복지원금 1인 30만 원 조례 통과",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "당진시"
+   ],
+   "url": "https://thealibrary.org/p/245a6581-723c-4024-9904-48a133de316b"
+  },
+  {
+   "title": "골든 트레일 월드 시리즈(GTWS) 결승전 2026",
+   "type": "행사",
+   "date": "2026-10-24",
+   "about": [
+    "무주군"
+   ],
+   "url": "https://thealibrary.org/p/379c13d1-90bc-4715-8c97-a88fc3ac7c5e"
+  },
+  {
+   "title": "공원 8곳 새 이름 공모",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "동작구"
+   ],
+   "url": "https://thealibrary.org/p/e7bb2538-e944-424c-9fdb-bef65689a7cd"
+  },
+  {
+   "title": "광원리 은행나무숲 단풍 절정",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "내면"
+   ],
+   "url": "https://thealibrary.org/p/df3ccb20-f72b-4bf0-a7e5-19fe6434277a"
+  },
+  {
+   "title": "국가안전국 「중국 선거 개입 사건 약 100건」",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "Taiwan"
+   ],
+   "url": "https://thealibrary.org/p/5e1fd808-6697-40c5-ae28-1f2da71dd989"
+  },
+  {
+   "title": "국가유산청장 「종묘 세계유산 지위 상실 두렵다」",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "종로구"
+   ],
+   "url": "https://thealibrary.org/p/0703cbe9-f898-400a-9936-3d0d32faaf8c"
+  },
+  {
+   "title": "군산시간여행축제 피너클 어워드 은상",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "군산시"
+   ],
+   "url": "https://thealibrary.org/p/5155b8dd-e8ec-4c02-a026-901557749906"
+  },
+  {
+   "title": "궁궐 호위군 사열 의식 「첩종」",
+   "type": "행사",
+   "date": "2026-10-30",
+   "about": [
+    "세종로"
+   ],
+   "url": "https://thealibrary.org/p/3201f3f9-5fcb-42e5-b3b1-f3af5eaea04d"
+  },
+  {
+   "title": "널",
+   "type": "OST",
+   "date": "2026-10-26",
+   "about": [
+    "이소라"
+   ],
+   "url": "https://thealibrary.org/p/525b29a1-7e9f-48de-a631-8804b3cad617"
+  },
+  {
+   "title": "다시, 육거리 리크로싱 2.0",
+   "type": "행사",
+   "date": "2026-10-24",
+   "about": [
+    "북구"
+   ],
+   "url": "https://thealibrary.org/p/682b4bce-b9a0-421d-8f28-7a4c1ac6beb2"
+  },
+  {
+   "title": "대전의료원 건립 내년 착공",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "동구"
+   ],
+   "url": "https://thealibrary.org/p/af3d94c7-6997-4808-a28a-438105131310"
+  },
+  {
+   "title": "던스트 글로벌 앰배서더",
+   "type": "협업",
+   "date": "2026-10-23",
+   "about": [
+    "설윤"
+   ],
+   "url": "https://thealibrary.org/p/36be6121-cf0d-4440-ad66-0d2e80fdc6cd"
+  },
+  {
+   "title": "딴짓축제",
+   "type": "축제",
+   "date": "2026-11-07",
+   "about": [
+    "가덕면"
+   ],
+   "url": "https://thealibrary.org/p/f124773f-7798-495e-b1ed-0a187beabfb9"
+  },
+  {
+   "title": "러시아산 경유 첫 미국행",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "Russia"
+   ],
+   "url": "https://thealibrary.org/p/0eabfb8a-0f9f-4db2-94a3-d1502830180b"
+  },
+  {
+   "title": "록히드마틴 F-35 850대 10년 공급 합의",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/831e7e41-6059-4b2f-bf7e-dcb511def9eb"
+  },
+  {
+   "title": "릴레이 골목축제",
+   "type": "축제",
+   "date": "2026-10-23",
+   "about": [
+    "남구"
+   ],
+   "url": "https://thealibrary.org/p/f16e95bd-76ce-49a0-b5fc-ece810466cf3"
+  },
+  {
+   "title": "마당극 「마방진」",
+   "type": "행사",
+   "date": "2026-10-29",
+   "about": [
+    "진천군"
+   ],
+   "url": "https://thealibrary.org/p/c5da2dd7-14ad-4342-bb99-3b99f76a4916"
+  },
+  {
+   "title": "마산가고파국화축제 시티투어 특별노선",
+   "type": "뉴스",
+   "date": "2026-10-31",
+   "about": [
+    "창원시"
+   ],
+   "url": "https://thealibrary.org/p/f74c7ee0-c0dd-4339-88ca-859b0fb9ec55"
+  },
+  {
+   "title": "매각 우선협상대상자에 다우키움그룹",
+   "type": "인수합병",
+   "date": "2026-10-23",
+   "about": [
+    "문학동네"
+   ],
+   "url": "https://thealibrary.org/p/9607363c-5cfc-492d-8658-dea746809f77"
+  },
+  {
+   "title": "문학동네 인수 우선협상대상자 선정",
+   "type": "인수합병",
+   "date": "2026-10-23",
+   "about": [
+    "다우키움그룹"
+   ],
+   "url": "https://thealibrary.org/p/9985e7de-ae7b-4b7f-83df-d65ff1c130be"
+  },
+  {
+   "title": "반크 「글로벌 독도 AI 홍보대사」 캠페인",
+   "type": "뉴스",
+   "date": "2026-10-25",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/75e60e6d-d762-4f95-939f-6a8494fc73e3"
+  },
+  {
+   "title": "별세",
+   "type": "뉴스",
+   "date": "2026-10-17",
+   "about": [
+    "Ryu Murakami"
+   ],
+   "url": "https://thealibrary.org/p/db562bef-cd94-4883-9a56-cf146f7caacc"
+  },
+  {
+   "title": "별세",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "Tom Skerritt"
+   ],
+   "url": "https://thealibrary.org/p/278aec62-3ec1-4eff-b3c8-b3b10c83d1d2"
+  },
+  {
+   "title": "볼보, 2,500명 추가 감원",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Sweden"
+   ],
+   "url": "https://thealibrary.org/p/88288e8b-7153-4271-bf37-4a21f6e9e97b"
+  },
+  {
+   "title": "북한 IT 위장취업 관련 2명 · 2개사 제재",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Australia"
+   ],
+   "url": "https://thealibrary.org/p/54b12ff9-f948-4c5c-ac42-f933faf5cd86"
+  },
+  {
+   "title": "북한 대남 확성기 방송 재개 예고에 비상 대응",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "김포시"
+   ],
+   "url": "https://thealibrary.org/p/fac23007-13d7-40d8-8028-65452cd94853"
+  },
+  {
+   "title": "북항 상어 「부캉이」 · 앞바다 기름유출",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "동구"
+   ],
+   "url": "https://thealibrary.org/p/5be3d10f-a5b2-45fb-8aa4-b720f17a28c0"
+  },
+  {
+   "title": "산림유전자원보호구역 10선",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/26c33968-45e7-4516-a6e9-27d36934f115"
+  },
+  {
+   "title": "상동광산 32년 만에 재가동",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "영월군"
+   ],
+   "url": "https://thealibrary.org/p/aeb72ccf-b33b-47a2-b9c4-a0d8edb0846a"
+  },
+  {
+   "title": "서울 웰니스 관광 100선에 강남 26곳",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "강남구"
+   ],
+   "url": "https://thealibrary.org/p/cfac1818-0f68-46e5-b841-5fc981881dfc"
+  },
+  {
+   "title": "서울아레나 공정률 81%",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "창동"
+   ],
+   "url": "https://thealibrary.org/p/c81c20ee-08e6-4a85-83d9-53bccd84610b"
+  },
+  {
+   "title": "송지호 바다 하늘길 누적 방문객 20만",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "고성군"
+   ],
+   "url": "https://thealibrary.org/p/6212a9dd-33af-443e-87f2-860cc3c991ce"
+  },
+  {
+   "title": "순라견 합동순찰",
+   "type": "행사",
+   "date": "2026-10-24",
+   "about": [
+    "종로구"
+   ],
+   "url": "https://thealibrary.org/p/450ff25d-ee88-4e91-823a-204b7e5f4237"
+  },
+  {
+   "title": "슈타인마이어 대통령 중국 국빈 방문",
+   "type": "뉴스",
+   "date": "2026-10-27",
+   "about": [
+    "Germany"
+   ],
+   "url": "https://thealibrary.org/p/25af4e15-ff8d-423f-b220-096849b69a16"
+  },
+  {
+   "title": "안보리 의장에 「북한 정전협정 위반」 서한",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/4c742827-3694-49fa-b02d-1d36bf9a4523"
+  },
+  {
+   "title": "양주대모산성 16차 발굴 현장 공개",
+   "type": "행사",
+   "date": "2026-11-05",
+   "about": [
+    "양주시"
+   ],
+   "url": "https://thealibrary.org/p/818fc486-59bf-4011-966f-42cdd329d963"
+  },
+  {
+   "title": "에너지 국부펀드 신설",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "United Kingdom"
+   ],
+   "url": "https://thealibrary.org/p/9f610050-1e7d-409c-9030-084a5821f148"
+  },
+  {
+   "title": "여객선 운임 반값 11개 섬으로 확대",
+   "type": "뉴스",
+   "date": "2026-10-27",
+   "about": [
+    "신안군"
+   ],
+   "url": "https://thealibrary.org/p/dc823804-a5bb-4a8d-89b2-6e963c0d09e3"
+  },
+  {
+   "title": "연말 콘서트 「미드나이트 익스프레스 2026-2027」",
+   "type": "투어",
+   "date": "2026-12-18",
+   "about": [
+    "자우림"
+   ],
+   "url": "https://thealibrary.org/p/2a320dfa-4acf-4319-9c6d-e8fb06a83060"
+  },
+  {
+   "title": "영암군립하정웅미술관 공립미술관 평가인증",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "영암군"
+   ],
+   "url": "https://thealibrary.org/p/d4f5b55e-0ca8-4d0d-8e09-de6a824dd613"
+  },
+  {
+   "title": "올레시키 교전 중단 합의",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Russia"
+   ],
+   "url": "https://thealibrary.org/p/f64ffdca-1bbc-4eab-acb3-a20b7c42713c"
+  },
+  {
+   "title": "용담1 · 2동 4천여 가구 단수",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "제주시"
+   ],
+   "url": "https://thealibrary.org/p/1d3a4df6-5c24-405f-80cb-5858ccc10850"
+  },
+  {
+   "title": "용호리 전망대 · 정암해변 몽돌소리길 정비",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "양양군"
+   ],
+   "url": "https://thealibrary.org/p/dae92c09-b2bf-4230-8277-2a6275502e0f"
+  },
+  {
+   "title": "장욱진미술관 명예관장에 정영목 서울대 명예교수",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "양주시"
+   ],
+   "url": "https://thealibrary.org/p/3975be44-5c18-4861-9234-7ff4f7f43b14"
+  },
+  {
+   "title": "재무부, 대중국 민감기술 투자 규제안",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/90c87056-ef97-4d8e-8d64-1803d2238df8"
+  },
+  {
+   "title": "제14회 서울미디어시티비엔날레 예술감독 선정",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "중구"
+   ],
+   "url": "https://thealibrary.org/p/89577141-472d-4d1c-b3cb-fb7512e335de"
+  },
+  {
+   "title": "제21회 문화다양성축제 맘프(MAMF) 2026",
+   "type": "축제",
+   "date": "2026-10-23",
+   "about": [
+    "성산구"
+   ],
+   "url": "https://thealibrary.org/p/6ade9752-6887-482b-be66-65aaac6a51c2"
+  },
+  {
+   "title": "제23회 익산 천만송이 국화축제",
+   "type": "축제",
+   "date": "2026-10-23",
+   "about": [
+    "익산시"
+   ],
+   "url": "https://thealibrary.org/p/63e89c82-29ae-49bd-a66a-37e625a1de22"
+  },
+  {
+   "title": "제2회 양평국제학술심포지엄",
+   "type": "행사",
+   "date": "2026-10-29",
+   "about": [
+    "양평군"
+   ],
+   "url": "https://thealibrary.org/p/caa235d9-a42d-44d9-8007-eb6b99d4850f"
+  },
+  {
+   "title": "제31회 강원민속예술축제",
+   "type": "축제",
+   "date": "2026-10-28",
+   "about": [
+    "춘천시"
+   ],
+   "url": "https://thealibrary.org/p/79a6d789-1bdd-4242-9972-454a29522cd1"
+  },
+  {
+   "title": "제31회 남도음식문화큰잔치",
+   "type": "축제",
+   "date": "2026-10-23",
+   "about": [
+    "나주시"
+   ],
+   "url": "https://thealibrary.org/p/3f24a095-9ac7-4c02-af57-c52771eb363f"
+  },
+  {
+   "title": "제46주년 10·27 법난 추념문화제",
+   "type": "행사",
+   "date": "2026-10-27",
+   "about": [
+    "강남구"
+   ],
+   "url": "https://thealibrary.org/p/e9028843-df83-456a-bbc2-1db58c5109b0"
+  },
+  {
+   "title": "조세이 탄광 유골 DNA 감정, 신원 특정 못 해",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Japan"
+   ],
+   "url": "https://thealibrary.org/p/9e7b3a54-91f0-493c-b3ad-8246e8b6cc0c"
+  },
+  {
+   "title": "주남저수지 · 우포늪 겨울철새 도착",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "창원시"
+   ],
+   "url": "https://thealibrary.org/p/bd2ad92b-028d-4a89-b8e9-7f2be8063ff0"
+  },
+  {
+   "title": "주말 시위에 경찰 7만 명 투입",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/67c2df2c-16bb-4d1d-8834-a5987b4991ff"
+  },
+  {
+   "title": "지관서가 가을 북 페스티벌 「지관_하다」",
+   "type": "행사",
+   "date": "2026-10-24",
+   "about": [
+    "수원시"
+   ],
+   "url": "https://thealibrary.org/p/0c5dadfb-6705-426b-b266-172a42c238a3"
+  },
+  {
+   "title": "지난해 자살자 역대 최소, 학생은 역대 최다",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Japan"
+   ],
+   "url": "https://thealibrary.org/p/6eeb0821-8ee4-4836-8a3d-c54aa08158d6"
+  },
+  {
+   "title": "지역 국립의대 신설 대학 11월 초 발표",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/225af109-78aa-421b-9668-e0c6abf7ae43"
+  },
+  {
+   "title": "차지(CHAGEE) 롯데몰 청량리점 개점",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "전농동"
+   ],
+   "url": "https://thealibrary.org/p/a467a6c8-f8e1-4b37-9c6a-923d6ddb8e66"
+  },
+  {
+   "title": "첫 법정기념일 「한식의 날」 기념식",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/a0890390-ea00-4c19-8c1b-73905dbfc6ae"
+  },
+  {
+   "title": "첫 아르헨티나 단독 공연",
+   "type": "콘서트",
+   "date": "2026-10-21",
+   "about": [
+    "방탄소년단"
+   ],
+   "url": "https://thealibrary.org/p/c62756b8-2275-4e6d-a0c7-9bf1fc39479c"
+  },
+  {
+   "title": "첫 에볼라 확진자 감염 경로 조사",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Nigeria"
+   ],
+   "url": "https://thealibrary.org/p/5d1d4568-d185-47b6-92c3-db11c352f4c4"
+  },
+  {
+   "title": "태풍 참피 1명 사망 · 163명 부상",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Taiwan"
+   ],
+   "url": "https://thealibrary.org/p/3ccbbf98-75c1-4c1f-b54d-c0f94795dc85"
+  },
+  {
+   "title": "태풍 참피, 20개 지자체 휴무 · 휴교",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "Taiwan"
+   ],
+   "url": "https://thealibrary.org/p/5628d21a-2bfe-4b12-acf2-4b8e982b4e97"
+  },
+  {
+   "title": "특수폭행 혐의 부인",
+   "type": "논란",
+   "date": "2026-10-23",
+   "about": [
+    "승리"
+   ],
+   "url": "https://thealibrary.org/p/210fdf48-f688-463f-bc4f-de6db63bd2d5"
+  },
+  {
+   "title": "파리 근교 총격, 테러로 수사",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/67b9e7b8-34e7-4358-90bc-b01c5558e441"
+  },
+  {
+   "title": "평생학습축제 「함성소리」",
+   "type": "축제",
+   "date": "2026-10-31",
+   "about": [
+    "영등포구"
+   ],
+   "url": "https://thealibrary.org/p/449a90e9-9dcc-41da-b994-aabe500b843f"
+  },
+  {
+   "title": "프랑스와 첫 공중 핵전력 합동 훈련",
+   "type": "뉴스",
+   "date": "2026-10-20",
+   "about": [
+    "United Kingdom"
+   ],
+   "url": "https://thealibrary.org/p/95c42ffe-b53f-4dce-947a-588b74857ca1"
+  },
+  {
+   "title": "한국 박스오피스 4주째 1위 · 누적 192만",
+   "type": "흥행 기록",
+   "date": "2026-10-22",
+   "about": [
+    "Chiikawa the Movie: The Secret of the Mermaid Island"
+   ],
+   "url": "https://thealibrary.org/p/7798728f-de95-40f3-904e-0ecbfec3f267"
+  },
+  {
+   "title": "한국 진출 10년",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Netflix"
+   ],
+   "url": "https://thealibrary.org/p/21485e84-3f58-475c-a604-d180ce542141"
+  },
+  {
+   "title": "해남미남축제",
+   "type": "축제",
+   "date": "2026-10-30",
+   "about": [
+    "삼산면"
+   ],
+   "url": "https://thealibrary.org/p/6582116a-708a-445c-bc92-49237e3a2629"
+  },
+  {
+   "title": "해외 바이어 초청 수출상담회",
+   "type": "행사",
+   "date": "2026-10-28",
+   "about": [
+    "유성구"
+   ],
+   "url": "https://thealibrary.org/p/40f47f65-8975-4740-be08-44ffced23980"
+  },
+  {
+   "title": "해외투자 사전보고 제도",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "China"
+   ],
+   "url": "https://thealibrary.org/p/8ef9f89c-b735-44b1-aad5-450b723a6185"
+  },
+  {
+   "title": "호찌민 투티엠 복합단지 사업 재시동",
+   "type": "사업 진출",
+   "date": "2026-10-23",
+   "about": [
+    "롯데그룹"
+   ],
+   "url": "https://thealibrary.org/p/29865b30-4aa9-457b-819f-79d39181ed85"
+  },
+  {
+   "title": "2026 성남테크아트페스티벌",
+   "type": "축제",
+   "date": "2026-10-23",
+   "about": [
+    "분당구"
+   ],
+   "url": "https://thealibrary.org/p/397ad1cd-d9c6-4cfe-a34a-aa2fec8ca7b9"
+  },
+  {
+   "title": "2026 흥해라 신라난전",
+   "type": "축제",
+   "date": "2026-10-23",
+   "about": [
+    "경주시"
+   ],
+   "url": "https://thealibrary.org/p/68d66354-1a99-4865-ab5d-f6f414debb99"
+  },
+  {
+   "title": "국방부, MDL 상호 확인 · 군 통신선 복원 군사회담 북한에 제의",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/0c452dfd-5ca3-4ac7-b210-7ba2b707f36b"
+  },
+  {
+   "title": "미국 펜실베이니아 첫 매장 · 엘킨스 파크점",
+   "type": "사업 진출",
+   "date": "2026-10-23",
+   "about": [
+    "bhc"
+   ],
+   "url": "https://thealibrary.org/p/50a3f84c-7349-4ace-962d-800301629433"
+  },
+  {
+   "title": "저스틴 비버 브랜드 스카이라크(SKYLRK) 첫 한국 팝업 스토어",
+   "type": "행사",
+   "date": "2026-10-22",
+   "about": [
+    "성동구"
+   ],
+   "url": "https://thealibrary.org/p/b1b458ff-9145-46fb-a15c-a35bdeebc985"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "Chiikawa the Movie: The Secret of the Mermaid Island",
+   "category": "작품",
+   "disambig": "2026년 일본 애니메이션 영화",
+   "url": "https://thealibrary.org/p/a4a93a89-d991-4891-b425-a02dcad9fa3a"
+  },
+  {
+   "name": "Ryu Murakami",
+   "category": "인물",
+   "disambig": "일본의 소설가",
+   "url": "https://thealibrary.org/p/377b94fc-9150-4708-8f6e-da376dd2106a"
+  },
+  {
+   "name": "Tom Skerritt",
+   "category": "인물",
+   "disambig": "미국의 배우",
+   "url": "https://thealibrary.org/p/7d940416-29c0-4552-944c-a11d523594cf"
+  },
+  {
+   "name": "김필",
+   "category": "인물",
+   "disambig": "한국의 가수",
+   "url": "https://thealibrary.org/p/ac72df10-6f00-44c4-a4fa-dd5c69c322fd"
+  },
+  {
+   "name": "다우키움그룹",
+   "category": "단체",
+   "disambig": "한국의 기업집단",
+   "url": "https://thealibrary.org/p/9a219d29-4fe8-4de7-b09f-89750956de03"
+  },
+  {
+   "name": "메릴 스트립 프로젝트",
+   "category": "작품",
+   "disambig": "2026년 한국 다큐멘터리 영화",
+   "url": "https://thealibrary.org/p/504d0be5-125c-44f5-8deb-707931f5f3a2"
+  },
+  {
+   "name": "문학동네",
+   "category": "단체",
+   "disambig": "한국의 출판사",
+   "url": "https://thealibrary.org/p/4c1c69e0-ead5-4f26-8a8a-842096f72d16"
+  },
+  {
+   "name": "승리",
+   "category": "인물",
+   "disambig": "한국의 가수, 빅뱅 전 멤버",
+   "url": "https://thealibrary.org/p/fab4f937-821a-4b3c-bd50-219c2366da99"
+  },
+  {
+   "name": "실낙원",
+   "category": "작품",
+   "disambig": "2026년 한국 영화",
+   "url": "https://thealibrary.org/p/3716ccac-1edc-404e-b9f7-f6bfcaadac55"
+  },
+  {
+   "name": "에릭남",
+   "category": "인물",
+   "disambig": "한국계 미국인 가수",
+   "url": "https://thealibrary.org/p/3e61c98f-befe-48c0-86f9-032a5b835cfc"
+  },
+  {
+   "name": "이소라",
+   "category": "인물",
+   "disambig": "한국의 가수",
+   "url": "https://thealibrary.org/p/b5c85a44-338f-4f48-9850-fba53a97e90d"
+  },
+  {
+   "name": "자우림",
+   "category": "단체",
+   "disambig": "한국의 록 밴드",
+   "url": "https://thealibrary.org/p/d03c772e-e880-4ff4-9ebc-16a32c749ff5"
+  },
+  {
+   "name": "폴킴",
+   "category": "인물",
+   "disambig": "한국의 가수",
+   "url": "https://thealibrary.org/p/129a72ca-8d29-42e8-bb02-610f9ba06da2"
+  },
+  {
+   "name": "bhc",
+   "category": "단체",
+   "disambig": "한국의 치킨 프랜차이즈",
+   "url": "https://thealibrary.org/p/0c8fb3c3-60ab-456e-a08f-c22beb0aeea7"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-11-03T23:50:29+00:00"
+}

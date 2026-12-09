@@ -1,0 +1,507 @@
+{
+ "date": "2026-10-28",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 17,
+  "new_planets": 56,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "2026 통영 월드 트라이애슬론 컵 동호인부 3위",
+   "type": "대회 출전",
+   "date": "2026-10-25",
+   "about": [
+    "민호"
+   ],
+   "url": "https://thealibrary.org/p/214a4c73-1398-48e6-8a80-6324351b204c"
+  },
+  {
+   "title": "35기 공채 코미디언 모집",
+   "type": "뉴스",
+   "date": "2026-10-26",
+   "about": [
+    "KBS"
+   ],
+   "url": "https://thealibrary.org/p/74e8bf90-cd14-44c6-8f93-b8ee86d3e7ea"
+  },
+  {
+   "title": "SBS 「거장항준」 출연 — 뮤지컬 「그리스」 노출 사고 일화",
+   "type": "방송출연",
+   "date": "2026-10-29",
+   "about": [
+    "조정석"
+   ],
+   "url": "https://thealibrary.org/p/be044a80-ba92-4ed1-a48d-756971e3d9a0"
+  },
+  {
+   "title": "tvN STORY 「남겨서 뭐하게」 출연 — 응급 출산 이야기",
+   "type": "방송출연",
+   "date": "2026-10-26",
+   "about": [
+    "트루디"
+   ],
+   "url": "https://thealibrary.org/p/9a115a03-dc1e-440b-b3a5-8e2d27ad9c9a"
+  },
+  {
+   "title": "「글로벌 레이블 서비스」 출범 — 대표 후안 S. 아레나스",
+   "type": "뉴스",
+   "date": "2026-10-27",
+   "about": [
+    "하이브"
+   ],
+   "url": "https://thealibrary.org/p/ae842cba-364a-4cfb-8420-638469f33207"
+  },
+  {
+   "title": "고리 원전 3 · 4호기 계속운전 허가",
+   "type": "뉴스",
+   "date": "2026-10-27",
+   "about": [
+    "장안읍"
+   ],
+   "url": "https://thealibrary.org/p/2864437a-4144-4456-a91b-06f20b350d55"
+  },
+  {
+   "title": "구룡마을 큰불 — 12시간 50분 만에 완진",
+   "type": "뉴스",
+   "date": "2026-10-27",
+   "about": [
+    "개포동"
+   ],
+   "url": "https://thealibrary.org/p/b7e32549-3fe6-4ca8-83d4-e350aa42fbdd"
+  },
+  {
+   "title": "국내 스팀 매출 1위",
+   "type": "흥행 기록",
+   "date": "2026-10-27",
+   "about": [
+    "Call of Duty: Modern Warfare 4"
+   ],
+   "url": "https://thealibrary.org/p/17b5586a-ed58-4be4-9f77-f37bcff5df5e"
+  },
+  {
+   "title": "미니 2집 「시퀀스 투: 어트랙션」 발매",
+   "type": "미니앨범",
+   "date": "2026-10-27",
+   "about": [
+    "앤더블"
+   ],
+   "url": "https://thealibrary.org/p/304e8631-fbd6-4a70-9000-f2b9f23e3f83"
+  },
+  {
+   "title": "미니 4집 「PULSE」 발매 예정",
+   "type": "미니앨범",
+   "date": "2026-11-03",
+   "about": [
+    "리센느 RESCENE"
+   ],
+   "url": "https://thealibrary.org/p/92cf9c64-5106-4f68-9769-f1f586765200"
+  },
+  {
+   "title": "시리 AI 한국어 지원 시작 — iOS 27.2",
+   "type": "뉴스",
+   "date": "2026-10-27",
+   "about": [
+    "Apple"
+   ],
+   "url": "https://thealibrary.org/p/75548c06-e159-460d-b675-c1619b508241"
+  },
+  {
+   "title": "전 직원 노동 착취 폭로 · 헤이지니 측 반박",
+   "type": "논란",
+   "date": "2026-10-27",
+   "about": [
+    "헤이지니"
+   ],
+   "url": "https://thealibrary.org/p/ed500506-d6bf-4631-9fef-3e57502511de"
+  },
+  {
+   "title": "정규 1집 두 번째 선공개 싱글 「어딕티드」",
+   "type": "싱글",
+   "date": "2026-10-30",
+   "about": [
+    "지수"
+   ],
+   "url": "https://thealibrary.org/p/f61996b8-3be5-415d-8e59-62b05ac065a2"
+  },
+  {
+   "title": "제2회 코리아 그랜드 페스티벌",
+   "type": "행사",
+   "date": "2026-10-29",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/ac7fa156-0ca3-4d6b-b946-83d1c1804268"
+  },
+  {
+   "title": "캠페인 영상에 이태원 참사 현장 영상 사용 의혹",
+   "type": "논란",
+   "date": "2026-10-27",
+   "about": [
+    "Call of Duty: Modern Warfare 4"
+   ],
+   "url": "https://thealibrary.org/p/a35beb6d-d73d-498f-917e-9649659cd65b"
+  },
+  {
+   "title": "학생 시위에 정부 교육 대책 발표",
+   "type": "뉴스",
+   "date": "2026-10-26",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/77df7539-4585-4d1a-9307-fea5b22d8e39"
+  },
+  {
+   "title": "화면 결함 인정 — 애플케어로 무상 교체",
+   "type": "뉴스",
+   "date": "2026-10-26",
+   "about": [
+    "iPhone Duo"
+   ],
+   "url": "https://thealibrary.org/p/4bb1ce83-e2c5-419c-a013-5f1f921b74ed"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "Call of Duty: Modern Warfare 4",
+   "category": "게임",
+   "disambig": "2026년 인피니티 워드의 1인칭 슈팅 게임",
+   "url": "https://thealibrary.org/p/d2e6b17e-242a-4e37-bc3c-62c2f66678df"
+  },
+  {
+   "name": "KBS",
+   "category": "단체",
+   "disambig": "한국의 공영방송사",
+   "url": "https://thealibrary.org/p/2935a9ed-d83f-4d69-9598-2c17999ccb84"
+  },
+  {
+   "name": "앤더블",
+   "category": "단체",
+   "disambig": "한국의 보이그룹",
+   "url": "https://thealibrary.org/p/22eb788e-e56f-4c8e-b616-593fed9eeb6a"
+  },
+  {
+   "name": "트루디",
+   "category": "인물",
+   "disambig": "한국의 래퍼",
+   "url": "https://thealibrary.org/p/5feb290c-064c-4ee7-96d4-8f19b1e4aa05"
+  },
+  {
+   "name": "헤이지니",
+   "category": "인물",
+   "disambig": "한국의 키즈 유튜버",
+   "url": "https://thealibrary.org/p/c08bdf11-2ecc-4182-880d-a0801daf24a7"
+  },
+  {
+   "name": "천천히 강렬하게",
+   "category": "작품",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/77ab2924-3b04-4e88-b396-b540852fa048"
+  },
+  {
+   "name": "A2O엔터테인먼트",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/8ae37331-572f-43b2-b4a2-36f4ad396b56"
+  },
+  {
+   "name": "더프레젠트컴퍼니",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/0b1c8e90-0900-4ddd-a95e-669ea420f00d"
+  },
+  {
+   "name": "디와이디",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/78d50b3f-f371-40ba-8a37-ce84188a0eeb"
+  },
+  {
+   "name": "사람엔터테인먼트",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/c944a94b-ab9e-4801-9f08-75e574f2c4ce"
+  },
+  {
+   "name": "아마존 게임스",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/0b0e4f3e-6952-4014-9562-357905e5f617"
+  },
+  {
+   "name": "오라클코스메틱",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/b45d502b-bbb3-413c-a062-0edcd3f19b07"
+  },
+  {
+   "name": "저스트엔터테인먼트",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/bbe02242-17b8-4435-87c3-50ce2e0e6a16"
+  },
+  {
+   "name": "제일기획",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/984759ed-bd5a-4722-a002-c07ef76d9067"
+  },
+  {
+   "name": "킹콩 by 스타쉽",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/c3434f59-83e1-49bd-ba2d-5cb8c86aa87f"
+  },
+  {
+   "name": "토니모리",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/1aaa4d20-3652-4528-aa09-03058edf898d"
+  },
+  {
+   "name": "배현성",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/0130cdcd-98d7-46c7-ab89-579f4feda727"
+  },
+  {
+   "name": "곽선영",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/bb5f5f46-2bc0-4cce-8992-e736d6511836"
+  },
+  {
+   "name": "김민주",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/a5c8fd84-ae85-404a-98aa-f0e138d1ba15"
+  },
+  {
+   "name": "김신록",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/6491e0dc-b548-42ea-9354-995a3d9e59f9"
+  },
+  {
+   "name": "김지훈",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/2efd63da-82b8-4ce0-855c-68e7875c5097"
+  },
+  {
+   "name": "라미란",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/a7082168-2c2e-41af-80d5-dcc51c95db13"
+  },
+  {
+   "name": "문가영",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/153b2efe-aae9-4909-9cb7-e293445c07b2"
+  },
+  {
+   "name": "박민영",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/c3127b08-9337-4fa0-b6a5-a88bfa0bc204"
+  },
+  {
+   "name": "박성웅",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/f4d6810b-1a9c-42c3-bb75-0a97225158d6"
+  },
+  {
+   "name": "박희순",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/fd23c194-3462-46e8-87d3-27f97b99fbd1"
+  },
+  {
+   "name": "서현우",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/c4e662ea-8944-4fbc-b658-d9b88cb86c74"
+  },
+  {
+   "name": "손석구",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/b9555417-5aa4-449b-bef3-50d2d88833f4"
+  },
+  {
+   "name": "손현주",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/da07c4ca-c546-42fa-8f31-2138d05dbf15"
+  },
+  {
+   "name": "유재명",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/9203f4c9-2621-4b87-9876-03104eb1c372"
+  },
+  {
+   "name": "유해진",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/03190c38-7bf8-48a9-8dcd-585fc9e63788"
+  },
+  {
+   "name": "이성민",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/d32572ad-0ceb-4458-a5e1-ea1f3059ff06"
+  },
+  {
+   "name": "이수경",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/026d9122-7a2c-4fc1-aca4-7da9b9865698"
+  },
+  {
+   "name": "이제훈",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/49daa807-cee0-4d67-bd23-1a2bb445f5da"
+  },
+  {
+   "name": "이주빈",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/71e7bb08-f3a6-42b7-8caa-bf8229e2c345"
+  },
+  {
+   "name": "이준영",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/7d7bd21e-31dc-4cb9-bca9-41d2f85e37af"
+  },
+  {
+   "name": "전여빈",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/22062dac-9c02-4aad-8d7c-f2c545039988"
+  },
+  {
+   "name": "정경호",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/86c25911-155c-4fe8-9e80-9d1c477c7df7"
+  },
+  {
+   "name": "조윤희",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/cafcd48d-194c-44f7-9112-b3f0af62f0cd"
+  },
+  {
+   "name": "진영",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/8a3a17f2-3400-4aa2-aa3d-3b3a6f6a54fb"
+  },
+  {
+   "name": "차강윤",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/e3043626-7a70-48c6-b16b-7c9e3d6f74e7"
+  },
+  {
+   "name": "차주영",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/67aece31-cc69-4651-bd3a-18718f7bf066"
+  },
+  {
+   "name": "하윤경",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/b6735e87-7641-447a-b194-26fdf74e9813"
+  },
+  {
+   "name": "한지민",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/a97428eb-4558-4413-bfaa-2a95552f9df8"
+  },
+  {
+   "name": "씨제스 스튜디오",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/e7f61383-9e30-4116-8d09-f2600193d41a"
+  },
+  {
+   "name": "VAST엔터테인먼트",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/b9f2c530-5ffb-4cf0-b029-b071dd664221"
+  },
+  {
+   "name": "고스트 스튜디오",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/9b65bff7-2cab-4e93-84a8-07c5e2c80727"
+  },
+  {
+   "name": "눈컴퍼니",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/565df487-a620-4e64-9f67-3198d5180936"
+  },
+  {
+   "name": "매니지먼트 오름",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/a492be06-74d7-4254-b8c3-c71bd50ba22e"
+  },
+  {
+   "name": "매니지먼트mmm",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/f6c6b715-3867-495a-b2b5-0159280532d3"
+  },
+  {
+   "name": "블레이드엔터테인먼트",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/c72b4209-ecd3-4a8b-bc86-d484e8b1f039"
+  },
+  {
+   "name": "어썸이엔티",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/8267411e-94c1-4611-a317-7a9c0eddda6e"
+  },
+  {
+   "name": "컴퍼니온",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/a82d9341-9d36-4f91-963a-65dfdde30a35"
+  },
+  {
+   "name": "호두앤유엔터테인먼트",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/9ea3a5a8-7988-4f9e-85eb-7deb4d4dc873"
+  },
+  {
+   "name": "Kabobi",
+   "category": "장소",
+   "disambig": "시카고의 페르시아 · 지중해 음식점",
+   "url": "https://thealibrary.org/p/6d4036e6-ff3a-4bdc-b260-bf0d5b3cbcf2"
+  },
+  {
+   "name": "N Kedzie Avenue",
+   "category": "장소",
+   "disambig": "Chicago",
+   "url": "https://thealibrary.org/p/6ed9b9cd-53c4-4816-9a0c-31cafc3106b8"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-11-03T23:50:33+00:00"
+}

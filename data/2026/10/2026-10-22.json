@@ -1,0 +1,291 @@
+{
+ "date": "2026-10-22",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 25,
+  "new_planets": 8,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "정형돈, 성수동에 돈가스 가게 도니도니까스까스 1호점",
+   "type": "뉴스",
+   "date": "2026-10-15",
+   "about": [
+    "정형돈"
+   ],
+   "url": "https://thealibrary.org/p/8e950312-a885-4388-bb10-bdec8acab033"
+  },
+  {
+   "title": "2026 광희로드 페스타",
+   "type": "축제",
+   "date": "2026-10-24",
+   "about": [
+    "광희동1가"
+   ],
+   "url": "https://thealibrary.org/p/6de3a661-a794-42d0-8812-33892914dae7"
+  },
+  {
+   "title": "2026 원주 만두 축제",
+   "type": "축제",
+   "date": "2026-10-23",
+   "about": [
+    "원주시"
+   ],
+   "url": "https://thealibrary.org/p/a1898fad-760c-4143-9966-629e7062eb77"
+  },
+  {
+   "title": "B",
+   "type": "EP",
+   "date": "2026-10-21",
+   "about": [
+    "유어즈"
+   ],
+   "url": "https://thealibrary.org/p/4fd7ad71-a23b-4413-ade3-10566fbcf4ae"
+  },
+  {
+   "title": "Blue",
+   "type": "싱글",
+   "date": "2026-10-21",
+   "about": [
+    "강다니엘"
+   ],
+   "url": "https://thealibrary.org/p/c65dd618-9aef-48e5-aeb4-0dcf20cc365d"
+  },
+  {
+   "title": "i love you to the moon and back",
+   "type": "미니앨범",
+   "date": "2026-10-23",
+   "about": [
+    "민니"
+   ],
+   "url": "https://thealibrary.org/p/3aa86684-b3ab-4b6f-899b-6cdbf4057018"
+  },
+  {
+   "title": "꿈의 정원",
+   "type": "EP",
+   "date": "2026-10-21",
+   "about": [
+    "이은상"
+   ],
+   "url": "https://thealibrary.org/p/56bd0dab-d8b2-4bf7-836e-1f61e62b8701"
+  },
+  {
+   "title": "미국 · 우크라이나와 3자 종전 협상 재개 합의",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "Russia"
+   ],
+   "url": "https://thealibrary.org/p/7ca58195-36e4-43b8-b69e-2187a8049f46"
+  },
+  {
+   "title": "미니 5집 BREAK EVEN 발매 기념 팝업 스토어",
+   "type": "뉴스",
+   "date": "2026-10-26",
+   "about": [
+    "아일릿"
+   ],
+   "url": "https://thealibrary.org/p/b68f0106-db31-4354-be13-472e67c0cbda"
+  },
+  {
+   "title": "삐그덕",
+   "type": "싱글",
+   "date": "2026-10-21",
+   "about": [
+    "크러쉬"
+   ],
+   "url": "https://thealibrary.org/p/167c412b-4fba-4f27-9c2a-057958cfcf36"
+  },
+  {
+   "title": "사우디 · 파키스탄 메카 방위협정 비준안 의회 제출",
+   "type": "뉴스",
+   "date": "2026-10-20",
+   "about": [
+    "Turkey"
+   ],
+   "url": "https://thealibrary.org/p/ff60e436-6eb1-46a6-95af-680a484c9eac"
+  },
+  {
+   "title": "제18회 강릉커피축제",
+   "type": "축제",
+   "date": "2026-10-21",
+   "about": [
+    "강릉시"
+   ],
+   "url": "https://thealibrary.org/p/fdc87b38-6d59-4451-8818-c85e39823504"
+  },
+  {
+   "title": "제9회 양재 말죽거리 축제",
+   "type": "축제",
+   "date": "2026-10-23",
+   "about": [
+    "양재동"
+   ],
+   "url": "https://thealibrary.org/p/4ae4fb02-d0ab-4368-bf89-c64c93e807a2"
+  },
+  {
+   "title": "크러쉬 「삐그덕」 피처링 · 뮤직비디오 출연",
+   "type": "협업",
+   "date": "2026-10-21",
+   "about": [
+    "아이유"
+   ],
+   "url": "https://thealibrary.org/p/dd253e1d-886c-4f83-9d05-2f6f8fc39739"
+  },
+  {
+   "title": "반중 코미디언 상해 모의 5명 기소",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "Taiwan"
+   ],
+   "url": "https://thealibrary.org/p/fb17c51f-b56e-43e4-8c4a-f3d02568814f"
+  },
+  {
+   "title": "북해 잭도 가스전 생산 승인",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "United Kingdom"
+   ],
+   "url": "https://thealibrary.org/p/c4521522-7718-4fbc-9c25-45b9ee8b42cf"
+  },
+  {
+   "title": "서안지구에서 브래드 랜더 등 80여 명 억류",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/b103a176-aebb-47a7-b825-f062572d8010"
+  },
+  {
+   "title": "연료세 인하(11-4~12-1)",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "South Africa"
+   ],
+   "url": "https://thealibrary.org/p/7221c183-7a93-436c-874e-298779f882f6"
+  },
+  {
+   "title": "전 치와와주 검찰총장 반역 수사",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "Mexico"
+   ],
+   "url": "https://thealibrary.org/p/c4ff4670-9d09-4e09-8e2f-efb0d2ed6cfa"
+  },
+  {
+   "title": "주사우디 대사관 비필수 인력 철수 명령",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/d9807143-6ad9-43ba-8131-ceb49afc764c"
+  },
+  {
+   "title": "카타르 · 파키스탄 · 인도네시아와 바드르 양해각서 서명",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "Turkey"
+   ],
+   "url": "https://thealibrary.org/p/62bb7ce5-0cb3-40f5-a18c-33f85b88262b"
+  },
+  {
+   "title": "폴 생피에르 플라몽동, 퀘벡 주총리 취임",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "Canada"
+   ],
+   "url": "https://thealibrary.org/p/43e59890-cdd4-49d4-bff2-df9fafc28ae1"
+  },
+  {
+   "title": "550억 달러 인수 완료 · 나스닥 상장폐지",
+   "type": "인수합병",
+   "date": "2026-08-04",
+   "about": [
+    "Electronic Arts"
+   ],
+   "url": "https://thealibrary.org/p/f1392d40-7e86-44fa-96f6-115e985071b7"
+  },
+  {
+   "title": "뉴멕시코 법원, 250억 달러 지급 명령",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "Meta Platforms"
+   ],
+   "url": "https://thealibrary.org/p/d5798deb-8cb1-4fc6-8174-cf3681f6a1d5"
+  },
+  {
+   "title": "바이오웨어 폐쇄 · 차기 매스 이펙트 취소",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "Electronic Arts"
+   ],
+   "url": "https://thealibrary.org/p/3f5c938f-aad4-4fa1-aaa9-8e0dffe96469"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "도니도니까스까스",
+   "category": "장소",
+   "disambig": "성수동1가의 음식점",
+   "url": "https://thealibrary.org/p/a7c8ce1a-dc72-4657-b6ab-93d8ef511bc6"
+  },
+  {
+   "name": "정형돈",
+   "category": "인물",
+   "disambig": "한국의 방송인",
+   "url": "https://thealibrary.org/p/ed0adcf5-638e-477c-97ca-8e8a5662c4de"
+  },
+  {
+   "name": "크러쉬",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/51255d02-9796-4146-88ce-f693a60199d6"
+  },
+  {
+   "name": "강다니엘",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/5552fdd1-b36d-4f36-989a-d47c95701991"
+  },
+  {
+   "name": "이은상",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/64847ea0-0428-4f90-a375-4223c90d4aed"
+  },
+  {
+   "name": "유어즈",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/5687225d-d030-4889-84b2-fd2435da9a5a"
+  },
+  {
+   "name": "Meta Platforms",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/0785a5f3-706f-474c-a209-65380428f973"
+  },
+  {
+   "name": "Electronic Arts",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/c526b691-903a-4aa4-af55-9a2e4bf013b0"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-11-03T23:50:27+00:00"
+}

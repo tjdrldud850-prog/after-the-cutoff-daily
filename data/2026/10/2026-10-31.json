@@ -1,0 +1,6591 @@
+{
+ "date": "2026-10-31",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 443,
+  "new_planets": 431,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "2026 홍성글로벌바비큐페스티벌",
+   "type": "행사",
+   "date": "2026-10-30",
+   "about": [
+    "홍성군"
+   ],
+   "url": "https://thealibrary.org/p/ec63f719-fe14-41b1-badc-e613295065a5"
+  },
+  {
+   "title": "2026년 임금협상 잠정 합의, 기본급 2.6% 인상",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "포스코"
+   ],
+   "url": "https://thealibrary.org/p/1300a84e-b4c9-4254-8e3c-0eb1cb798f1c"
+  },
+  {
+   "title": "2027년 1월 8일 일본 개봉 확정·예고편 공개",
+   "type": "개봉·방영",
+   "date": "2026-10-30",
+   "about": [
+    "とびらをあけたら"
+   ],
+   "url": "https://thealibrary.org/p/9e35c726-db8a-46c9-a8f1-b8a07698c83d"
+  },
+  {
+   "title": "2027년 사장단 인사, SK이노베이션 CEO에 정승일",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "SK그룹"
+   ],
+   "url": "https://thealibrary.org/p/d9e381c8-daa2-478c-845e-3bdf13cb8fba"
+  },
+  {
+   "title": "20기 5중전회 폐막, 장유샤 등 33명 당적 박탈 확정",
+   "type": "뉴스",
+   "date": "2026-10-29",
+   "about": [
+    "China"
+   ],
+   "url": "https://thealibrary.org/p/9b8ee92e-637c-487b-a172-829cc9b9e73f"
+  },
+  {
+   "title": "3분기 GDP 연율 3.4% 성장, 1년 만에 최고",
+   "type": "뉴스",
+   "date": "2026-10-29",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/fa96cd28-db31-46be-b82f-a3e05a240498"
+  },
+  {
+   "title": "3분기 영업이익 1조8183억 원, 24.3% 증가",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "기아"
+   ],
+   "url": "https://thealibrary.org/p/d1c8be71-9aa0-4dd9-9d9e-9063e7df9292"
+  },
+  {
+   "title": "50여 개 도시서 청년 반정부 시위·총파업",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "Italy"
+   ],
+   "url": "https://thealibrary.org/p/c29d90db-8078-41f0-ba26-577e2e7fa7e5"
+  },
+  {
+   "title": "9월 산업생산 3.0% 증가, 15년 6개월 만에 최대폭",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/7e21f797-2efd-4c7d-8317-5864705f6313"
+  },
+  {
+   "title": "K팝 걸그룹 최초 옥관문화훈장",
+   "type": "수상",
+   "date": "2026-10-29",
+   "about": [
+    "BLACKPINK"
+   ],
+   "url": "https://thealibrary.org/p/bbb7b478-dc1b-4cd3-ba34-dcb25f8dce67"
+  },
+  {
+   "title": "가상자산 약 63억6천만 달러 탈취, TRM랩스 '북한 소행·역대 최대'",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "Binance"
+   ],
+   "url": "https://thealibrary.org/p/7c3fbcb6-2242-4d27-b7f9-db9532a86ab6"
+  },
+  {
+   "title": "국가 1호 목포 수산식품 수출단지 준공",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "목포시"
+   ],
+   "url": "https://thealibrary.org/p/5e15cd0c-bebf-403f-bf2c-fc8f4f4dbdb5"
+  },
+  {
+   "title": "넷플릭스 실사 시리즈 개발, 도널드 글러버 주연·연출",
+   "type": "영상화",
+   "date": "2026-10-29",
+   "about": [
+    "배틀그라운드"
+   ],
+   "url": "https://thealibrary.org/p/d414a625-0446-4eca-9c36-1491d8d79704"
+  },
+  {
+   "title": "발매 2027년으로 연기",
+   "type": "뉴스",
+   "date": "2026-10-29",
+   "about": [
+    "The Duskbloods"
+   ],
+   "url": "https://thealibrary.org/p/9a4bde45-9169-47dc-ac81-87f910a93fe5"
+  },
+  {
+   "title": "부산시, 명지소각장 2033년 폐쇄 결정",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "명지동"
+   ],
+   "url": "https://thealibrary.org/p/29b1cb0e-5440-4eae-8f2f-cfb7b1894a20"
+  },
+  {
+   "title": "삼성 공장 인허가 10개월→3개월로 단축",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "충청남도"
+   ],
+   "url": "https://thealibrary.org/p/7197ee5e-651f-4865-b9ad-fa8f78280733"
+  },
+  {
+   "title": "새만금사무소 개소, 9조 원 투자 현장 거점",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "현대자동차그룹"
+   ],
+   "url": "https://thealibrary.org/p/795e9b14-7757-42b9-b78b-7aca55be3b20"
+  },
+  {
+   "title": "서울 북촌에 '경남웰컴센터' 개소",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "경상남도"
+   ],
+   "url": "https://thealibrary.org/p/fc1edfd4-36c0-47e4-80df-d2509d068ad7"
+  },
+  {
+   "title": "소아응급센터장 등 전문의 3명 사직서 제출",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "아주대학교병원"
+   ],
+   "url": "https://thealibrary.org/p/b3504303-8213-4a62-9dd4-b634bba7e5ab"
+  },
+  {
+   "title": "솔로 신곡 '愛の形' 11월 9일 배포, 주연 드라마 '溺愛' 엔딩곡",
+   "type": "싱글",
+   "date": "2026-10-30",
+   "about": [
+    "Jinto Yoshida"
+   ],
+   "url": "https://thealibrary.org/p/2f63e356-6dc2-44e7-8079-ae942a593d58"
+  },
+  {
+   "title": "스타벅스 광주지산유원지입구점 폐점",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "산수동"
+   ],
+   "url": "https://thealibrary.org/p/89cacfaa-1924-425e-9707-2f22a0cb616f"
+  },
+  {
+   "title": "어쌔신 크리드 리메이크 추가 개발 없다고 밝힘",
+   "type": "뉴스",
+   "date": "2026-10-29",
+   "about": [
+    "Ubisoft"
+   ],
+   "url": "https://thealibrary.org/p/6fc44e05-2846-4458-86fa-494fdb875a17"
+  },
+  {
+   "title": "예고편·장면 사진 공개",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "The Further Mis-Adventures of Cliff Booth"
+   ],
+   "url": "https://thealibrary.org/p/8801814f-3967-4bc9-b27b-dd6bb8dacf3f"
+  },
+  {
+   "title": "울산화력발전소 보일러타워 붕괴 조사 결과, '기둥 과다 절단'",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "남구"
+   ],
+   "url": "https://thealibrary.org/p/f1369d06-b753-4971-9842-050df6dd544f"
+  },
+  {
+   "title": "이나가키 고로·가토리 신고와 신곡 2곡 11월 2일 동시 배포",
+   "type": "싱글",
+   "date": "2026-10-30",
+   "about": [
+    "Tsuyoshi Kusanagi"
+   ],
+   "url": "https://thealibrary.org/p/38dd0aaf-a9c9-44df-a868-d35b02c1ae2e"
+  },
+  {
+   "title": "제32회 크리틱스 초이스 어워즈 진행자",
+   "type": "출연 확정",
+   "date": "2026-10-29",
+   "about": [
+    "Janelle James"
+   ],
+   "url": "https://thealibrary.org/p/9d1b6eca-8dc0-412c-b865-26745c1d8ce1"
+  },
+  {
+   "title": "제41대 병원장에 전영훈 교수",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "경북대학교병원"
+   ],
+   "url": "https://thealibrary.org/p/5818dc41-dca4-46fd-9e85-b5d7efabf894"
+  },
+  {
+   "title": "제42회 김해진영단감축제",
+   "type": "행사",
+   "date": "2026-10-30",
+   "about": [
+    "김해시"
+   ],
+   "url": "https://thealibrary.org/p/072b921e-f465-421c-8fb8-ca3a943e7f02"
+  },
+  {
+   "title": "주가 12.6% 급락, 시가총액 하루 5천억 달러 증발",
+   "type": "뉴스",
+   "date": "2026-10-29",
+   "about": [
+    "Alphabet Inc."
+   ],
+   "url": "https://thealibrary.org/p/80a32cb1-8d2b-4483-84d8-8b3ff9db1f56"
+  },
+  {
+   "title": "천은사 금동불감 국보 지정 예고",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "구례군"
+   ],
+   "url": "https://thealibrary.org/p/37d3b97c-7739-4293-921e-af150877be74"
+  },
+  {
+   "title": "첫 북미 투어 'KNOCK ON Vol.2 IN NORTH AMERICA' 시작",
+   "type": "투어",
+   "date": "2026-10-30",
+   "about": [
+    "보이넥스트도어"
+   ],
+   "url": "https://thealibrary.org/p/a544e74c-f1ec-4834-81be-e68fb32e4d42"
+  },
+  {
+   "title": "첫 티저 예고편·새 스태프 공개",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "Death Stranding Isolations"
+   ],
+   "url": "https://thealibrary.org/p/a78828a8-2976-47d0-8698-be19fba8ccdc"
+  },
+  {
+   "title": "카파도키아 괴레메 '요정 굴뚝' 바위 붕괴, 3명 사망",
+   "type": "뉴스",
+   "date": "2026-10-29",
+   "about": [
+    "Turkey"
+   ],
+   "url": "https://thealibrary.org/p/2cac5e16-1253-4efd-9086-13904e6ee2b3"
+  },
+  {
+   "title": "타이어 판매점 화재, 옆 건물·주택으로 번져",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "갈마동"
+   ],
+   "url": "https://thealibrary.org/p/dff5742d-2f2b-438d-b636-eb541d5b1002"
+  },
+  {
+   "title": "항공사 발권망 장애 12시간여 만에 복구",
+   "type": "뉴스",
+   "date": "2026-10-30",
+   "about": [
+    "인천국제공항"
+   ],
+   "url": "https://thealibrary.org/p/442ce2be-9ff9-4767-b4f6-a9a4736c499d"
+  },
+  {
+   "title": "할인 1+1 (10/30~11/11)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "뉴발란스 여성 중목양말"
+   ],
+   "url": "https://thealibrary.org/p/d05d1e77-b7fd-4ed7-b5a9-681ee2a2931e"
+  },
+  {
+   "title": "할인 1,000원 (10/30~11/11)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "노브랜드 섬유유연제 미드나잇골드향"
+   ],
+   "url": "https://thealibrary.org/p/233972cb-0e7f-4146-aa1f-eedebff0c0f5"
+  },
+  {
+   "title": "할인 1,000원 (10/30~11/11)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "노브랜드 주방세제 레몬향"
+   ],
+   "url": "https://thealibrary.org/p/1789fe6e-fc1d-4e25-a2f3-be6180c0c970"
+  },
+  {
+   "title": "할인 1,194원 (10/30~11/01)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "탄탄포크 목심"
+   ],
+   "url": "https://thealibrary.org/p/9a3b545a-28b0-4ba9-bed8-44d374cc999e"
+  },
+  {
+   "title": "할인 1,860원 (10/30~11/01)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "국내산 목심"
+   ],
+   "url": "https://thealibrary.org/p/7820b42c-1e1a-4b30-a9be-7192e3f92615"
+  },
+  {
+   "title": "할인 1,870원 (10/30~11/04)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "국내산 1등급 암돼지 목심 구이용"
+   ],
+   "url": "https://thealibrary.org/p/b21856ec-be28-4f9c-8350-afa378be9adf"
+  },
+  {
+   "title": "할인 17,980원 (10/30~11/04)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "자연주의 유기농 고식이섬유 5곡"
+   ],
+   "url": "https://thealibrary.org/p/b8237399-4702-4a39-a2fa-7efabe6fcd80"
+  },
+  {
+   "title": "할인 24,700원 (10/30~11/08)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "카누 마일드 스틱커피"
+   ],
+   "url": "https://thealibrary.org/p/23233678-a307-49f8-b9fa-b453210bd9a6"
+  },
+  {
+   "title": "할인 25,980원 (10/30~11/08)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "스타벅스 미디엄"
+   ],
+   "url": "https://thealibrary.org/p/1e6ba11a-71dd-4f08-90fa-7d85d430fecd"
+  },
+  {
+   "title": "할인 2개 이상 구매 시 30% 할인(교차 (10/30~11/04)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "자연주의 통밀100 치아바타"
+   ],
+   "url": "https://thealibrary.org/p/818e9300-e453-4522-8e23-cf15b36f5241"
+  },
+  {
+   "title": "할인 2개 이상 구매 시 50% 할인(교차 (10/30~11/04)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "돼지 불고기"
+   ],
+   "url": "https://thealibrary.org/p/8c8b852e-f0ad-4b01-93a0-185ca0b13347"
+  },
+  {
+   "title": "할인 38,680원 (10/30~11/08)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "맥심 모카골드"
+   ],
+   "url": "https://thealibrary.org/p/99305bd5-d1bf-44bb-bc28-ee05e8eae32e"
+  },
+  {
+   "title": "할인 4,980원 (10/30~11/04)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "마라샹궈"
+   ],
+   "url": "https://thealibrary.org/p/fc222748-1ddb-4c34-976f-022c6bedb263"
+  },
+  {
+   "title": "할인 4,980원 (10/30~11/04)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "알뜰 호박고구마"
+   ],
+   "url": "https://thealibrary.org/p/79d71ac5-25ca-42b3-bfb6-767b66573b37"
+  },
+  {
+   "title": "할인 4캔 골라담기 9,900원 (10/30~11/04)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "스텔라 아르투아"
+   ],
+   "url": "https://thealibrary.org/p/a32de1c4-c729-435a-8215-3a7f2e98d885"
+  },
+  {
+   "title": "할인 6,990원 (10/29~11/01)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "한우 등심 1+등급"
+   ],
+   "url": "https://thealibrary.org/p/29f36358-a7dc-470c-83cd-ecfa3bb83ecf"
+  },
+  {
+   "title": "할인 7,980원 (10/30~11/11)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "리빙뷰 데일리 볶음팬"
+   ],
+   "url": "https://thealibrary.org/p/7319491b-3b4a-4f70-87e1-61f76ff8485a"
+  },
+  {
+   "title": "할인 7,984원 (10/30~11/08)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "피코크 정말 두툼한 등심 돈까스"
+   ],
+   "url": "https://thealibrary.org/p/2c7d2401-b810-49cd-b5cf-f4e605d3947e"
+  },
+  {
+   "title": "할인 7,990원 (10/30~11/04)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "엔비사과"
+   ],
+   "url": "https://thealibrary.org/p/929bbca5-a0d0-4292-9053-50ccf7d84eda"
+  },
+  {
+   "title": "할인 9,588원 (10/30~11/08)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "코주부 리얼육포"
+   ],
+   "url": "https://thealibrary.org/p/6bc081bc-9e7f-4fed-b0bf-5ad0bd208cc7"
+  },
+  {
+   "title": "할인 9,786원 (10/30~11/11)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "양반 곱창김"
+   ],
+   "url": "https://thealibrary.org/p/abd3676e-6bd2-4717-86b4-50d1a05ff6af"
+  },
+  {
+   "title": "할인 9,980원 (10/30~11/08)",
+   "type": "할인",
+   "date": "2026-10-30",
+   "about": [
+    "중화플래터 WITH 박은영 셰프"
+   ],
+   "url": "https://thealibrary.org/p/baa73ab0-8a94-448b-b3cb-329e66423b56"
+  },
+  {
+   "title": "가격 인하 12,990원",
+   "type": "가격 변경",
+   "date": "2026-10-29",
+   "about": [
+    "엠즈베이커즈 크레이프 바움 쿠키앤크림"
+   ],
+   "url": "https://thealibrary.org/p/463ba3cf-1c49-42da-8b0c-2dd4d7487109"
+  },
+  {
+   "title": "할인 1,069,000원 (10/12~11/08)",
+   "type": "할인",
+   "date": "2026-10-12",
+   "about": [
+    "LG 오브제 김치냉장고"
+   ],
+   "url": "https://thealibrary.org/p/49121019-e1b5-477d-9774-65e75a0d2919"
+  },
+  {
+   "title": "할인 1,199,000원 (10/15~11/08)",
+   "type": "할인",
+   "date": "2026-10-15",
+   "about": [
+    "LG 스탠바이미2 MAX"
+   ],
+   "url": "https://thealibrary.org/p/219fe71d-5655-4120-b1de-9c566c533d70"
+  },
+  {
+   "title": "할인 1,229,000원 (10/17~11/01)",
+   "type": "할인",
+   "date": "2026-10-17",
+   "about": [
+    "론드 벨리네다이아귀걸이"
+   ],
+   "url": "https://thealibrary.org/p/ecb02380-792d-420f-ae3f-486684c7eb2b"
+  },
+  {
+   "title": "할인 1,299,000원 (10/15~11/08)",
+   "type": "할인",
+   "date": "2026-10-15",
+   "about": [
+    "LG 오브제 식기세척기 프리스탠딩"
+   ],
+   "url": "https://thealibrary.org/p/f3e02d78-477f-4a0d-a283-348a8628d186"
+  },
+  {
+   "title": "할인 1,679,000원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "LG 오브제 스타일러 스티머포함"
+   ],
+   "url": "https://thealibrary.org/p/df544f17-30a7-4a13-880a-3c50c6abb828"
+  },
+  {
+   "title": "할인 1,879,000원 (10/12~11/08)",
+   "type": "할인",
+   "date": "2026-10-12",
+   "about": [
+    "LG 오브제 양문형 매직스페이스"
+   ],
+   "url": "https://thealibrary.org/p/fe36b39d-a80a-4a1a-a004-ae037e86c9b3"
+  },
+  {
+   "title": "할인 1,899,000원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "LG QNED MINI LED + S20A 사운드바"
+   ],
+   "url": "https://thealibrary.org/p/18586c71-cb39-44f2-b497-779317321815"
+  },
+  {
+   "title": "할인 10,190원 (10/07~11/02)",
+   "type": "할인",
+   "date": "2026-10-07",
+   "about": [
+    "SAPPORO 캔맥주"
+   ],
+   "url": "https://thealibrary.org/p/31d27bb7-d682-4e9f-ab0b-32a615404b9f"
+  },
+  {
+   "title": "할인 10,390원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "MILKA 초코무"
+   ],
+   "url": "https://thealibrary.org/p/b5d09b95-ff23-478d-863a-068b671a80d8"
+  },
+  {
+   "title": "할인 10,390원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "ILE DE FRANCE 미니까망베르"
+   ],
+   "url": "https://thealibrary.org/p/87e94386-373c-4071-8784-53cf15d3680a"
+  },
+  {
+   "title": "할인 10,490원 (10/19~11/23)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "KRONENBOURG 1664 블랑 캔맥주"
+   ],
+   "url": "https://thealibrary.org/p/48cf8037-4cf1-4e35-8213-1a1ab42c4ef0"
+  },
+  {
+   "title": "할인 10,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "비비고 플랜테이블 오리지널 왕교자"
+   ],
+   "url": "https://thealibrary.org/p/d5d73525-46a9-418d-98f7-d601b724c15b"
+  },
+  {
+   "title": "할인 10,490원 (10/28~11/22)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "칠성사이다"
+   ],
+   "url": "https://thealibrary.org/p/2866a4c4-63e6-4817-8c7a-934a8740d544"
+  },
+  {
+   "title": "할인 10,590원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "CJ제일제당 고메 김치 우동"
+   ],
+   "url": "https://thealibrary.org/p/96a32484-dafe-4bb2-87bf-fbff70cf75ed"
+  },
+  {
+   "title": "할인 10,590원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "롯데햄 의성마늘순한구이쌈햄"
+   ],
+   "url": "https://thealibrary.org/p/b3736774-31d4-43b8-9390-b2b63ab860e7"
+  },
+  {
+   "title": "할인 10,690원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "비비고 들기름막국수"
+   ],
+   "url": "https://thealibrary.org/p/9cd49164-3a8f-4adf-90b1-fa971c985d8a"
+  },
+  {
+   "title": "할인 10,990원 (10/14~11/01)",
+   "type": "할인",
+   "date": "2026-10-14",
+   "about": [
+    "HEINZ CLASSICO 알프레도소스"
+   ],
+   "url": "https://thealibrary.org/p/642a423b-4754-4167-8fd9-9772a75d4094"
+  },
+  {
+   "title": "할인 10,990원 (10/22~11/01)",
+   "type": "할인",
+   "date": "2026-10-22",
+   "about": [
+    "포담 빼빼어포"
+   ],
+   "url": "https://thealibrary.org/p/d7e3ad5b-63f8-4bcc-8698-0e06c13b73ea"
+  },
+  {
+   "title": "할인 10,990원 (10/24~11/01)",
+   "type": "할인",
+   "date": "2026-10-24",
+   "about": [
+    "고메 함박 스테이크 (소스포함)"
+   ],
+   "url": "https://thealibrary.org/p/e7e72b61-3e91-4f51-9765-95a0d573dd2f"
+  },
+  {
+   "title": "할인 10,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "풍국면 들기름막국수"
+   ],
+   "url": "https://thealibrary.org/p/4500b856-38f7-41d8-8889-fd2efd988fc7"
+  },
+  {
+   "title": "할인 10,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "MON AMI 쁘띠까망베르"
+   ],
+   "url": "https://thealibrary.org/p/a3f1d7ad-e923-4644-bb82-431f9fdaa074"
+  },
+  {
+   "title": "할인 10,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "한우물 유기농 곤드레나물밥"
+   ],
+   "url": "https://thealibrary.org/p/4dc0ca31-ec68-405a-84f7-3825b710c9df"
+  },
+  {
+   "title": "할인 10,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "백설 하선정멸치액젓"
+   ],
+   "url": "https://thealibrary.org/p/764d5f3e-223c-4576-a595-e306b2798954"
+  },
+  {
+   "title": "할인 10,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "NERDS 구미 클러스터"
+   ],
+   "url": "https://thealibrary.org/p/812134e5-3950-4b37-89d0-6595bd6e5406"
+  },
+  {
+   "title": "할인 10,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "명랑 모짜렐라핫도그"
+   ],
+   "url": "https://thealibrary.org/p/0655b428-5d4d-4d72-a5af-71b65705d11d"
+  },
+  {
+   "title": "할인 10,990원 (10/28~11/01)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "BIFFI 머쉬룸 소스"
+   ],
+   "url": "https://thealibrary.org/p/cec807c8-71e2-4e0b-89bf-693c3ca2b7c0"
+  },
+  {
+   "title": "할인 109,900원 (10/26~11/15)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "필립스 소닉케어 전동칫솔 2인용세트 HX6403/70"
+   ],
+   "url": "https://thealibrary.org/p/0e18ffe6-e30e-4a16-a1e6-17d10f1f8e44"
+  },
+  {
+   "title": "할인 109,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "호텔 그랜드 화이트 다운이불 싱글"
+   ],
+   "url": "https://thealibrary.org/p/9928026b-2f30-4af5-a2d2-94426fb64661"
+  },
+  {
+   "title": "할인 11,190원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "해찬들 고기전용쌈장"
+   ],
+   "url": "https://thealibrary.org/p/574e554a-3962-4131-a28e-73024b97788f"
+  },
+  {
+   "title": "할인 11,390원 (10/21~11/01)",
+   "type": "할인",
+   "date": "2026-10-21",
+   "about": [
+    "한우물 새우볶음밥"
+   ],
+   "url": "https://thealibrary.org/p/52c0dda7-33dd-4f9e-9b7c-9818245785df"
+  },
+  {
+   "title": "할인 11,490원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "SVINTO 올인원 세제수세미"
+   ],
+   "url": "https://thealibrary.org/p/bee5da03-3f46-4f84-b561-b7f2509f1c88"
+  },
+  {
+   "title": "할인 11,490원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "동원 GRILLY 트러플 도이치햄"
+   ],
+   "url": "https://thealibrary.org/p/f68e8e9c-af7f-4e4f-be79-3a1d67f4aed7"
+  },
+  {
+   "title": "할인 11,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "비비고 떡볶이"
+   ],
+   "url": "https://thealibrary.org/p/c43a2f81-0fb3-4552-bd3d-f80e8ef00100"
+  },
+  {
+   "title": "할인 11,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "햇반 김치치즈주먹밥"
+   ],
+   "url": "https://thealibrary.org/p/f5e5f666-b302-4a9b-bf88-5b041854da0a"
+  },
+  {
+   "title": "할인 11,490원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "비비고 참기름"
+   ],
+   "url": "https://thealibrary.org/p/b5d96afc-1ba9-42c5-8f9a-5880bfb0e299"
+  },
+  {
+   "title": "할인 11,790원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "청년떡집 말랑말랑 꿀오랑"
+   ],
+   "url": "https://thealibrary.org/p/c6b43034-d205-46d2-ba37-8dc044f9501a"
+  },
+  {
+   "title": "할인 11,790원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "양반 그릴리부대찌개"
+   ],
+   "url": "https://thealibrary.org/p/c3e2e2c2-911e-4212-9b5f-3e1daac134f3"
+  },
+  {
+   "title": "할인 11,790원 (10/29~11/01)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "농심 안성탕면"
+   ],
+   "url": "https://thealibrary.org/p/d5801db0-7a44-47da-a560-a54127acd2a0"
+  },
+  {
+   "title": "할인 11,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "카이켄 샤도네이"
+   ],
+   "url": "https://thealibrary.org/p/00276709-cc1d-4f21-8344-565bec763188"
+  },
+  {
+   "title": "할인 11,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "레몬"
+   ],
+   "url": "https://thealibrary.org/p/4b38ad0e-3363-4349-908b-8fc7eb8aab69"
+  },
+  {
+   "title": "할인 11,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "리치스 스위트콘"
+   ],
+   "url": "https://thealibrary.org/p/4579a4fa-0f44-47df-8a51-7bda84a6f1d6"
+  },
+  {
+   "title": "할인 11,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "MAMA'S CHOICE 후라이드 쥐포튀김"
+   ],
+   "url": "https://thealibrary.org/p/026946cb-c9b4-480c-94cb-df7e32f5cb2e"
+  },
+  {
+   "title": "할인 11,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "마카롱 볼세트"
+   ],
+   "url": "https://thealibrary.org/p/73003fce-efc4-4dfe-b6a4-d7761b303498"
+  },
+  {
+   "title": "할인 11,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "한우 냉동 사골"
+   ],
+   "url": "https://thealibrary.org/p/374da46c-397b-44cd-9939-276f228f46e9"
+  },
+  {
+   "title": "할인 11,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "C-WEED 찹쌀 김부각"
+   ],
+   "url": "https://thealibrary.org/p/1d172527-2c60-45e9-a3b7-6d1c6293409e"
+  },
+  {
+   "title": "할인 11,990원 (10/29~11/15)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "APRIL AT HOME 피그먼트 경추베개"
+   ],
+   "url": "https://thealibrary.org/p/cc42e347-f286-4abc-8567-e3839d0ba369"
+  },
+  {
+   "title": "할인 114,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "크리스마스 장식 LED 대형 리본"
+   ],
+   "url": "https://thealibrary.org/p/99f63304-b598-4d4b-9f9c-0fe295a414ed"
+  },
+  {
+   "title": "할인 119,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "EIDER 남성 덕다운 재킷"
+   ],
+   "url": "https://thealibrary.org/p/07747148-ad55-45e7-965e-01e8b4b283c9"
+  },
+  {
+   "title": "할인 119,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "EIDER 여성 다운 자켓"
+   ],
+   "url": "https://thealibrary.org/p/c4386957-e429-4fc2-81fb-1515a16be2cc"
+  },
+  {
+   "title": "할인 12,290원 (10/23~11/01)",
+   "type": "할인",
+   "date": "2026-10-23",
+   "about": [
+    "하우스밀감"
+   ],
+   "url": "https://thealibrary.org/p/bb408f74-6f7e-43c1-8faf-2c992243c768"
+  },
+  {
+   "title": "할인 12,490원 (10/12~11/01)",
+   "type": "할인",
+   "date": "2026-10-12",
+   "about": [
+    "윙크 위생 롤도마"
+   ],
+   "url": "https://thealibrary.org/p/b0455b24-69b4-43e3-ab60-3c1cf041bbae"
+  },
+  {
+   "title": "할인 12,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "동원 저스트 육포 화이트 페퍼"
+   ],
+   "url": "https://thealibrary.org/p/92a59fac-0e46-4733-a211-d1d8c14b2d31"
+  },
+  {
+   "title": "할인 12,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "하림 버팔로 핫 봉"
+   ],
+   "url": "https://thealibrary.org/p/ff5123a3-5e21-450c-8d16-1bc4ec7ccc8b"
+  },
+  {
+   "title": "할인 12,490원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "이지엔 일회용 비닐장갑"
+   ],
+   "url": "https://thealibrary.org/p/804463ab-4a60-4fc6-b975-2d20b69054f1"
+  },
+  {
+   "title": "할인 12,490원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "고메 고기짜장"
+   ],
+   "url": "https://thealibrary.org/p/b9af8149-a27e-4b91-86b0-988997edcc36"
+  },
+  {
+   "title": "할인 12,490원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "IRIS 서랍형 수납함 12L 2개"
+   ],
+   "url": "https://thealibrary.org/p/ed39b2c6-d6b5-460d-a7c2-547ec8819df3"
+  },
+  {
+   "title": "할인 12,490원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "삼진어묵 김치어묵우동"
+   ],
+   "url": "https://thealibrary.org/p/98cce0b4-5fc5-46b8-8515-b03ed267f5fc"
+  },
+  {
+   "title": "할인 12,590원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "KIRKLAND SIGNATURE 버터 토피 캐슈"
+   ],
+   "url": "https://thealibrary.org/p/f9f815db-16f1-4f58-8ab8-d2b6466de3cc"
+  },
+  {
+   "title": "할인 12,690원 (10/28~11/30)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "HEINEKEN 캔맥주"
+   ],
+   "url": "https://thealibrary.org/p/239599f2-f4ce-4a0f-8d90-6ed297f37197"
+  },
+  {
+   "title": "할인 12,790원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "COMBOS 체다 치즈 크래커"
+   ],
+   "url": "https://thealibrary.org/p/cb8c316d-ee01-494e-889d-f9827b12537e"
+  },
+  {
+   "title": "할인 12,790원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "쓰리엠 박스 테이프"
+   ],
+   "url": "https://thealibrary.org/p/427af4e3-ad57-48ae-8c1f-83c44c7e66d7"
+  },
+  {
+   "title": "할인 12,790원 (10/24~11/01)",
+   "type": "할인",
+   "date": "2026-10-24",
+   "about": [
+    "GREEN NUT 호두 정과"
+   ],
+   "url": "https://thealibrary.org/p/280a71d1-7326-4f4d-bf22-f2d408f3f45b"
+  },
+  {
+   "title": "할인 12,790원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "매일두유 고단백 플레인"
+   ],
+   "url": "https://thealibrary.org/p/0dee91ad-0a2e-448c-ac69-a25d5951b504"
+  },
+  {
+   "title": "할인 12,790원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "하림 용가리 치킨"
+   ],
+   "url": "https://thealibrary.org/p/79696137-30ca-4997-8372-e7f03424108a"
+  },
+  {
+   "title": "할인 12,790원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "한우곰탕"
+   ],
+   "url": "https://thealibrary.org/p/f29aa3f7-fcbe-41c6-b19f-51026cb8b3d8"
+  },
+  {
+   "title": "할인 12,790원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "코어틴 프로틴 단백질볼"
+   ],
+   "url": "https://thealibrary.org/p/4d6b3ab3-64a6-41f6-b890-9d6bc93965a5"
+  },
+  {
+   "title": "할인 12,790원 (10/29~11/01)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "농심 신라면 소컵"
+   ],
+   "url": "https://thealibrary.org/p/99837cab-d33c-40dd-991b-15a762daa661"
+  },
+  {
+   "title": "할인 12,890원 (10/27~11/01)",
+   "type": "할인",
+   "date": "2026-10-27",
+   "about": [
+    "미니 대추토마토"
+   ],
+   "url": "https://thealibrary.org/p/b5e0d9f3-78dd-47e6-bdc9-352349340d46"
+  },
+  {
+   "title": "할인 12,990원 (10/15~11/08)",
+   "type": "할인",
+   "date": "2026-10-15",
+   "about": [
+    "DINING K 올리브오일김페스토"
+   ],
+   "url": "https://thealibrary.org/p/9bdce44c-b765-4047-bd6b-ba21f889b96c"
+  },
+  {
+   "title": "할인 12,990원 (10/16~11/01)",
+   "type": "할인",
+   "date": "2026-10-16",
+   "about": [
+    "펩시콜라"
+   ],
+   "url": "https://thealibrary.org/p/86705802-f9bc-4c3e-a193-521e3a0be51d"
+  },
+  {
+   "title": "할인 12,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "햇반 솥반 꿀약밥"
+   ],
+   "url": "https://thealibrary.org/p/7db2ba20-af82-4df6-987f-03c2b368a1c7"
+  },
+  {
+   "title": "할인 12,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "풀무원 생만두 고기배추"
+   ],
+   "url": "https://thealibrary.org/p/aab3cd94-9ecd-4b2a-8212-05c434acbcab"
+  },
+  {
+   "title": "할인 12,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "풀무원 생만두 고기미나리"
+   ],
+   "url": "https://thealibrary.org/p/38ebd06f-8157-48bd-8ab6-4e7a3cf8b36a"
+  },
+  {
+   "title": "할인 12,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "비겐 크림톤 염모제"
+   ],
+   "url": "https://thealibrary.org/p/55fb13e7-bf4c-47f6-9792-de643702a688"
+  },
+  {
+   "title": "할인 12,990원 (10/29~11/01)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "홍감자"
+   ],
+   "url": "https://thealibrary.org/p/fd951e4c-0f24-417c-be40-e66c3c702a79"
+  },
+  {
+   "title": "할인 12,990원 (10/29~11/01)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "골드망고"
+   ],
+   "url": "https://thealibrary.org/p/dd33866f-b6b9-4f3b-ac3e-b0bd3a7af9b7"
+  },
+  {
+   "title": "할인 125,900원 (10/28~11/08)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "네스프레소 에센자 미니 C30 캡슐 커피 머신"
+   ],
+   "url": "https://thealibrary.org/p/52275d66-fc0d-4ded-a33b-e376134362d7"
+  },
+  {
+   "title": "할인 126,990원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "크리스마스 트리 LED 전구 포함 1.3M"
+   ],
+   "url": "https://thealibrary.org/p/a1cfe841-d5fc-4123-a16f-31af75ac0dcc"
+  },
+  {
+   "title": "할인 13,190원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "제브라 샤프 세트"
+   ],
+   "url": "https://thealibrary.org/p/fc0350a8-ad2b-4fd1-8abd-a48970cd8c05"
+  },
+  {
+   "title": "할인 13,490원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "빙그레 더단백 단백질칩"
+   ],
+   "url": "https://thealibrary.org/p/95bf0637-c098-4760-9a88-0bcd0f6597cb"
+  },
+  {
+   "title": "할인 13,490원 (10/19~11/08)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "미이랑 캐나다산 햄프씨드"
+   ],
+   "url": "https://thealibrary.org/p/317966ea-7e69-40cc-903a-5594127800c3"
+  },
+  {
+   "title": "할인 13,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "상하키친 비프 카레"
+   ],
+   "url": "https://thealibrary.org/p/400fd967-996c-42cc-ae92-dc6dbc6d0777"
+  },
+  {
+   "title": "할인 13,490원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "버츠비 립밤 세트"
+   ],
+   "url": "https://thealibrary.org/p/f3c31d86-3318-4e60-bb01-a1da4a7beb66"
+  },
+  {
+   "title": "할인 13,490원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "좋은느낌 유기농순면맥시슬림"
+   ],
+   "url": "https://thealibrary.org/p/96a91459-9258-4846-91bf-ad607e43de85"
+  },
+  {
+   "title": "할인 13,590원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "상하목장 유기농 파우치그릭요거트 사과케일"
+   ],
+   "url": "https://thealibrary.org/p/d4c72e40-0d31-4de6-8d54-7e2cf24eb417"
+  },
+  {
+   "title": "할인 13,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "동원 보성말차"
+   ],
+   "url": "https://thealibrary.org/p/a2384179-edfd-4661-bfb7-f3146d562caf"
+  },
+  {
+   "title": "할인 13,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "비비고 수제만둣집 진한김치만두"
+   ],
+   "url": "https://thealibrary.org/p/3f5fdebf-6835-4f3f-beb8-a1bb78b564d3"
+  },
+  {
+   "title": "할인 13,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "동원 캠핑통그릴부어스트"
+   ],
+   "url": "https://thealibrary.org/p/03716554-3fa3-4bbe-923e-2e239a075208"
+  },
+  {
+   "title": "할인 13,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "올리브나무 플라스틱 화분"
+   ],
+   "url": "https://thealibrary.org/p/3fa0c35b-9a62-47ca-87ff-ec1c07d0d926"
+  },
+  {
+   "title": "할인 13,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "HARIBO 골드베렌 젤리"
+   ],
+   "url": "https://thealibrary.org/p/d836ef5f-fd31-4a19-a413-c33f2c67337a"
+  },
+  {
+   "title": "할인 13,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "아이리스 포켓용핫팩"
+   ],
+   "url": "https://thealibrary.org/p/f91ad77d-784f-480c-a52f-1c7a4382400e"
+  },
+  {
+   "title": "할인 13,990원 (10/28~11/01)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "퀸즈테이블 통살바삭유린기"
+   ],
+   "url": "https://thealibrary.org/p/572bd03e-1ffc-4469-8b2d-cb902ab15c2f"
+  },
+  {
+   "title": "할인 13,990원 (10/28~11/08)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "루마인홈 밴드형순면베개커버"
+   ],
+   "url": "https://thealibrary.org/p/c0f54534-fb94-49e6-8c83-6bb2aa495bb4"
+  },
+  {
+   "title": "할인 13,990원 (10/28~11/08)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "ZOOBIES 동물 셔파 쿠션"
+   ],
+   "url": "https://thealibrary.org/p/dd472b93-79bc-4b0d-b9f3-b815bb5fa276"
+  },
+  {
+   "title": "할인 13,990원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "헤드앤숄더 울트라 쿨멘솔 샴푸"
+   ],
+   "url": "https://thealibrary.org/p/d6f12d99-9530-4ce5-bce1-3b865e2fb592"
+  },
+  {
+   "title": "할인 14,390원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "스카치브라이트 베이킹소다 물걸레 청소포"
+   ],
+   "url": "https://thealibrary.org/p/f3b0f27c-b385-436a-8968-ff0d7cbec229"
+  },
+  {
+   "title": "할인 14,390원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "이가자연면 신길동 얼큰짬뽕"
+   ],
+   "url": "https://thealibrary.org/p/8700559c-9c30-4d11-a88f-5ce660fdaadb"
+  },
+  {
+   "title": "할인 14,390원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "듀라셀 알카라인 건전지 AAA"
+   ],
+   "url": "https://thealibrary.org/p/5043743e-4c8d-411d-9703-136f44e4c79f"
+  },
+  {
+   "title": "할인 14,390원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "듀라셀 알카라인 건전지 AA"
+   ],
+   "url": "https://thealibrary.org/p/47e83550-a32b-43a1-9337-d7d1d294096c"
+  },
+  {
+   "title": "할인 14,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "햇반 컵반 치킨마요덮밥"
+   ],
+   "url": "https://thealibrary.org/p/511dd933-b55b-4423-bd11-a3db0787d790"
+  },
+  {
+   "title": "할인 14,790원 (10/15~10/29)",
+   "type": "할인",
+   "date": "2026-10-15",
+   "about": [
+    "농심 너구리"
+   ],
+   "url": "https://thealibrary.org/p/32ac3702-7feb-4dcd-a8cf-e102f5f5c075"
+  },
+  {
+   "title": "할인 14,790원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "뉴트리플랜 뉴트리트릿 닭안심 동결건조 간식"
+   ],
+   "url": "https://thealibrary.org/p/68bc10cb-38a2-41e6-9998-9ebce32dd8f6"
+  },
+  {
+   "title": "할인 14,890원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "오리늘보 무항생제훈제슬라이스"
+   ],
+   "url": "https://thealibrary.org/p/70af395a-d639-4f24-ad03-7eca44beff09"
+  },
+  {
+   "title": "할인 14,970원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "네이처스트루스 애플사이다비니거구미"
+   ],
+   "url": "https://thealibrary.org/p/cd818c43-0fc7-4146-946e-a623a27161a1"
+  },
+  {
+   "title": "할인 14,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "슈가버블 식기세척기세제"
+   ],
+   "url": "https://thealibrary.org/p/61cdb328-0c2f-4e9c-b192-2e76ec405458"
+  },
+  {
+   "title": "할인 14,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "CENOVIS KIDS 프로폴리스 스프레이"
+   ],
+   "url": "https://thealibrary.org/p/27da7123-6c0e-418b-9b07-ceceb4c13e04"
+  },
+  {
+   "title": "할인 14,990원 (10/19~11/08)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "파이어폭스 바베큐 석쇠"
+   ],
+   "url": "https://thealibrary.org/p/595fcb39-9ba5-4735-a5a8-89bba36d5f0f"
+  },
+  {
+   "title": "할인 14,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "자몽"
+   ],
+   "url": "https://thealibrary.org/p/2f08d7ad-cfec-4b82-9ff9-a76e51f3910a"
+  },
+  {
+   "title": "할인 14,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "아워홈 갈치김치"
+   ],
+   "url": "https://thealibrary.org/p/30df7935-6b02-4e30-846e-d184b5a98b99"
+  },
+  {
+   "title": "할인 14,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "테크 울드라이 캡슐세제"
+   ],
+   "url": "https://thealibrary.org/p/70e79c83-cc3f-47c5-ba32-cefa63ab8053"
+  },
+  {
+   "title": "할인 14,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "농심 신라면 블랙"
+   ],
+   "url": "https://thealibrary.org/p/5c468fb4-1515-4ab7-9efd-515043d31afb"
+  },
+  {
+   "title": "할인 14,990원 (10/28~11/01)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "퀸즈테이블 쫀득바삭꿔바로우"
+   ],
+   "url": "https://thealibrary.org/p/7a533532-c47d-41c3-a903-7470ac93425a"
+  },
+  {
+   "title": "할인 14,990원 (10/28~11/08)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "OTTAVIO 엑스트라버진올리브유"
+   ],
+   "url": "https://thealibrary.org/p/ab2f13ba-c734-40ec-874c-ce9d7f1dbd57"
+  },
+  {
+   "title": "할인 144,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "호텔 그랜드 화이트 다운이불 퀸"
+   ],
+   "url": "https://thealibrary.org/p/562dcae8-5ea0-476c-b68e-f7eeb8ff3789"
+  },
+  {
+   "title": "할인 149,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "케어팟 가습기 스탠드 MS043 LIGHTING PLUS"
+   ],
+   "url": "https://thealibrary.org/p/9afb9940-63d8-4200-a579-7e8548042d8e"
+  },
+  {
+   "title": "할인 15,190원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "POST 통보리 그래놀라"
+   ],
+   "url": "https://thealibrary.org/p/da07e3b7-e5d2-437b-953a-7c267e23442e"
+  },
+  {
+   "title": "할인 15,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "슈가버블 과탄산소다 표백제"
+   ],
+   "url": "https://thealibrary.org/p/5d4eaf9c-5640-4aa6-8ae8-1aae8750b9f2"
+  },
+  {
+   "title": "할인 15,590원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "스카치브라이트 초강력 린트롤러"
+   ],
+   "url": "https://thealibrary.org/p/954e5f5e-ba7c-4551-9dc7-e54cff1c664d"
+  },
+  {
+   "title": "할인 15,690원 (10/27~11/01)",
+   "type": "할인",
+   "date": "2026-10-27",
+   "about": [
+    "ZIPLOC 냉장용 지퍼백"
+   ],
+   "url": "https://thealibrary.org/p/86f2ae8e-3ac5-471d-8396-b00f174c9293"
+  },
+  {
+   "title": "할인 15,790원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "페브리즈 섬유탈취제 다우니향"
+   ],
+   "url": "https://thealibrary.org/p/5d7b6722-26bd-4075-9d0d-5a89209463c2"
+  },
+  {
+   "title": "할인 15,790원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "BREF 변기세정볼(레몬)"
+   ],
+   "url": "https://thealibrary.org/p/9cdcc449-1d77-4a34-a239-6ffbb085d92a"
+  },
+  {
+   "title": "할인 15,990원 (10/15~11/01)",
+   "type": "할인",
+   "date": "2026-10-15",
+   "about": [
+    "기라로쉬 모달선염 타월세트"
+   ],
+   "url": "https://thealibrary.org/p/09fee2ce-3836-46aa-b044-5bcf96b4c152"
+  },
+  {
+   "title": "할인 15,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "기린 오후의홍차 밀크티"
+   ],
+   "url": "https://thealibrary.org/p/0128bab3-dd1f-4f0c-ba22-42988d981934"
+  },
+  {
+   "title": "할인 15,990원 (10/19~11/08)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "동구밭 샴푸&트리트먼트바"
+   ],
+   "url": "https://thealibrary.org/p/106790cd-84a4-4a43-b703-e76f60717a5f"
+  },
+  {
+   "title": "할인 15,990원 (10/21~11/01)",
+   "type": "할인",
+   "date": "2026-10-21",
+   "about": [
+    "DELICI 두바이스타일 초콜릿무스"
+   ],
+   "url": "https://thealibrary.org/p/1564312b-f92a-442b-8a95-0767fd910284"
+  },
+  {
+   "title": "할인 15,990원 (10/21~11/03)",
+   "type": "할인",
+   "date": "2026-10-21",
+   "about": [
+    "삼풍 종이용기세트"
+   ],
+   "url": "https://thealibrary.org/p/a0e14eaf-4c6a-4eb7-bc21-c26b3b5a6c4d"
+  },
+  {
+   "title": "할인 15,990원 (10/23~10/29)",
+   "type": "할인",
+   "date": "2026-10-23",
+   "about": [
+    "얄스버그 슬라이스치즈"
+   ],
+   "url": "https://thealibrary.org/p/fe941a71-1734-46c6-bd4e-37d1aa7d4002"
+  },
+  {
+   "title": "할인 15,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "베리 스키르 케익"
+   ],
+   "url": "https://thealibrary.org/p/dfaaa159-c3bc-41a8-bf1b-7b365ca0ec9b"
+  },
+  {
+   "title": "할인 15,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "마이노멀 두부면"
+   ],
+   "url": "https://thealibrary.org/p/41b06347-6eb9-48f1-82f0-bba52ce5a30c"
+  },
+  {
+   "title": "할인 15,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "안옥남 누룽지 미역국"
+   ],
+   "url": "https://thealibrary.org/p/9e013064-6f49-4c29-bb25-b7dbf23130dc"
+  },
+  {
+   "title": "할인 15,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "고메 중화짬뽕"
+   ],
+   "url": "https://thealibrary.org/p/1892b0a6-cc90-4da4-8fb9-31fd393d3c5a"
+  },
+  {
+   "title": "할인 15,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "고메 소바바소이허니순살"
+   ],
+   "url": "https://thealibrary.org/p/18a3933f-1ea8-44a6-8eb0-d39514371dce"
+  },
+  {
+   "title": "할인 15,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "APRIL AT HOME 땅콩형 베개"
+   ],
+   "url": "https://thealibrary.org/p/83515df2-3668-4228-94d5-c781d382aadc"
+  },
+  {
+   "title": "할인 15,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "PUMA 키즈 카고 조거"
+   ],
+   "url": "https://thealibrary.org/p/136aa575-8eec-4765-95c3-2cb7d8450331"
+  },
+  {
+   "title": "할인 15,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "어리굴젓"
+   ],
+   "url": "https://thealibrary.org/p/b16523d2-99e4-4f17-9ab9-30029dfdfcbe"
+  },
+  {
+   "title": "할인 15,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "청정원 순창 100%국산 고추장"
+   ],
+   "url": "https://thealibrary.org/p/0544ed53-48c7-42b4-95c2-9418078faade"
+  },
+  {
+   "title": "할인 15,990원 (10/29~11/01)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "KIRKLAND SIGNATURE 압착 사과주스"
+   ],
+   "url": "https://thealibrary.org/p/bb0e1932-1ed3-41da-bbbd-e9cf1b23d338"
+  },
+  {
+   "title": "할인 15,990원 (10/29~11/01)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "CP 플레이밍 치킨 텐더"
+   ],
+   "url": "https://thealibrary.org/p/7b4e7e6d-d6b1-4e62-9179-2ed9d9341ebc"
+  },
+  {
+   "title": "할인 15,990원 (10/29~11/06)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "NIKE 러닝벨트"
+   ],
+   "url": "https://thealibrary.org/p/ac760183-2917-4c5a-9074-afc9b9f09282"
+  },
+  {
+   "title": "할인 16,290원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "비비고 사골시래기된장국"
+   ],
+   "url": "https://thealibrary.org/p/ddf107e8-95c2-4456-ba4c-6e1f046f6552"
+  },
+  {
+   "title": "할인 16,490원 (10/19~10/29)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "농심 새우탕 / 튀김우동"
+   ],
+   "url": "https://thealibrary.org/p/2e9b1689-926a-413f-aa46-68401c88fa42"
+  },
+  {
+   "title": "할인 16,490원 (10/23~11/01)",
+   "type": "할인",
+   "date": "2026-10-23",
+   "about": [
+    "팽성농협 아끼바레현미"
+   ],
+   "url": "https://thealibrary.org/p/661d1c5d-45f2-4910-b6ce-7c500ff46531"
+  },
+  {
+   "title": "할인 16,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "일일곡식 카무트저당쉐이크"
+   ],
+   "url": "https://thealibrary.org/p/b5015588-c6cd-4fbb-a67c-b22a87559903"
+  },
+  {
+   "title": "할인 16,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "씨앗젓"
+   ],
+   "url": "https://thealibrary.org/p/10aac23c-a3c3-4fa5-b501-6f6d552fb3e5"
+  },
+  {
+   "title": "할인 16,790원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "고삼농협 한우곰탕"
+   ],
+   "url": "https://thealibrary.org/p/50c0eaae-ab49-4bde-bb4e-3752f3217914"
+  },
+  {
+   "title": "할인 16,790원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "대림바스 필터 주방헤드"
+   ],
+   "url": "https://thealibrary.org/p/d3b5a22c-bb18-4fe0-9a6d-7cb1810e760f"
+  },
+  {
+   "title": "할인 16,790원 (10/29~11/01)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "농심 올리브 짜파게티"
+   ],
+   "url": "https://thealibrary.org/p/76ac3c24-d84b-4abd-88f4-6713767de96e"
+  },
+  {
+   "title": "할인 16,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "정직하개 애견용 소고기육포"
+   ],
+   "url": "https://thealibrary.org/p/370d0e0b-a698-4b91-b9a1-dbfd34d1d6fa"
+  },
+  {
+   "title": "할인 16,990원 (10/20~11/01)",
+   "type": "할인",
+   "date": "2026-10-20",
+   "about": [
+    "NATURE VALLEY 프로틴 바"
+   ],
+   "url": "https://thealibrary.org/p/63369d30-5a07-4725-85ce-88cf571eeeb0"
+  },
+  {
+   "title": "할인 16,990원 (10/24~11/01)",
+   "type": "할인",
+   "date": "2026-10-24",
+   "about": [
+    "CADINA 완두콩 칩"
+   ],
+   "url": "https://thealibrary.org/p/8d0e503b-72f5-429c-bddd-3a9c7caaaf0d"
+  },
+  {
+   "title": "할인 16,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "고메 베이컨트러플파스타"
+   ],
+   "url": "https://thealibrary.org/p/19c03571-c383-47a0-8d2b-66053d8ecf14"
+  },
+  {
+   "title": "할인 16,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "VONBEE 호두아몬드 율무차"
+   ],
+   "url": "https://thealibrary.org/p/c73af6cc-d556-4c4c-a5d0-73a8ea44156e"
+  },
+  {
+   "title": "할인 16,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "FIJI 모락셀라 스포츠세탁세제"
+   ],
+   "url": "https://thealibrary.org/p/ea26a75f-5e53-43d2-bb4c-dde3db541549"
+  },
+  {
+   "title": "할인 16,990원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "KITKAT 녹차"
+   ],
+   "url": "https://thealibrary.org/p/65071689-3ef0-4bf6-8ac9-f8ca6942b357"
+  },
+  {
+   "title": "할인 169,900원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "삼성 커브드모니터"
+   ],
+   "url": "https://thealibrary.org/p/04ba4bc0-f986-40ad-a579-fe26e538bcd7"
+  },
+  {
+   "title": "할인 17,490원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "페브리즈 화장실비치형 방향제/탈취제"
+   ],
+   "url": "https://thealibrary.org/p/e091ee41-e87c-45af-8275-517548f035e0"
+  },
+  {
+   "title": "할인 17,490원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "삼성물산 프리미엄A4복사용지"
+   ],
+   "url": "https://thealibrary.org/p/32dd93ea-ea98-4874-9623-5ef6aaa4a5dc"
+  },
+  {
+   "title": "할인 17,590원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "NATURAL CORE 천연 오리가슴살"
+   ],
+   "url": "https://thealibrary.org/p/34269996-b9ec-4bc4-9ccf-2c3aab59872d"
+  },
+  {
+   "title": "할인 17,990원 (10/26~10/31)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "SNICKERS 펀사이즈 초콜릿"
+   ],
+   "url": "https://thealibrary.org/p/8c07c313-54e0-403d-808b-37e9f6f77d2c"
+  },
+  {
+   "title": "할인 17,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "다우니 섬유유연제 화이트 티"
+   ],
+   "url": "https://thealibrary.org/p/6d402520-6fe1-4690-814a-2a68d9c42dc7"
+  },
+  {
+   "title": "할인 17,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "레노아 섬유유연제 화이트머스크향"
+   ],
+   "url": "https://thealibrary.org/p/3a370c2a-3a41-4f79-a476-d8d75c77b687"
+  },
+  {
+   "title": "할인 17,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "RICOLA 레몬민트 허브캔디"
+   ],
+   "url": "https://thealibrary.org/p/c914f022-bcd6-4b9e-9e9d-222d39bf5862"
+  },
+  {
+   "title": "할인 17,990원 (10/26~11/15)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "빌라마리아 쇼비뇽 블랑"
+   ],
+   "url": "https://thealibrary.org/p/a6eaa12f-5ae6-409a-a41b-4041aa01a6d3"
+  },
+  {
+   "title": "할인 17,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "셀리맥스 어성초 지우개패드"
+   ],
+   "url": "https://thealibrary.org/p/ab676113-4bb5-40d6-9f92-93d84c44ab2c"
+  },
+  {
+   "title": "할인 17,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "아비노 바디로션 라벤더향OR무향"
+   ],
+   "url": "https://thealibrary.org/p/e03b5d8a-7364-4ae7-9605-c75015880e97"
+  },
+  {
+   "title": "할인 17,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "LOACKER 미니 웨하스 믹스"
+   ],
+   "url": "https://thealibrary.org/p/dc8e7ac6-0356-48ca-bfe0-4cbbb950d5c0"
+  },
+  {
+   "title": "할인 17,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "WITOR'S 이탈리안 트러플"
+   ],
+   "url": "https://thealibrary.org/p/1e8fc016-fcde-4224-bbf4-7d7328f89ef2"
+  },
+  {
+   "title": "할인 17,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "MAMA'S CHOICE 버터구이 오징어"
+   ],
+   "url": "https://thealibrary.org/p/67e95ee1-f76e-4507-b5e9-e080bbdd1f82"
+  },
+  {
+   "title": "할인 17,990원 (10/28~11/15)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "GUESS 주니어프리컷브라"
+   ],
+   "url": "https://thealibrary.org/p/1033c035-e301-4a52-a249-b4bad196b64d"
+  },
+  {
+   "title": "할인 18,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "GUESS 아동팬티"
+   ],
+   "url": "https://thealibrary.org/p/9ad0cb43-a3b7-4242-b89e-1efce1475616"
+  },
+  {
+   "title": "할인 18,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "KRAFT 양송이 스프"
+   ],
+   "url": "https://thealibrary.org/p/7815388d-62cc-4874-8157-fd9b445608c0"
+  },
+  {
+   "title": "할인 18,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "토레타 과채이온음료"
+   ],
+   "url": "https://thealibrary.org/p/d76f74b2-0a71-415e-b5f3-4d9fefe7c35d"
+  },
+  {
+   "title": "할인 18,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "미이랑 파로 혼합 15곡"
+   ],
+   "url": "https://thealibrary.org/p/31a7f4ff-cc78-41f9-8d20-7e99b124a7c6"
+  },
+  {
+   "title": "할인 18,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "ATTIC&BASE 2단 슬라이딩 정리함"
+   ],
+   "url": "https://thealibrary.org/p/0984abd3-6dcf-4060-91e0-c53d62358182"
+  },
+  {
+   "title": "할인 18,990원 (10/27~11/01)",
+   "type": "할인",
+   "date": "2026-10-27",
+   "about": [
+    "PISTI 피스타치오 스프레드"
+   ],
+   "url": "https://thealibrary.org/p/a8cce489-af67-4a25-8b9a-e6f1acb12319"
+  },
+  {
+   "title": "할인 189,900원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "럭스나인 컴바인폼매트리스"
+   ],
+   "url": "https://thealibrary.org/p/160292b2-ef25-4986-aa56-15dc55347afe"
+  },
+  {
+   "title": "할인 189,900원 (10/26~11/15)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "브라운 전기 면도기 8663CC / 8667CC"
+   ],
+   "url": "https://thealibrary.org/p/ff280ac0-71df-4dea-89ef-04222fae8fdf"
+  },
+  {
+   "title": "할인 19,990원 (10/19~11/08)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "PEANUTS 벨루어 라운지세트"
+   ],
+   "url": "https://thealibrary.org/p/cf317e47-3af4-4b14-a7ed-1b293713174e"
+  },
+  {
+   "title": "할인 19,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "파워에이드 이온음료"
+   ],
+   "url": "https://thealibrary.org/p/9f9c086d-f0d6-4312-9d93-b2c5c05d4c2b"
+  },
+  {
+   "title": "할인 19,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "GUESS 여성 기모 바지"
+   ],
+   "url": "https://thealibrary.org/p/89153e9c-4a8c-41d6-91fa-85d5e74c1c19"
+  },
+  {
+   "title": "할인 19,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "PUMA 남성 트레이닝팬츠"
+   ],
+   "url": "https://thealibrary.org/p/9fc819f8-2f77-4753-b53d-788a748cc97c"
+  },
+  {
+   "title": "할인 19,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "레고 모형 보관함"
+   ],
+   "url": "https://thealibrary.org/p/cd878103-be41-4d8d-aba1-3a45178d4bd0"
+  },
+  {
+   "title": "할인 19,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "쉬크 인튜이션 제모기 세트"
+   ],
+   "url": "https://thealibrary.org/p/2cb2407f-8857-4e18-99e9-029ad9be5575"
+  },
+  {
+   "title": "할인 19,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "디펜드 안심 성인용기저귀 (남녀공용)"
+   ],
+   "url": "https://thealibrary.org/p/48297162-1259-4c64-9867-20a48f7b061b"
+  },
+  {
+   "title": "할인 19,990원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "수려한 비책진생 윤 2X 스킨"
+   ],
+   "url": "https://thealibrary.org/p/147de1aa-e816-4671-be17-1fad8bb992cf"
+  },
+  {
+   "title": "할인 196,900원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "닌자 4 IN 1 블렌더"
+   ],
+   "url": "https://thealibrary.org/p/682e8bea-c040-4899-b433-9a5f4852a5e3"
+  },
+  {
+   "title": "할인 2,099,000원 (10/12~11/08)",
+   "type": "할인",
+   "date": "2026-10-12",
+   "about": [
+    "LG 오브제 FIT&MAX 김치냉장고"
+   ],
+   "url": "https://thealibrary.org/p/e472df49-16d6-413e-b6e4-0154ba9b15e3"
+  },
+  {
+   "title": "할인 2,099,000원 (10/15~11/08)",
+   "type": "할인",
+   "date": "2026-10-15",
+   "about": [
+    "LG OLED TV 스탠드/벽걸이택1"
+   ],
+   "url": "https://thealibrary.org/p/5aec6df0-4225-4032-9785-3852d921c37e"
+  },
+  {
+   "title": "할인 2,799,000원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "SAMSUNG 비스포크 김치냉장고"
+   ],
+   "url": "https://thealibrary.org/p/904b959f-ce2c-45fb-a65b-a82b146245ab"
+  },
+  {
+   "title": "할인 20,190원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "비비고 스팸듬뿍부대찌개"
+   ],
+   "url": "https://thealibrary.org/p/384a97c7-ae1c-414e-b494-abdd2de328ae"
+  },
+  {
+   "title": "할인 20,470원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "에버스트로겐"
+   ],
+   "url": "https://thealibrary.org/p/5edcf944-2ea4-4f5e-b559-07fe118de0ad"
+  },
+  {
+   "title": "할인 20,490원 (10/24~11/01)",
+   "type": "할인",
+   "date": "2026-10-24",
+   "about": [
+    "NATURE VALLEY 트레일 믹스 바"
+   ],
+   "url": "https://thealibrary.org/p/a567ab64-13f9-45c6-9f6c-f63fe2039f28"
+  },
+  {
+   "title": "할인 20,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "KIRKLAND SIGNATURE 허니 마카다미아"
+   ],
+   "url": "https://thealibrary.org/p/3844540f-d6bd-4faa-afed-cf37be673d19"
+  },
+  {
+   "title": "할인 20,790원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "다우니 향기부스터 화이트티"
+   ],
+   "url": "https://thealibrary.org/p/a9528e8c-e121-4bac-a35b-a04a05192bc2"
+  },
+  {
+   "title": "할인 20,790원 (10/26~11/15)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "JEEP 남성긴소매크루"
+   ],
+   "url": "https://thealibrary.org/p/82231e62-1749-4e68-96d5-636115d0d127"
+  },
+  {
+   "title": "할인 20,990원 (10/12~11/01)",
+   "type": "할인",
+   "date": "2026-10-12",
+   "about": [
+    "동원 EPA 참치"
+   ],
+   "url": "https://thealibrary.org/p/fb71cc00-854f-4fa5-894f-ba65e958f45f"
+  },
+  {
+   "title": "할인 20,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "GUESS 남성 박서쇼츠"
+   ],
+   "url": "https://thealibrary.org/p/998932ae-7eb5-4f1e-8b22-06d8b39b872c"
+  },
+  {
+   "title": "할인 20,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "크리스마스 장식 뜨개 인형"
+   ],
+   "url": "https://thealibrary.org/p/958bd053-06ff-42ec-b416-2cc3035edcb7"
+  },
+  {
+   "title": "할인 20,990원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "수려한 비책진생 윤 2X 에멀젼"
+   ],
+   "url": "https://thealibrary.org/p/2b1de478-6890-4be8-90ec-f605b6b4df96"
+  },
+  {
+   "title": "할인 20,990원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "비비고 총각김치"
+   ],
+   "url": "https://thealibrary.org/p/5e5f3e8c-86cc-4200-9a0f-625df9d198ba"
+  },
+  {
+   "title": "할인 21,490원 (10/19~11/08)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "얼라이브 삼부커스 엘더베리"
+   ],
+   "url": "https://thealibrary.org/p/e1908330-8443-4c57-8966-9ff75ee038e1"
+  },
+  {
+   "title": "할인 21,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "멕리듬 스팀 아이마스크"
+   ],
+   "url": "https://thealibrary.org/p/0888b59f-eaaa-4502-840a-416c1cf38d06"
+  },
+  {
+   "title": "할인 21,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "KIRKLAND SIGNATURE 코코넛오일"
+   ],
+   "url": "https://thealibrary.org/p/4a402b32-4694-4425-ba6c-02d9a95d7ac5"
+  },
+  {
+   "title": "할인 21,490원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "DKNY 플러시 라운지세트"
+   ],
+   "url": "https://thealibrary.org/p/fdf67292-32c3-4265-9e58-ad7d0788067e"
+  },
+  {
+   "title": "할인 21,990원 (10/22~11/15)",
+   "type": "할인",
+   "date": "2026-10-22",
+   "about": [
+    "COLUMBIA 남성스웨트 셔츠"
+   ],
+   "url": "https://thealibrary.org/p/a0380f6d-c456-4a2e-a278-280bf658a043"
+  },
+  {
+   "title": "할인 21,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "링티 쿨 가드 레몬맛"
+   ],
+   "url": "https://thealibrary.org/p/e2a57b40-8ae1-43c3-be6d-6ead5d6af16b"
+  },
+  {
+   "title": "할인 21,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "꼬박꼬밥 프로틴쉐이크 초코맛"
+   ],
+   "url": "https://thealibrary.org/p/0b24e1f5-bc02-4e59-8df1-34ef114a5230"
+  },
+  {
+   "title": "할인 22,790원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "대림바스 필터샤워헤드세트"
+   ],
+   "url": "https://thealibrary.org/p/cbdea029-9220-4e7c-82c0-5d6fab806f2d"
+  },
+  {
+   "title": "할인 22,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "감홍사과"
+   ],
+   "url": "https://thealibrary.org/p/2321eb9e-f7c3-4c85-b110-32b352bcc357"
+  },
+  {
+   "title": "할인 22,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "햇반 서리태 흑미밥"
+   ],
+   "url": "https://thealibrary.org/p/635bcca3-da4e-4e60-b4f7-63e884fd0e64"
+  },
+  {
+   "title": "할인 22,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "TRIUMPH 존이지젤리브라"
+   ],
+   "url": "https://thealibrary.org/p/f42b2b46-8b4e-4193-b40b-0b3e27844eaf"
+  },
+  {
+   "title": "할인 223,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "디월트 햄머드릴세트"
+   ],
+   "url": "https://thealibrary.org/p/b9a089bd-1444-4346-9453-1a1b759d7635"
+  },
+  {
+   "title": "할인 23,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "한미양행 콘드로이친1200"
+   ],
+   "url": "https://thealibrary.org/p/6aaec4e2-ff07-4eae-b9fb-31c1fd201c41"
+  },
+  {
+   "title": "할인 23,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "글라스락 보온도시락 (가방 포함)"
+   ],
+   "url": "https://thealibrary.org/p/9d0ca96f-a292-4a22-ac42-e3bc3ceb7b09"
+  },
+  {
+   "title": "할인 23,990원 (10/19~11/08)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "JEEP 남성 긴소매 후디"
+   ],
+   "url": "https://thealibrary.org/p/ba2cc252-f2df-4ab0-a0f5-797772c63c14"
+  },
+  {
+   "title": "할인 23,990원 (10/19~11/08)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "DANIEL HECHTER 남성 케이블 니트"
+   ],
+   "url": "https://thealibrary.org/p/b9d8d525-d874-4b0a-a390-df884d5bfee6"
+  },
+  {
+   "title": "할인 23,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "BOHEMIAN ROASTERS 박이추스페셜티커피"
+   ],
+   "url": "https://thealibrary.org/p/6e099bc9-7c41-4dd2-aaa3-1b744b0634d7"
+  },
+  {
+   "title": "할인 23,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "앵커FP 무염버터"
+   ],
+   "url": "https://thealibrary.org/p/fad20b1b-d0fc-483d-a87d-9452d93547a3"
+  },
+  {
+   "title": "할인 23,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "CENOVIS 코엔자임큐텐"
+   ],
+   "url": "https://thealibrary.org/p/225cb776-8b8b-4b3f-a0c9-ee9518aae196"
+  },
+  {
+   "title": "할인 23,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "광동 보감쌍화진액"
+   ],
+   "url": "https://thealibrary.org/p/b046fef9-50f9-48dd-ab3b-1a2a53a3cbad"
+  },
+  {
+   "title": "할인 23,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "CODES COMBINE 여성 파자마 세트"
+   ],
+   "url": "https://thealibrary.org/p/0f099ca2-6ac7-4ac1-af85-9af5c3411854"
+  },
+  {
+   "title": "할인 23,990원 (10/26~11/15)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "OUTDOOR PRODUCTS 남성플리스크루"
+   ],
+   "url": "https://thealibrary.org/p/93cceab5-771a-4e56-95de-c6e5b1626ae1"
+  },
+  {
+   "title": "할인 23,990원 (10/26~11/15)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "브레드앤버터 샤도네이"
+   ],
+   "url": "https://thealibrary.org/p/5c7d609e-7e0d-4f50-883f-345d0d103a76"
+  },
+  {
+   "title": "할인 23,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "드시모네 키즈 케어"
+   ],
+   "url": "https://thealibrary.org/p/00b13e54-5e51-4316-99ef-6b5fabf7f6c2"
+  },
+  {
+   "title": "할인 23,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "CRESSON 여성 기모 바지"
+   ],
+   "url": "https://thealibrary.org/p/c1130025-57ac-4198-8b6f-f512fa161933"
+  },
+  {
+   "title": "할인 23,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "KULTE 남성 스판 면바지"
+   ],
+   "url": "https://thealibrary.org/p/56a4d1ce-2acf-4bd2-999c-afbda7126824"
+  },
+  {
+   "title": "할인 23,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "에밀리오 모로 뗌쁘라니요"
+   ],
+   "url": "https://thealibrary.org/p/ce68f782-6d17-4a0a-81ae-b23e7e3a71e6"
+  },
+  {
+   "title": "할인 23,990원 (10/27~11/08)",
+   "type": "할인",
+   "date": "2026-10-27",
+   "about": [
+    "VONBEE 아카시아 스틱꿀"
+   ],
+   "url": "https://thealibrary.org/p/16631ec8-ed9f-4902-a249-43f7ba4082e5"
+  },
+  {
+   "title": "할인 24,490원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "씰리 스탠다드 베개"
+   ],
+   "url": "https://thealibrary.org/p/443ab777-cf80-46a2-bf54-31e512587378"
+  },
+  {
+   "title": "할인 24,490원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "HAAGEN-DAZS 미니컵 컬렉션"
+   ],
+   "url": "https://thealibrary.org/p/180d00d7-5d9f-4d2d-af15-318548e6f717"
+  },
+  {
+   "title": "할인 24,790원 (10/20~11/01)",
+   "type": "할인",
+   "date": "2026-10-20",
+   "about": [
+    "HAAGEN-DAZS 스틱바"
+   ],
+   "url": "https://thealibrary.org/p/a499b70c-6012-4d6c-8f97-58bd3dd15184"
+  },
+  {
+   "title": "할인 24,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "크리스마스 장식 눈사람 인형"
+   ],
+   "url": "https://thealibrary.org/p/74f1629f-692e-403b-b1b7-11e9b6a2f8e8"
+  },
+  {
+   "title": "할인 25,490원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "블랙모어스 피쉬오일미니캡슐"
+   ],
+   "url": "https://thealibrary.org/p/44cdb47e-0a19-444d-a1e4-eddb01f2bb48"
+  },
+  {
+   "title": "할인 25,490원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "FILA 남성 트리코트팬츠"
+   ],
+   "url": "https://thealibrary.org/p/5f96105b-673f-4e66-8b0f-247e6301737b"
+  },
+  {
+   "title": "할인 25,590원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "덴프스 트루바이타민이뮨"
+   ],
+   "url": "https://thealibrary.org/p/0f475bd3-ab8f-4491-b7e9-3a14610bed5e"
+  },
+  {
+   "title": "할인 25,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "팬시피스트 고양이 주식캔"
+   ],
+   "url": "https://thealibrary.org/p/20f02524-6a2f-4cd7-b3c1-666487a4b05c"
+  },
+  {
+   "title": "할인 25,990원 (10/27~11/01)",
+   "type": "할인",
+   "date": "2026-10-27",
+   "about": [
+    "스팸 클래식"
+   ],
+   "url": "https://thealibrary.org/p/a4880b0c-487c-43f3-8f87-035e02080efc"
+  },
+  {
+   "title": "할인 26,690원 (10/05~11/01)",
+   "type": "할인",
+   "date": "2026-10-05",
+   "about": [
+    "JAMESON 아이리쉬 위스키"
+   ],
+   "url": "https://thealibrary.org/p/7a4391ed-e08a-4323-b41d-503b8ec7d43c"
+  },
+  {
+   "title": "할인 26,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "PREMIER PROTEIN 단백질 드링크"
+   ],
+   "url": "https://thealibrary.org/p/5682b58d-d2bd-4bb7-a966-50483718ade0"
+  },
+  {
+   "title": "할인 26,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "우삼겹 낙곱새"
+   ],
+   "url": "https://thealibrary.org/p/90b70846-0aca-4b8c-8e14-d29544641223"
+  },
+  {
+   "title": "할인 26,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "크리스마스 장식 LED 우든 아이콘"
+   ],
+   "url": "https://thealibrary.org/p/142b5572-4953-4dbe-a812-6faca449515f"
+  },
+  {
+   "title": "할인 26,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "테라브레스 헬시검스 오랄린스"
+   ],
+   "url": "https://thealibrary.org/p/ef1047a9-27b4-42ef-b7c0-80b9d2850478"
+  },
+  {
+   "title": "할인 27,290원 (09/28~11/02)",
+   "type": "할인",
+   "date": "2026-09-28",
+   "about": [
+    "HEINEKEN 드래프트 케그"
+   ],
+   "url": "https://thealibrary.org/p/e633586b-a93a-44b5-a177-09b04989dda1"
+  },
+  {
+   "title": "할인 27,490원 (10/22~12/04)",
+   "type": "할인",
+   "date": "2026-10-22",
+   "about": [
+    "산토리위스키 가쿠빈"
+   ],
+   "url": "https://thealibrary.org/p/e15fe950-7483-4f67-8c42-9568cc95dd3c"
+  },
+  {
+   "title": "할인 27,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "NATALIE'S 플로리다오렌지 주스"
+   ],
+   "url": "https://thealibrary.org/p/55eb6bc8-a407-4999-997d-94c5cd08ea28"
+  },
+  {
+   "title": "할인 27,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "눅스 멀티 리치오일"
+   ],
+   "url": "https://thealibrary.org/p/3100abcd-aabc-4054-bb50-218b5cac9f67"
+  },
+  {
+   "title": "할인 27,990원 (10/27~11/01)",
+   "type": "할인",
+   "date": "2026-10-27",
+   "about": [
+    "M&M'S 믹스 초콜릿"
+   ],
+   "url": "https://thealibrary.org/p/1cbe9ad7-1f46-478e-924a-7bb19be1a7d8"
+  },
+  {
+   "title": "할인 28,490원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "MILLET 라이트 집업티셔츠"
+   ],
+   "url": "https://thealibrary.org/p/94efea6e-c2af-4eb6-a919-13afd7fc1098"
+  },
+  {
+   "title": "할인 29,490원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "온그리디언츠 스킨 베리어 카밍 로션"
+   ],
+   "url": "https://thealibrary.org/p/a3fc253f-a84b-408a-9c8a-1752e295d7d2"
+  },
+  {
+   "title": "할인 29,490원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "세이프라이프 소화기 Z07 자동차/캠핑/가정"
+   ],
+   "url": "https://thealibrary.org/p/8eda4864-7d20-4a15-83e7-b8eb48badc9a"
+  },
+  {
+   "title": "할인 29,590원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "여에스더 글루타치온 9X"
+   ],
+   "url": "https://thealibrary.org/p/b6cfe3c3-fa30-4607-a14b-c4b8f5ab7848"
+  },
+  {
+   "title": "할인 29,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "몬테스 ID"
+   ],
+   "url": "https://thealibrary.org/p/79323f01-c164-4505-9798-f4ac9f5a8d07"
+  },
+  {
+   "title": "할인 29,990원 (10/21~11/01)",
+   "type": "할인",
+   "date": "2026-10-21",
+   "about": [
+    "MON CHATEAU 인조 밍크퍼 러너"
+   ],
+   "url": "https://thealibrary.org/p/ac7a98f6-29c2-4818-99ae-03f0d21b5a6a"
+  },
+  {
+   "title": "할인 29,990원 (10/21~11/16)",
+   "type": "할인",
+   "date": "2026-10-21",
+   "about": [
+    "JOSE CUERVO 레포사도 데킬라"
+   ],
+   "url": "https://thealibrary.org/p/dfa67ede-c872-49b6-aa0d-20296a308b13"
+  },
+  {
+   "title": "할인 29,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "펄세스 스테비아커피믹스"
+   ],
+   "url": "https://thealibrary.org/p/968ec161-9335-4ab2-b826-8fc0065e6510"
+  },
+  {
+   "title": "할인 3,149,000원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "SAMSUNG OLED TV"
+   ],
+   "url": "https://thealibrary.org/p/a0728912-ed5c-44a3-b86a-9d61d43f7e45"
+  },
+  {
+   "title": "할인 3,349,000원 (10/12~11/08)",
+   "type": "할인",
+   "date": "2026-10-12",
+   "about": [
+    "LG 오브제 AI 매직"
+   ],
+   "url": "https://thealibrary.org/p/101ff64d-2f90-4cdc-a508-80a8b42c67dd"
+  },
+  {
+   "title": "할인 3,349,000원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "SAMSUNG 푸드쇼케이스냉장고"
+   ],
+   "url": "https://thealibrary.org/p/31a7aa72-adb4-4ac3-9412-1d2547979f1e"
+  },
+  {
+   "title": "할인 3,690원 (10/26~10/29)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "무농약 팽이버섯"
+   ],
+   "url": "https://thealibrary.org/p/cba8b1d7-c083-4abb-8da7-5f9ececb25ed"
+  },
+  {
+   "title": "할인 3,799,000원 (10/15~11/08)",
+   "type": "할인",
+   "date": "2026-10-15",
+   "about": [
+    "LG OLED TV + S20A 사운드바"
+   ],
+   "url": "https://thealibrary.org/p/8e291c01-74a5-4d75-ad24-996bbd9b8690"
+  },
+  {
+   "title": "할인 30,390원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "정관장 홍삼정 현"
+   ],
+   "url": "https://thealibrary.org/p/1b0d105c-20c0-40b5-8671-72e5504f900f"
+  },
+  {
+   "title": "할인 31,990원 (10/05~11/01)",
+   "type": "할인",
+   "date": "2026-10-05",
+   "about": [
+    "예거마이스터"
+   ],
+   "url": "https://thealibrary.org/p/87ce2100-3838-4325-81e4-909198a730d9"
+  },
+  {
+   "title": "할인 31,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "벨레다 슈퍼푸드 너리싱 크림"
+   ],
+   "url": "https://thealibrary.org/p/5bfb0b3a-4695-4d15-9cfd-1d7372939910"
+  },
+  {
+   "title": "할인 31,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "NEPA 카고 스판 팬츠"
+   ],
+   "url": "https://thealibrary.org/p/07b3f38b-27a1-479b-8716-3f506302b14e"
+  },
+  {
+   "title": "할인 31,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "프로쉬 알로에베라세탁세제"
+   ],
+   "url": "https://thealibrary.org/p/f8840607-9534-42f8-83a6-5bcd6d145ce8"
+  },
+  {
+   "title": "할인 31,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "헤라 선 메이트 크림"
+   ],
+   "url": "https://thealibrary.org/p/421bf187-dfb3-42e4-ba1f-a64c86af5e8f"
+  },
+  {
+   "title": "할인 31,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "칼레오 캡슐 커피 네스프레소 호환"
+   ],
+   "url": "https://thealibrary.org/p/baeda936-9677-488a-b61d-00e93a7529cb"
+  },
+  {
+   "title": "할인 31,990원 (10/26~11/30)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "BOMBAY SAPPHIRE 런던 드라이 진"
+   ],
+   "url": "https://thealibrary.org/p/c3d1c0f2-5da7-4e42-990d-430673f30167"
+  },
+  {
+   "title": "할인 32,970원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "DIADORA 남성 구동화"
+   ],
+   "url": "https://thealibrary.org/p/9f489794-1ff3-441b-9ed8-3e43e9033e3f"
+  },
+  {
+   "title": "할인 32,990원 (10/27~11/08)",
+   "type": "할인",
+   "date": "2026-10-27",
+   "about": [
+    "ADIDAS 성인 운동화"
+   ],
+   "url": "https://thealibrary.org/p/690dc8e9-4248-46d4-bc7f-a3536d328dc2"
+  },
+  {
+   "title": "할인 329,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "크리스마스 트리 LED 전구 포함 1.9M"
+   ],
+   "url": "https://thealibrary.org/p/dd1cd15a-c02b-4a61-bf3f-b84014eaf3f8"
+  },
+  {
+   "title": "할인 34,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "TRUE RELIGION 여성 기모 청바지"
+   ],
+   "url": "https://thealibrary.org/p/9d1d6107-4376-4ca5-b307-22252939494c"
+  },
+  {
+   "title": "할인 35,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "CJ BYO 생유산균프리미엄"
+   ],
+   "url": "https://thealibrary.org/p/95ec0d2f-bc1e-48df-9b7f-636802b2cfb9"
+  },
+  {
+   "title": "할인 35,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "듀얼바이탈이뮨"
+   ],
+   "url": "https://thealibrary.org/p/050fdb96-ff38-4fd5-ba93-ed67e74f1ad3"
+  },
+  {
+   "title": "할인 35,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "익스트림 트리플 아르기닌"
+   ],
+   "url": "https://thealibrary.org/p/769bf86e-1e26-43b0-b377-aa6db45aa556"
+  },
+  {
+   "title": "할인 37,490원 (10/19~11/08)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "김화농협 오대쌀"
+   ],
+   "url": "https://thealibrary.org/p/0ff0f901-7534-4a57-9b77-924657c40b5f"
+  },
+  {
+   "title": "할인 37,490원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "스타벅스 네스프레소 호환 캡슐커피"
+   ],
+   "url": "https://thealibrary.org/p/0870447d-c4b7-4bb0-a21e-de5a7386c8c6"
+  },
+  {
+   "title": "할인 37,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "테팔 티타늄포스 웍"
+   ],
+   "url": "https://thealibrary.org/p/931d83be-0c00-47fa-8fc0-5b4591c9b8aa"
+  },
+  {
+   "title": "할인 37,990원 (10/22~11/04)",
+   "type": "할인",
+   "date": "2026-10-22",
+   "about": [
+    "JOHNNIE WALKER 블랙"
+   ],
+   "url": "https://thealibrary.org/p/6fe2528b-e53e-4495-9a6c-a1d8f4eb1d09"
+  },
+  {
+   "title": "할인 37,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "GUESS 여성 기모 청바지"
+   ],
+   "url": "https://thealibrary.org/p/c0a6885e-7ecf-4244-b4cc-392a70d90b34"
+  },
+  {
+   "title": "할인 37,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "GUESS 남성 청바지"
+   ],
+   "url": "https://thealibrary.org/p/d1e0f292-c10d-4836-85f2-dfab64507499"
+  },
+  {
+   "title": "할인 38,990원 (10/22~11/01)",
+   "type": "할인",
+   "date": "2026-10-22",
+   "about": [
+    "BRENNENSTUHL 케이블 릴"
+   ],
+   "url": "https://thealibrary.org/p/920028f7-bec3-49b3-9d87-830f1fda6e7b"
+  },
+  {
+   "title": "할인 38,990원 (10/22~12/04)",
+   "type": "할인",
+   "date": "2026-10-22",
+   "about": [
+    "라프로익 오크셀렉트"
+   ],
+   "url": "https://thealibrary.org/p/e6d4dd1c-044c-48f0-acaa-400f4c452c1a"
+  },
+  {
+   "title": "할인 39,790원 (10/26~11/30)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "몽키숄더"
+   ],
+   "url": "https://thealibrary.org/p/375b4b17-1fc1-47dd-9e5f-aa54fb05765e"
+  },
+  {
+   "title": "할인 39,990원 (10/12~11/01)",
+   "type": "할인",
+   "date": "2026-10-12",
+   "about": [
+    "마장농협 이천쌀"
+   ],
+   "url": "https://thealibrary.org/p/f8dbfe73-c8df-4292-a653-b84eb31281e5"
+  },
+  {
+   "title": "할인 39,990원 (10/29~11/15)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "BARYBODY 릴렉스틱 & 볼"
+   ],
+   "url": "https://thealibrary.org/p/10d2ca41-a9e0-4e65-9e5f-fdfafd00733b"
+  },
+  {
+   "title": "할인 39,990원 (10/29~11/15)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "NEPA 여성 플리스 재킷"
+   ],
+   "url": "https://thealibrary.org/p/82bce108-9fcf-46ee-9c3b-9202bae79e2d"
+  },
+  {
+   "title": "할인 4,479,000원 (10/17~11/01)",
+   "type": "할인",
+   "date": "2026-10-17",
+   "about": [
+    "론드 미러링 목걸이"
+   ],
+   "url": "https://thealibrary.org/p/cf6c2334-1737-422b-8d3c-467ff7ce0644"
+  },
+  {
+   "title": "할인 4,790원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "오리온 태양의 맛 썬"
+   ],
+   "url": "https://thealibrary.org/p/473470d9-91b2-405f-8ac6-f1bc91af1fcf"
+  },
+  {
+   "title": "할인 4,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "친환경 컷앤슬라이스"
+   ],
+   "url": "https://thealibrary.org/p/229ad9d5-2935-44c1-8395-f2260cd70322"
+  },
+  {
+   "title": "할인 40,590원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "NATURAL CORE 애견사료70%유기농"
+   ],
+   "url": "https://thealibrary.org/p/e5df50bf-2591-416e-9b77-fa264aa49af6"
+  },
+  {
+   "title": "할인 43,900원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "호주산냉장양고기 로인찹/양티본"
+   ],
+   "url": "https://thealibrary.org/p/27d71217-4d04-4297-a510-c53efeb1cf0f"
+  },
+  {
+   "title": "할인 45,990원 (10/22~11/08)",
+   "type": "할인",
+   "date": "2026-10-22",
+   "about": [
+    "COLUMBIA KIDS 퀼팅 패딩 재킷"
+   ],
+   "url": "https://thealibrary.org/p/e276aa7e-1a9a-4203-a7f5-d098d6d50be4"
+  },
+  {
+   "title": "할인 45,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "에스트라 아토베리어365 로션플러스"
+   ],
+   "url": "https://thealibrary.org/p/9eee94e0-8ee8-4ec0-a0c6-819613df7dd2"
+  },
+  {
+   "title": "할인 47,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "APRIL AT HOME 워싱면 요 싱글"
+   ],
+   "url": "https://thealibrary.org/p/091db082-0c1e-46a3-9935-e12a81b42790"
+  },
+  {
+   "title": "할인 47,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "COLUMBIA 남성 패딩 베스트"
+   ],
+   "url": "https://thealibrary.org/p/e7cfb341-3c03-4276-bbd5-150ca9efffcc"
+  },
+  {
+   "title": "할인 5,490원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "다담 바지락순두부찌개양념"
+   ],
+   "url": "https://thealibrary.org/p/2cefc328-6768-45d6-b97b-54c813034e2e"
+  },
+  {
+   "title": "할인 5,590원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "서울우유 무가당플레인요거트"
+   ],
+   "url": "https://thealibrary.org/p/e9c1028a-1d78-46d0-93d1-45ccb0a62be0"
+  },
+  {
+   "title": "할인 52,990원 (10/29~11/08)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "쿠치나레 통5중 곰솥냄비"
+   ],
+   "url": "https://thealibrary.org/p/792e1661-9ac3-42c7-b807-57fdf5350db7"
+  },
+  {
+   "title": "할인 55,900원 (10/21~11/08)",
+   "type": "할인",
+   "date": "2026-10-21",
+   "about": [
+    "BONISPAX 여성 다운 베스트"
+   ],
+   "url": "https://thealibrary.org/p/34cc385e-3bf7-435c-9424-da150298b858"
+  },
+  {
+   "title": "할인 55,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "APRIL AT HOME 워싱면 요 퀸"
+   ],
+   "url": "https://thealibrary.org/p/12ccffa1-983b-43de-8606-cba3326c1f0e"
+  },
+  {
+   "title": "할인 55,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "알러텍트 알러지케어무봉제이불 싱글"
+   ],
+   "url": "https://thealibrary.org/p/e9452daa-2795-4940-8335-a0dd3de4b9d4"
+  },
+  {
+   "title": "할인 55,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "크리스마스 장식 진저브레드 패밀리"
+   ],
+   "url": "https://thealibrary.org/p/1cc859bb-f8ed-4276-b283-a5cfbb486ff3"
+  },
+  {
+   "title": "할인 55,990원 (10/26~11/15)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "BRENTWOOD 남성울방풍집업"
+   ],
+   "url": "https://thealibrary.org/p/a984892b-b2f9-474b-a145-3045ba5a68de"
+  },
+  {
+   "title": "할인 56,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "크리스마스 장식 강아지 모형"
+   ],
+   "url": "https://thealibrary.org/p/6c7c5539-6e0d-45ab-8ddd-7a54c292056c"
+  },
+  {
+   "title": "할인 58,900원 (10/26~11/15)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "창 암막 콤비 블라인드 125X240"
+   ],
+   "url": "https://thealibrary.org/p/01105ac3-eab8-4205-b1cf-a38c4e9c8137"
+  },
+  {
+   "title": "할인 6,290원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "백설 소갈비양념"
+   ],
+   "url": "https://thealibrary.org/p/de457e9b-377c-49db-9fce-775ac291669a"
+  },
+  {
+   "title": "할인 6,390원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "미니버터크라상"
+   ],
+   "url": "https://thealibrary.org/p/f2512e31-0a61-4093-9276-936d2646932f"
+  },
+  {
+   "title": "할인 6,690원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "MCCORMICK 시저 샐러드 드레싱"
+   ],
+   "url": "https://thealibrary.org/p/28f8ad19-efc7-40fe-893f-d51d513adfa9"
+  },
+  {
+   "title": "할인 6,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "루꼴라 샐러드"
+   ],
+   "url": "https://thealibrary.org/p/9dc968c9-d829-4356-8093-10d25f2608fa"
+  },
+  {
+   "title": "할인 63,900원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "테팔 프라이팬"
+   ],
+   "url": "https://thealibrary.org/p/85998f3e-304e-4190-92da-2ec071df07ae"
+  },
+  {
+   "title": "할인 63,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "알러텍트 알러지케어무봉제이불 퀸"
+   ],
+   "url": "https://thealibrary.org/p/5cea38aa-5b02-4c5e-a864-bd2468ef2ddf"
+  },
+  {
+   "title": "할인 63,990원 (10/29~11/06)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "캐치티니핑 캠핑세트"
+   ],
+   "url": "https://thealibrary.org/p/f3e8760e-6cea-411f-87b4-aa9affe916c1"
+  },
+  {
+   "title": "할인 66,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "컬럼비아 키즈푸퍼다운재킷"
+   ],
+   "url": "https://thealibrary.org/p/ee82fcd6-7e2a-4ccf-90bb-e7ff64669fb4"
+  },
+  {
+   "title": "할인 67,900원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "GNC 트리플블렌드프로틴"
+   ],
+   "url": "https://thealibrary.org/p/cbc5cd1f-690d-4fc2-9d97-ff3f23444144"
+  },
+  {
+   "title": "할인 67,900원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "SOLEZIA 여성 덕다운 재킷"
+   ],
+   "url": "https://thealibrary.org/p/7d8f0839-2449-407d-85c9-78ac1a705ac1"
+  },
+  {
+   "title": "할인 67,990원 (10/29~11/15)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "COLEMAN 접이식 손수레"
+   ],
+   "url": "https://thealibrary.org/p/e4faf091-8041-497f-9f3b-d69d94772cc7"
+  },
+  {
+   "title": "할인 7,290원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "백설 저당제육볶음소스"
+   ],
+   "url": "https://thealibrary.org/p/bbcf24b5-1df4-4f7b-92d6-9dd9e3397e74"
+  },
+  {
+   "title": "할인 7,790원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "신라명과 프리미엄 탕종식빵"
+   ],
+   "url": "https://thealibrary.org/p/e44a83df-1300-4f80-9b1e-d15a0aeccfa7"
+  },
+  {
+   "title": "할인 7,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "청정원 순창 저당초고추장"
+   ],
+   "url": "https://thealibrary.org/p/139ad67c-5872-492c-b354-606d1f8fbed5"
+  },
+  {
+   "title": "할인 7,990원 (10/26~11/05)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "TRIUMPH 팬티 스타킹"
+   ],
+   "url": "https://thealibrary.org/p/d668d695-32ec-4709-a615-86d16850ff49"
+  },
+  {
+   "title": "할인 7,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "미네마인 스파클링워터"
+   ],
+   "url": "https://thealibrary.org/p/1d698c9b-64a3-425a-9df7-b1aea32fe87b"
+  },
+  {
+   "title": "할인 71,990원 (10/19~11/08)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "VOLVIK 남성골프다운재킷"
+   ],
+   "url": "https://thealibrary.org/p/45ee8ccd-ee51-45b8-95f3-35c0bc02204a"
+  },
+  {
+   "title": "할인 73,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "크리스마스 장식 멜로디 티비"
+   ],
+   "url": "https://thealibrary.org/p/36ff2ad2-8f4c-415d-991b-bdf00e1dfa4f"
+  },
+  {
+   "title": "할인 74,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "BRIGHTON 여행가방"
+   ],
+   "url": "https://thealibrary.org/p/d257deb1-1347-4cbf-add1-a808c819598b"
+  },
+  {
+   "title": "할인 77,900원 (10/26~11/15)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "창 암막 콤비 블라인드 185X240"
+   ],
+   "url": "https://thealibrary.org/p/5265ba11-d147-4c92-ab44-af2e4cbf2ecc"
+  },
+  {
+   "title": "할인 79,900원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "오랄비 전동 칫솔 IO 센서티브 클린"
+   ],
+   "url": "https://thealibrary.org/p/fcf00bdc-9579-4b1b-a351-09d2a946370a"
+  },
+  {
+   "title": "할인 79,900원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "정관장 활삼면역"
+   ],
+   "url": "https://thealibrary.org/p/820d0bce-1828-40dd-8a5a-fee500712c3d"
+  },
+  {
+   "title": "할인 79,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "바툼 욕실 온풍기 BTF-4001"
+   ],
+   "url": "https://thealibrary.org/p/6134ff68-f8ad-4f13-b347-c2291f5b8866"
+  },
+  {
+   "title": "할인 8,590원 (10/29~11/04)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "한성기업 크래미"
+   ],
+   "url": "https://thealibrary.org/p/d20d50e2-22fd-47ef-b568-d8274b7f45af"
+  },
+  {
+   "title": "할인 8,790원 (10/22~11/01)",
+   "type": "할인",
+   "date": "2026-10-22",
+   "about": [
+    "BALANCE GROW 제주감귤 주스"
+   ],
+   "url": "https://thealibrary.org/p/9234558f-1d93-494e-919c-cc80d1b0f961"
+  },
+  {
+   "title": "할인 8,790원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "해리농협 천만금탈수천일염"
+   ],
+   "url": "https://thealibrary.org/p/47e61c98-fc24-4ff3-8579-2c1b9227e093"
+  },
+  {
+   "title": "할인 8,790원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "크라운 쿠크다스"
+   ],
+   "url": "https://thealibrary.org/p/6a08b19e-9883-4469-af1e-7854425a9e68"
+  },
+  {
+   "title": "할인 8,990원 (10/12~11/01)",
+   "type": "할인",
+   "date": "2026-10-12",
+   "about": [
+    "FRATELLI LONGOBARDI 토마토홀"
+   ],
+   "url": "https://thealibrary.org/p/1fb5bcf2-288d-4404-b4a6-c3d848624a2d"
+  },
+  {
+   "title": "할인 8,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "동원 도이치비엔나 소시지"
+   ],
+   "url": "https://thealibrary.org/p/3bb6d4e5-4d55-4ba6-a942-f7e0b67b11b5"
+  },
+  {
+   "title": "할인 8,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "DENMARK 스위티자몽주스"
+   ],
+   "url": "https://thealibrary.org/p/72deafb2-cc18-4e90-b525-42462741d1b1"
+  },
+  {
+   "title": "할인 8,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "오뚜기 유기농 낫또"
+   ],
+   "url": "https://thealibrary.org/p/d326723f-8dd0-48fe-aed0-571a19d78d26"
+  },
+  {
+   "title": "할인 8,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "풀무원 국물 떡볶이"
+   ],
+   "url": "https://thealibrary.org/p/c895c0aa-772b-4d6f-a328-ab34554f1c41"
+  },
+  {
+   "title": "할인 8,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "불스원 3 IN 1 에탄올워셔"
+   ],
+   "url": "https://thealibrary.org/p/4fc0a535-89a9-49a0-ba6d-4a3715cfddeb"
+  },
+  {
+   "title": "할인 8,990원 (10/27~11/08)",
+   "type": "할인",
+   "date": "2026-10-27",
+   "about": [
+    "4C 아이스티 복숭아"
+   ],
+   "url": "https://thealibrary.org/p/9167ced1-39ab-4558-bc8a-0895fe9b6cdc"
+  },
+  {
+   "title": "할인 8,990원 (10/29~11/04)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "서울우유 비요뜨 초코링"
+   ],
+   "url": "https://thealibrary.org/p/408cd58e-6f2e-4e70-991c-93131ce5078d"
+  },
+  {
+   "title": "할인 8,990원 (10/29~12/06)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "까시제로델디아블로 까베르네쇼비뇽"
+   ],
+   "url": "https://thealibrary.org/p/d82f1070-ae4a-4eed-b189-c35c995aa4b9"
+  },
+  {
+   "title": "할인 8,990원 (10/29~12/06)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "까시제로델디아블로 샤도네이"
+   ],
+   "url": "https://thealibrary.org/p/9c721454-2ab1-4c51-9d6c-e55b3b86779e"
+  },
+  {
+   "title": "할인 82,900원 (10/27~11/02)",
+   "type": "할인",
+   "date": "2026-10-27",
+   "about": [
+    "로얄브라클라 12년"
+   ],
+   "url": "https://thealibrary.org/p/2baa8366-ee14-44e0-97fd-8b243e565108"
+  },
+  {
+   "title": "할인 83,900원 (10/27~11/01)",
+   "type": "할인",
+   "date": "2026-10-27",
+   "about": [
+    "닌자 듀오 블렌더"
+   ],
+   "url": "https://thealibrary.org/p/cbc03239-ad1b-400d-b70f-7082d00d9f40"
+  },
+  {
+   "title": "할인 86,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "VINE 남성캐시미어가디건"
+   ],
+   "url": "https://thealibrary.org/p/2dae0d97-b9c5-41d1-adda-ded78161fd1e"
+  },
+  {
+   "title": "할인 89,900원 (10/02~11/01)",
+   "type": "할인",
+   "date": "2026-10-02",
+   "about": [
+    "돌체구스토 캡슐 커피머신 지니오 S 쉐어"
+   ],
+   "url": "https://thealibrary.org/p/65aa92fe-5f5f-420f-90a4-ff358ea635a3"
+  },
+  {
+   "title": "할인 9,290원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "화과방 도넛팥빵"
+   ],
+   "url": "https://thealibrary.org/p/861abc19-35ba-4566-815c-f9645e0728a5"
+  },
+  {
+   "title": "할인 9,390원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "BALANCE GROW 브이스틱 검정깨"
+   ],
+   "url": "https://thealibrary.org/p/9bab40ef-d587-44a5-9f66-aa5311676d98"
+  },
+  {
+   "title": "할인 9,490원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "샘표 연두"
+   ],
+   "url": "https://thealibrary.org/p/3c619d5c-2499-479f-a61a-1221bf56037c"
+  },
+  {
+   "title": "할인 9,490원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "로메인하트"
+   ],
+   "url": "https://thealibrary.org/p/b5ce2198-bf54-4962-b17a-bab057b7e756"
+  },
+  {
+   "title": "할인 9,490원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "현대 모비스 멀티 하이브리드 와이퍼 350-500MM"
+   ],
+   "url": "https://thealibrary.org/p/955a7250-e7f0-4565-ad73-d49dc6b00971"
+  },
+  {
+   "title": "할인 9,590원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "매일 마이카페라떼 브라운슈가밀크티"
+   ],
+   "url": "https://thealibrary.org/p/61c8dc90-de63-4f08-b5a8-d5985377971f"
+  },
+  {
+   "title": "할인 9,790원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "신라명과 마들렌"
+   ],
+   "url": "https://thealibrary.org/p/0204befa-1fda-477d-b1d9-a2ad44019e7c"
+  },
+  {
+   "title": "할인 9,790원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "비비고 플랜테이블 물만두"
+   ],
+   "url": "https://thealibrary.org/p/214f1f9d-3de1-4919-88ef-08724974c5ed"
+  },
+  {
+   "title": "할인 9,790원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "후르츠 거셔스 트로피칼 펀치"
+   ],
+   "url": "https://thealibrary.org/p/45453371-2243-412c-ae6c-2385369e7ae4"
+  },
+  {
+   "title": "할인 9,890원 (10/17~10/31)",
+   "type": "할인",
+   "date": "2026-10-17",
+   "about": [
+    "카프리썬 멀티 비타민주스"
+   ],
+   "url": "https://thealibrary.org/p/1dca73c5-f898-4c1d-96a5-02bde8a2ddc8"
+  },
+  {
+   "title": "할인 9,990원 (10/01~11/01)",
+   "type": "할인",
+   "date": "2026-10-01",
+   "about": [
+    "옐로우테일 샤도네이"
+   ],
+   "url": "https://thealibrary.org/p/4401c6ca-6997-462c-a801-22181e58e398"
+  },
+  {
+   "title": "할인 9,990원 (10/12~11/01)",
+   "type": "할인",
+   "date": "2026-10-12",
+   "about": [
+    "HEINZ 토마토케찹"
+   ],
+   "url": "https://thealibrary.org/p/7155a4be-7f31-40f1-910d-17d1032b3634"
+  },
+  {
+   "title": "할인 9,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "해찬들 구수한가정식집된장"
+   ],
+   "url": "https://thealibrary.org/p/58d92e7c-db37-42c3-b398-db0aeacd98f8"
+  },
+  {
+   "title": "할인 9,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "IRIS 서랍형 수납함 40L"
+   ],
+   "url": "https://thealibrary.org/p/d3caccdd-935d-4a6f-94cd-49de825b095d"
+  },
+  {
+   "title": "할인 9,990원 (10/19~11/01)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "ECOGRIP 친환경 장갑"
+   ],
+   "url": "https://thealibrary.org/p/f08495c5-656f-4d91-866f-87ade9ceac57"
+  },
+  {
+   "title": "할인 9,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "슈가버블 애플향 주방세제"
+   ],
+   "url": "https://thealibrary.org/p/51b2bf99-2008-4d93-a0e0-2ec247c30b26"
+  },
+  {
+   "title": "할인 9,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "CJ 밸런스밀프로틴바"
+   ],
+   "url": "https://thealibrary.org/p/b491d12e-ff9b-4001-913b-b33cd65ce9c4"
+  },
+  {
+   "title": "할인 9,990원 (10/26~11/01)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "VONBEE 꿀매실청"
+   ],
+   "url": "https://thealibrary.org/p/c065f95a-e2e7-49e3-9d64-62de40fd483e"
+  },
+  {
+   "title": "할인 9,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "카밀 핸드크림"
+   ],
+   "url": "https://thealibrary.org/p/03fd03a2-1a0c-4383-b50c-95135cc2292c"
+  },
+  {
+   "title": "할인 9,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "BARILLA 링귀니"
+   ],
+   "url": "https://thealibrary.org/p/583ed1a0-c228-4bfc-8d5a-0872f76395f8"
+  },
+  {
+   "title": "할인 9,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "삼진어묵 정통어묵탕모듬"
+   ],
+   "url": "https://thealibrary.org/p/73abdd3d-704b-4ccb-a124-4e493b225690"
+  },
+  {
+   "title": "할인 9,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "인라이프 부착용 핫팩"
+   ],
+   "url": "https://thealibrary.org/p/ed376172-7260-49d9-b8bc-d621024a7ce6"
+  },
+  {
+   "title": "할인 9,990원 (10/28~10/30)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "아스파라거스"
+   ],
+   "url": "https://thealibrary.org/p/fd16ec03-0bd0-48f8-a60a-0137c1903ab6"
+  },
+  {
+   "title": "할인 9,990원 (10/28~11/01)",
+   "type": "할인",
+   "date": "2026-10-28",
+   "about": [
+    "무화과"
+   ],
+   "url": "https://thealibrary.org/p/87dfabd6-e898-4a8a-b5b7-87b198f590c4"
+  },
+  {
+   "title": "할인 9,990원 (10/29~11/15)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "NEW BALANCE 아동쿠션양말"
+   ],
+   "url": "https://thealibrary.org/p/79bdf69f-87a9-42bc-82c3-65c1bbc6f2f4"
+  },
+  {
+   "title": "할인 9,990원 (10/29~11/22)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "옐로우테일 쉬라즈"
+   ],
+   "url": "https://thealibrary.org/p/8feaec2d-6a19-47f7-bf3d-24771ef3492f"
+  },
+  {
+   "title": "할인 94,990원 (10/19~11/08)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "EPIGRAM 남성 울 트러커"
+   ],
+   "url": "https://thealibrary.org/p/163c3c19-861e-4c0b-80e0-c928f2c4e009"
+  },
+  {
+   "title": "할인 95,990원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "오드앵글 테이블 히터 CTH613"
+   ],
+   "url": "https://thealibrary.org/p/b8dbcbf1-2915-4bfc-99e7-13258585fa3f"
+  },
+  {
+   "title": "할인 98,990원 (10/26~11/08)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "LYDIA VINE 여성 캐시미어100% 가디건"
+   ],
+   "url": "https://thealibrary.org/p/ff8deaee-3c8b-4a00-acfb-5382fde05d17"
+  },
+  {
+   "title": "할인 999,000원 (10/15~11/08)",
+   "type": "할인",
+   "date": "2026-10-15",
+   "about": [
+    "LG 디오스 빌트인 3구 인덕션"
+   ],
+   "url": "https://thealibrary.org/p/5163015d-3dad-4fef-af7d-db7aab9167b6"
+  },
+  {
+   "title": "할인 팩당 19,500원 (10/29~11/01)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "국내산 돈육 삼겹살 도매"
+   ],
+   "url": "https://thealibrary.org/p/672db51a-7452-4736-95de-1a503680dd49"
+  },
+  {
+   "title": "할인 팩당 9,000원 (10/29~11/01)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "국내산 돈육 통삼겹살"
+   ],
+   "url": "https://thealibrary.org/p/8420b4d8-f541-4507-bdd9-b9f758f2ae2d"
+  },
+  {
+   "title": "할인 팩당 9,000원 (10/29~11/01)",
+   "type": "할인",
+   "date": "2026-10-29",
+   "about": [
+    "국내산 돈육 삼겹살 로스"
+   ],
+   "url": "https://thealibrary.org/p/9f3e2d11-b849-4d3a-98b8-0b4576a2c8db"
+  },
+  {
+   "title": "할인 63,900원 (10/19~11/08)",
+   "type": "할인",
+   "date": "2026-10-19",
+   "about": [
+    "SOUP 여성 구스다운자켓"
+   ],
+   "url": "https://thealibrary.org/p/4785effb-ea15-4ee4-a836-cf8199de9753"
+  },
+  {
+   "title": "할인 9,490원 (10/26~11/22)",
+   "type": "할인",
+   "date": "2026-10-26",
+   "about": [
+    "현대 모비스 멀티 하이브리드 와이퍼 550-650MM"
+   ],
+   "url": "https://thealibrary.org/p/b0242272-c7eb-48d3-8880-73a5aae6a03c"
+  },
+  {
+   "title": "Season 2 (Series 15) Finale: Episode 8 \"The Reality War\"",
+   "type": "개봉·방영",
+   "date": "2025-05-31",
+   "about": [
+    "Doctor Who"
+   ],
+   "url": "https://thealibrary.org/p/6e1a9586-612d-41c3-9058-f2d6fad0dd9d"
+  },
+  {
+   "title": "2026 Christmas Special Canceled, Russell T Davies Exits, and New Production Tender Opened",
+   "type": "속편 확정",
+   "date": "2026-06-10",
+   "about": [
+    "Doctor Who"
+   ],
+   "url": "https://thealibrary.org/p/0031cff4-4989-4c83-9342-cc5472b22f88"
+  },
+  {
+   "title": "울산과학대학교 제51회 무룡축제 출연",
+   "type": "페스티벌 출연",
+   "date": "2026-10-30",
+   "about": [
+    "비비지"
+   ],
+   "url": "https://thealibrary.org/p/3265be26-4e9f-4c9f-a072-465a67a1151f"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "Binance",
+   "category": "단체",
+   "disambig": "세계 최대 가상자산 거래소",
+   "url": "https://thealibrary.org/p/9a82e26e-8395-401f-9671-54dfec368412"
+  },
+  {
+   "name": "Death Stranding Isolations",
+   "category": "작품",
+   "disambig": "2027년 일본 애니메이션 시리즈",
+   "url": "https://thealibrary.org/p/d60cb354-c1d8-417d-ab52-26706b0f8f02"
+  },
+  {
+   "name": "Goro Inagaki",
+   "category": "인물",
+   "disambig": "일본의 배우, 가수",
+   "url": "https://thealibrary.org/p/4e695199-3558-4af6-9886-9bc55b101391"
+  },
+  {
+   "name": "Janelle James",
+   "category": "인물",
+   "disambig": "미국의 코미디언, 배우",
+   "url": "https://thealibrary.org/p/4458f065-d1c6-4a4c-9e37-7cdc0279ad44"
+  },
+  {
+   "name": "Jinto Yoshida",
+   "category": "인물",
+   "disambig": "일본의 가수, 배우(M!LK 리더)",
+   "url": "https://thealibrary.org/p/cfacd495-6532-447d-8c45-2555185140e2"
+  },
+  {
+   "name": "M!LK",
+   "category": "단체",
+   "disambig": "일본의 5인조 보이그룹",
+   "url": "https://thealibrary.org/p/468d0f6c-1e32-45f5-859c-99e21f7f3c4d"
+  },
+  {
+   "name": "Shingo Katori",
+   "category": "인물",
+   "disambig": "일본의 가수, 배우, 방송인",
+   "url": "https://thealibrary.org/p/f4f0589f-3c68-4773-95de-af87ced068e3"
+  },
+  {
+   "name": "The Duskbloods",
+   "category": "게임",
+   "disambig": "프롬소프트웨어의 닌텐도 스위치 2 게임",
+   "url": "https://thealibrary.org/p/172ca2cb-07db-4c29-8201-6386b34c3a22"
+  },
+  {
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "category": "작품",
+   "disambig": "2026년 미국 영화",
+   "url": "https://thealibrary.org/p/f48ce643-347b-4295-a83a-d153703c84bb"
+  },
+  {
+   "name": "とびらをあけたら",
+   "category": "작품",
+   "disambig": "2027년 일본 영화",
+   "url": "https://thealibrary.org/p/866e1d1d-8450-4622-b2f9-6e9c29912e03"
+  },
+  {
+   "name": "기아",
+   "category": "단체",
+   "disambig": "한국의 자동차 회사",
+   "url": "https://thealibrary.org/p/892c07c9-f12d-4883-8660-f90a7403f440"
+  },
+  {
+   "name": "보이넥스트도어",
+   "category": "단체",
+   "disambig": "대한민국의 보이그룹",
+   "url": "https://thealibrary.org/p/94079016-4ce3-4baf-8d70-792158abd649"
+  },
+  {
+   "name": "인천국제공항",
+   "category": "장소",
+   "disambig": "인천 영종도의 국제공항",
+   "url": "https://thealibrary.org/p/433724c0-5a0f-44f1-b57d-d9a162d297db"
+  },
+  {
+   "name": "5K PRICE 초극세모 칫솔",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/0fb6e2e7-8851-4c31-9175-ec5069e899e9"
+  },
+  {
+   "name": "국내산 1등급 암돼지 목심 구이용",
+   "category": "제품",
+   "disambig": "노브랜드 행사 상품",
+   "url": "https://thealibrary.org/p/4df95ee5-371c-4d77-bae8-73c642d9dde4"
+  },
+  {
+   "name": "국내산 목심",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/89979668-2e46-4ec9-b3c9-062d26e1175d"
+  },
+  {
+   "name": "노브랜드 섬유유연제 미드나잇골드향",
+   "category": "제품",
+   "disambig": "노브랜드 행사 상품",
+   "url": "https://thealibrary.org/p/447d2932-4b49-4a42-877c-7298914dc6f1"
+  },
+  {
+   "name": "노브랜드 주방세제 레몬향",
+   "category": "제품",
+   "disambig": "노브랜드 행사 상품",
+   "url": "https://thealibrary.org/p/857a300f-b1eb-4de4-954c-dc543f5a49f0"
+  },
+  {
+   "name": "뉴발란스 여성 중목양말",
+   "category": "제품",
+   "disambig": "노브랜드 행사 상품",
+   "url": "https://thealibrary.org/p/23fd5700-5864-4a50-bc49-ad2926955471"
+  },
+  {
+   "name": "돼지 불고기",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/dc5873cb-4659-45c4-a295-0c018c400b39"
+  },
+  {
+   "name": "리빙뷰 데일리 볶음팬",
+   "category": "제품",
+   "disambig": "노브랜드 행사 상품",
+   "url": "https://thealibrary.org/p/4d9bbef8-1e9d-4e4d-bb8e-47f3a9560a6d"
+  },
+  {
+   "name": "마라샹궈",
+   "category": "제품",
+   "disambig": "노브랜드 행사 상품",
+   "url": "https://thealibrary.org/p/aa0b13f4-0abd-49ad-ae94-65dc60af4154"
+  },
+  {
+   "name": "맥심 모카골드",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/f7989bf1-0a00-4267-8df8-23c2523d70c8"
+  },
+  {
+   "name": "베베숲 물티슈",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/5e6fb122-ffef-4be9-8cdc-9391143d9487"
+  },
+  {
+   "name": "붉은매실",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/6da47e91-1917-486c-95db-2af0d5bbf224"
+  },
+  {
+   "name": "스타벅스 미디엄",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/ac9dfef2-e898-49bc-bb55-72271c42b3e0"
+  },
+  {
+   "name": "스텔라 아르투아",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/7f7a47da-8e87-4a2f-aa39-a46873a2bf16"
+  },
+  {
+   "name": "알뜰 호박고구마",
+   "category": "제품",
+   "disambig": "노브랜드 행사 상품",
+   "url": "https://thealibrary.org/p/fb0a6fbd-1296-4981-9561-27bdbc617757"
+  },
+  {
+   "name": "양반 곱창김",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/5ed80ac9-086d-40b3-aa5d-e72bc17c65ad"
+  },
+  {
+   "name": "엔비사과",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/954b9486-d4c8-4373-a06d-a3177846388c"
+  },
+  {
+   "name": "자연주의 유기농 고식이섬유 5곡",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/3b750e93-b366-4426-8320-4a7398b8f718"
+  },
+  {
+   "name": "자연주의 통밀100 치아바타",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/f6239e6a-846c-4300-b797-bfdbe9d836cf"
+  },
+  {
+   "name": "중화플래터 WITH 박은영 셰프",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/c704e2f1-4310-4eb9-8af8-b2124a11779a"
+  },
+  {
+   "name": "카누 마일드 스틱커피",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/8438fba3-85ce-4f3b-b4a9-7c52538b6dc0"
+  },
+  {
+   "name": "코주부 리얼육포",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/faaf8b41-59d4-417a-b6e1-062767916142"
+  },
+  {
+   "name": "쿠진아트 전자동 커피머신",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/b1129526-58b6-411a-9b2b-3cecc70fb2a4"
+  },
+  {
+   "name": "탄탄포크 목심",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/018c9a10-e626-412f-a787-24668f844c4f"
+  },
+  {
+   "name": "피코크 정말 두툼한 등심 돈까스",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/ad336faa-fba4-4752-9908-dfb811128d00"
+  },
+  {
+   "name": "한우 등심 1+등급",
+   "category": "제품",
+   "disambig": "이마트 행사 상품",
+   "url": "https://thealibrary.org/p/ac05cf19-b4bf-4444-ae22-054292fef0cc"
+  },
+  {
+   "name": "4C 아이스티 복숭아",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/29a881b8-e3ad-416e-be7e-5c61331cffd8"
+  },
+  {
+   "name": "ADIDAS 성인 운동화",
+   "category": "제품",
+   "disambig": "코스트코 코리아 신발",
+   "url": "https://thealibrary.org/p/d38ad43b-c744-4fa6-8ab2-bdb2af2f9170"
+  },
+  {
+   "name": "APRIL AT HOME 땅콩형 베개",
+   "category": "제품",
+   "disambig": "코스트코 코리아 침구",
+   "url": "https://thealibrary.org/p/6b930d86-017d-4709-b34f-f71fe8e17b78"
+  },
+  {
+   "name": "APRIL AT HOME 워싱면 요 싱글",
+   "category": "제품",
+   "disambig": "코스트코 코리아 침구",
+   "url": "https://thealibrary.org/p/c943fe98-70a7-447b-8360-cfa3c190cfc9"
+  },
+  {
+   "name": "APRIL AT HOME 피그먼트 경추베개",
+   "category": "제품",
+   "disambig": "코스트코 코리아 침구",
+   "url": "https://thealibrary.org/p/a0192ab8-349b-49e0-8cf8-74b2ccc4db30"
+  },
+  {
+   "name": "ATTIC&BASE 2단 슬라이딩 정리함",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/bc177720-66e1-4f4d-baf4-2edb611f9ff2"
+  },
+  {
+   "name": "BALANCE GROW 브이스틱 검정깨",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/343c7bea-1210-43a4-8c70-ba31bbde038d"
+  },
+  {
+   "name": "BALANCE GROW 제주감귤 주스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/115a0f3c-f16d-45ca-9ee8-2c97955a1a17"
+  },
+  {
+   "name": "BARILLA 링귀니",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/1dfc3d00-7acc-4409-8c01-89880a7634b5"
+  },
+  {
+   "name": "BARYBODY 릴렉스틱 & 볼",
+   "category": "제품",
+   "disambig": "코스트코 코리아 스포츠",
+   "url": "https://thealibrary.org/p/24cb1fd6-1a04-42c5-a61d-bc039cd59d7c"
+  },
+  {
+   "name": "BIFFI 머쉬룸 소스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/c11be5bf-9915-4d83-9fc3-cf55e81d7db6"
+  },
+  {
+   "name": "BOHEMIAN ROASTERS 박이추스페셜티커피",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/516b29a6-8e9b-480e-8112-4d24f3bcdc2b"
+  },
+  {
+   "name": "BOMBAY SAPPHIRE 런던 드라이 진",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/cefa2063-af09-4876-b6d0-5294674b5c3d"
+  },
+  {
+   "name": "BONISPAX 여성 다운 베스트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/6faddef6-c189-4029-81ce-9332a99ad232"
+  },
+  {
+   "name": "BREF 변기세정볼(레몬)",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/11ec03cc-dded-4d01-a4df-c2d93333d7d5"
+  },
+  {
+   "name": "BRENNENSTUHL 케이블 릴",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/5b2996de-ebd5-48c0-86b5-dd602dc25243"
+  },
+  {
+   "name": "BRENTWOOD 남성울방풍집업",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/3cea0b34-fd35-474e-bcac-7d5db3e77e47"
+  },
+  {
+   "name": "BRIGHTON 여행가방",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가방·잡화",
+   "url": "https://thealibrary.org/p/9fd8365b-b258-4d84-8458-118db1e0f7b0"
+  },
+  {
+   "name": "C-WEED 찹쌀 김부각",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/2f498ae9-61a3-481b-ba6b-6bdda1be6180"
+  },
+  {
+   "name": "CADINA 완두콩 칩",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/ca769e27-d724-46d0-b2df-23fae20bd8b7"
+  },
+  {
+   "name": "CENOVIS KIDS 프로폴리스 스프레이",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/d0c5cbf0-58dd-4105-8f1e-ddac18e8befd"
+  },
+  {
+   "name": "CENOVIS 코엔자임큐텐",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/1ba39ac5-cfc5-432b-80ab-b86fcbae858b"
+  },
+  {
+   "name": "CJ BYO 생유산균프리미엄",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/e7642011-3d94-4cc6-9a15-3a1131fb1ffe"
+  },
+  {
+   "name": "CJ 밸런스밀프로틴바",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/7d62804d-e23f-4d18-96e2-c2e85572a143"
+  },
+  {
+   "name": "CJ제일제당 고메 김치 우동",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/91408167-74d1-45d1-83c0-2a7c35dfcf32"
+  },
+  {
+   "name": "CODES COMBINE 여성 파자마 세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/a1c1fc23-9f62-4995-9016-fed1dbe0fd8e"
+  },
+  {
+   "name": "COLEMAN 접이식 손수레",
+   "category": "제품",
+   "disambig": "코스트코 코리아 캠핑·바비큐",
+   "url": "https://thealibrary.org/p/d30c8b65-b505-480b-88e8-fa17f3397ca8"
+  },
+  {
+   "name": "COLUMBIA KIDS 퀼팅 패딩 재킷",
+   "category": "제품",
+   "disambig": "코스트코 코리아 아동의류",
+   "url": "https://thealibrary.org/p/7867c82b-7bc5-44a8-9afb-3cc9bf38ec7f"
+  },
+  {
+   "name": "COLUMBIA 남성 패딩 베스트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/d38a8853-5529-442f-a3cf-ebc4128094b5"
+  },
+  {
+   "name": "COLUMBIA 남성스웨트 셔츠",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/234166c6-d5d4-4870-9c76-124460df3e96"
+  },
+  {
+   "name": "COMBOS 체다 치즈 크래커",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/852edd28-9ba0-47cb-82f7-eae6688d3677"
+  },
+  {
+   "name": "CP 플레이밍 치킨 텐더",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/b0edd76b-ef79-4ff9-8daa-f8c6bb2ee580"
+  },
+  {
+   "name": "CRESSON 여성 기모 바지",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/61ac0c54-7438-4045-9040-0f4ed02b2f33"
+  },
+  {
+   "name": "DANIEL HECHTER 남성 케이블 니트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/a249a7fa-1258-416a-a7b8-da8ae583a0af"
+  },
+  {
+   "name": "DELICI 두바이스타일 초콜릿무스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/3de1041f-0b1f-48f0-867b-ccf9c8f06206"
+  },
+  {
+   "name": "DENMARK 스위티자몽주스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/9616943a-cb3a-4155-9aa4-145f9403b071"
+  },
+  {
+   "name": "DIADORA 남성 구동화",
+   "category": "제품",
+   "disambig": "코스트코 코리아 신발",
+   "url": "https://thealibrary.org/p/d8c3eed6-79e4-4f94-9000-a733d40240a0"
+  },
+  {
+   "name": "DINING K 올리브오일김페스토",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/77553979-b697-41fb-8b77-d30eee5a8fd9"
+  },
+  {
+   "name": "DKNY 플러시 라운지세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/2f305838-ad51-42e1-b9ff-97c5fb38bcb3"
+  },
+  {
+   "name": "ECOGRIP 친환경 장갑",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/3b31240e-ba2d-4c59-a029-bab2d2c38eae"
+  },
+  {
+   "name": "EIDER 남성 덕다운 재킷",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/7a797c8a-05fa-4fe0-876c-ac3b840aa98b"
+  },
+  {
+   "name": "EIDER 여성 다운 자켓",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/a6b44dbc-2371-44c4-aefa-2b18316295c3"
+  },
+  {
+   "name": "EPIGRAM 남성 울 트러커",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/d3b8d54a-d69d-46a5-ae10-b86da23ae4b9"
+  },
+  {
+   "name": "FIJI 모락셀라 스포츠세탁세제",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/4cb19337-012d-4c1f-bef5-3c0c500caf66"
+  },
+  {
+   "name": "FILA 남성 트리코트팬츠",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/f1ef6c1f-50fe-40c6-a58e-370aa20482f8"
+  },
+  {
+   "name": "FRATELLI LONGOBARDI 토마토홀",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/9c6642da-0637-4df5-90bf-703c0420d3c3"
+  },
+  {
+   "name": "GNC 트리플블렌드프로틴",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/6e05f716-4c91-4166-9ce5-78fb34144f4b"
+  },
+  {
+   "name": "GREEN NUT 호두 정과",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/6457aba7-e6b9-4281-a6a1-f71ebedae5c7"
+  },
+  {
+   "name": "GUESS 남성 박서쇼츠",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/2dce0776-d7fd-475d-a2f3-0b93331ddac5"
+  },
+  {
+   "name": "GUESS 남성 청바지",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/10e38a8b-2b48-46f9-9878-24791b83fac0"
+  },
+  {
+   "name": "GUESS 아동팬티",
+   "category": "제품",
+   "disambig": "코스트코 코리아 아동의류",
+   "url": "https://thealibrary.org/p/7af3df6f-5ddc-42b3-bec8-ca22261ace76"
+  },
+  {
+   "name": "GUESS 여성 기모 바지",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/33730b0a-f5f9-4089-8608-417fc5f1b5cd"
+  },
+  {
+   "name": "GUESS 여성 기모 청바지",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/1cacc833-a02b-46d9-a562-b5dc21825dd3"
+  },
+  {
+   "name": "GUESS 주니어프리컷브라",
+   "category": "제품",
+   "disambig": "코스트코 코리아 아동의류",
+   "url": "https://thealibrary.org/p/d72d2302-475e-41f6-a892-33991c8bae67"
+  },
+  {
+   "name": "HAAGEN-DAZS 미니컵 컬렉션",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/6f8da578-4bc8-4bea-a9b1-deb9543a8daa"
+  },
+  {
+   "name": "HAAGEN-DAZS 스틱바",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/2783f1dd-ae66-45fe-be9b-f7e7df3e829d"
+  },
+  {
+   "name": "HARIBO 골드베렌 젤리",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/a491850a-fcb2-41d0-9217-cd5224570a60"
+  },
+  {
+   "name": "HEINEKEN 드래프트 케그",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/27e127da-f554-4b6c-9bfc-06eea1d5eae4"
+  },
+  {
+   "name": "HEINEKEN 캔맥주",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/327ffc79-b1f7-4801-9eeb-5fb2f6380d3f"
+  },
+  {
+   "name": "HEINZ CLASSICO 알프레도소스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/487a9f6f-d124-4d93-aadb-7f360e216bf4"
+  },
+  {
+   "name": "HEINZ 토마토케찹",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/3542f07a-ad70-4ea4-b357-7a0d9a1d9032"
+  },
+  {
+   "name": "ILE DE FRANCE 미니까망베르",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/6d1e4cdb-8b0a-4bf3-8432-6bf79ad4c5b6"
+  },
+  {
+   "name": "IRIS 서랍형 수납함 40L",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/184f1e0c-be31-4966-90b7-e1c8174c16d3"
+  },
+  {
+   "name": "JAMESON 아이리쉬 위스키",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/60ebbf48-73c1-47e9-a5c6-b2cd8c19d418"
+  },
+  {
+   "name": "JEEP 남성 긴소매 후디",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/d556cc4a-16c1-441b-82a1-b711b5d44991"
+  },
+  {
+   "name": "JEEP 남성긴소매크루",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/82e535bb-adea-412c-bc79-48ae00154e26"
+  },
+  {
+   "name": "JOHNNIE WALKER 블랙",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/6adea5a5-75a2-4982-b8a9-0bac3cff01e3"
+  },
+  {
+   "name": "JOSE CUERVO 레포사도 데킬라",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/ea1766c4-4801-4b6c-b4f3-3952c72c9700"
+  },
+  {
+   "name": "KIRKLAND SIGNATURE 버터 토피 캐슈",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/f89d371f-602b-4ef7-b3f3-73936921bc23"
+  },
+  {
+   "name": "KIRKLAND SIGNATURE 압착 사과주스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/72da78db-c186-46c5-a841-37d8ef5e396e"
+  },
+  {
+   "name": "KIRKLAND SIGNATURE 코코넛오일",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/5dd31a3f-a455-4e85-91f5-71d9eb09ac74"
+  },
+  {
+   "name": "KIRKLAND SIGNATURE 허니 마카다미아",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/28cc2f80-e6f3-44dc-ba9c-b3540be71085"
+  },
+  {
+   "name": "KITKAT 녹차",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/895c018a-9b4f-40ce-9be0-be651ac8ae8e"
+  },
+  {
+   "name": "KRAFT 양송이 스프",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/28bd8a0a-99b0-4649-9279-35be4d5c4e8e"
+  },
+  {
+   "name": "KRONENBOURG 1664 블랑 캔맥주",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/3f6e6801-c43d-4d85-b60f-ced1281ae2f8"
+  },
+  {
+   "name": "KULTE 남성 스판 면바지",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/1c0c7b76-37d9-4b6e-850f-a9ccaa787703"
+  },
+  {
+   "name": "LDC 오차야상 녹차",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/cafc0012-973f-4583-910f-657c5372fe37"
+  },
+  {
+   "name": "LG OLED TV + S20A 사운드바",
+   "category": "제품",
+   "disambig": "코스트코 코리아 TV·영상",
+   "url": "https://thealibrary.org/p/a49f291c-987a-4033-9ad1-0b14ce991794"
+  },
+  {
+   "name": "LG OLED TV 스탠드/벽걸이택1",
+   "category": "제품",
+   "disambig": "코스트코 코리아 TV·영상",
+   "url": "https://thealibrary.org/p/8e3d167e-7fb3-4e54-a76b-6b3b79974b5e"
+  },
+  {
+   "name": "LG QNED MINI LED + S20A 사운드바",
+   "category": "제품",
+   "disambig": "코스트코 코리아 TV·영상",
+   "url": "https://thealibrary.org/p/44bdc5f3-3fd7-4be2-a6a6-6b706c8b5b7b"
+  },
+  {
+   "name": "LG 디오스 빌트인 3구 인덕션",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/4583fcc8-25c8-467d-bff7-b20b9f0a460e"
+  },
+  {
+   "name": "LG 스탠바이미2 MAX",
+   "category": "제품",
+   "disambig": "코스트코 코리아 TV·영상",
+   "url": "https://thealibrary.org/p/e16989fe-c8b9-4d22-8780-be5a43ea67e2"
+  },
+  {
+   "name": "LG 오브제 AI 매직",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/7b348238-9446-43cc-a2bb-5d4459a34212"
+  },
+  {
+   "name": "LG 오브제 FIT&MAX 김치냉장고",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/0c4f0010-fbe9-43d1-9114-b681121e0e33"
+  },
+  {
+   "name": "LG 오브제 김치냉장고",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/5f6cb41c-c3c9-4661-baa4-586d509974ee"
+  },
+  {
+   "name": "LG 오브제 스타일러 스티머포함",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활가전",
+   "url": "https://thealibrary.org/p/6b739d07-6d5f-49a7-92ee-800724687ef3"
+  },
+  {
+   "name": "LG 오브제 식기세척기 프리스탠딩",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/6cf77c22-6df9-4bba-9287-2e40f574f941"
+  },
+  {
+   "name": "LG 오브제 양문형 매직스페이스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/b9684194-e217-433f-acf7-b8bb6807db2d"
+  },
+  {
+   "name": "LOACKER 미니 웨하스 믹스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/db4a57fe-3592-40cb-91d3-ea94fc15e405"
+  },
+  {
+   "name": "LYDIA VINE 여성 캐시미어100% 가디건",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/2f4490a2-ecac-4740-a47a-3bd029c6ea15"
+  },
+  {
+   "name": "M&M'S 믹스 초콜릿",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/c6404a4b-1289-4642-9ff0-0d51a74061a2"
+  },
+  {
+   "name": "MAMA'S CHOICE 버터구이 오징어",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/32b40144-6eb6-40bf-8464-4cde3183051e"
+  },
+  {
+   "name": "MAMA'S CHOICE 후라이드 쥐포튀김",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/ce0100b8-5f48-437b-8ee8-3b854d39121b"
+  },
+  {
+   "name": "MCCORMICK 시저 샐러드 드레싱",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/3089313e-5eb7-4f8e-ae4b-5cb761cab77e"
+  },
+  {
+   "name": "MILKA 초코무",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/d5c7f01b-8ea6-4273-8bfb-7cbc1b3f9b6c"
+  },
+  {
+   "name": "MILLET 라이트 집업티셔츠",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/14620c3b-c47b-4cd2-b7e0-4cb13e2c60fa"
+  },
+  {
+   "name": "MON AMI 쁘띠까망베르",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/5489f0ef-13a1-4e8a-811f-946ee6a82976"
+  },
+  {
+   "name": "MON CHATEAU 인조 밍크퍼 러너",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/c145c114-09e4-4b0c-8db7-8f6136b886a4"
+  },
+  {
+   "name": "NATALIE'S 플로리다오렌지 주스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/84ca76dd-1a87-4ce0-abaa-e6d8527bf06d"
+  },
+  {
+   "name": "NATURAL CORE 애견사료70%유기농",
+   "category": "제품",
+   "disambig": "코스트코 코리아 사료",
+   "url": "https://thealibrary.org/p/82819e68-396d-4689-b987-6006972d1cf3"
+  },
+  {
+   "name": "NATURAL CORE 천연 오리가슴살",
+   "category": "제품",
+   "disambig": "코스트코 코리아 간식",
+   "url": "https://thealibrary.org/p/d7023654-bcee-4c0d-8c63-234dad2c18e2"
+  },
+  {
+   "name": "NATURE VALLEY 트레일 믹스 바",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/c1e614bf-f871-4921-8e1d-96b1170d7094"
+  },
+  {
+   "name": "NATURE VALLEY 프로틴 바",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/dab57c64-6656-401c-93a5-19df733c35de"
+  },
+  {
+   "name": "NEPA 여성 플리스 재킷",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/b9831316-9667-4d8a-bbae-69f486d84fe5"
+  },
+  {
+   "name": "NEPA 카고 스판 팬츠",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/6cf77124-e670-4f26-a91c-df7b7cbd1028"
+  },
+  {
+   "name": "NERDS 구미 클러스터",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/97e9c9ac-4b0b-4087-a17c-a69837e1eff9"
+  },
+  {
+   "name": "NEW BALANCE 아동쿠션양말",
+   "category": "제품",
+   "disambig": "코스트코 코리아 아동의류",
+   "url": "https://thealibrary.org/p/b771ac2d-29f4-4470-95bb-e3092d76adfc"
+  },
+  {
+   "name": "NIKE 러닝벨트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가방·잡화",
+   "url": "https://thealibrary.org/p/dccf5d7e-ec8b-41ac-b8b5-961ec6e45b6f"
+  },
+  {
+   "name": "NUMBUZIN NO.9 NAD 바이오 에센스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 화장품",
+   "url": "https://thealibrary.org/p/4fde2ff0-bcbf-43af-8368-f17ce00c8ecc"
+  },
+  {
+   "name": "OTTAVIO 엑스트라버진올리브유",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/56244d7a-5240-4ec9-852a-3b15a360891e"
+  },
+  {
+   "name": "OUTDOOR PRODUCTS 남성플리스크루",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/668944f3-f6ee-48ac-8195-071dacdd2b3e"
+  },
+  {
+   "name": "PEANUTS 벨루어 라운지세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/486484b8-e3dd-4caa-8c85-b86a5d04b581"
+  },
+  {
+   "name": "PISTI 피스타치오 스프레드",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/eabbffcb-40a7-4a0c-a279-9f4e050654c0"
+  },
+  {
+   "name": "POST 통보리 그래놀라",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/475266cd-2173-483d-8cc5-9cc5a3cd2c76"
+  },
+  {
+   "name": "PREMIER PROTEIN 단백질 드링크",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/c73fcd26-135f-40da-9b59-0ab8b0b7be63"
+  },
+  {
+   "name": "PUMA 남성 트레이닝팬츠",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/f7d68aca-9370-48fe-ae26-9a2adfa6b404"
+  },
+  {
+   "name": "PUMA 키즈 카고 조거",
+   "category": "제품",
+   "disambig": "코스트코 코리아 아동의류",
+   "url": "https://thealibrary.org/p/4d88f756-62a5-4c7b-bb02-8ee2ccb806d4"
+  },
+  {
+   "name": "QUAKER 멀티그레인오트밀",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/b7a18e9b-8909-4ff7-9ff9-a788599b1626"
+  },
+  {
+   "name": "RICOLA 레몬민트 허브캔디",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/f01d7616-770b-4c2c-b137-d7999095938a"
+  },
+  {
+   "name": "SAMSUNG OLED TV",
+   "category": "제품",
+   "disambig": "코스트코 코리아 TV·영상",
+   "url": "https://thealibrary.org/p/017e3aa0-100d-407b-85ec-c4aa3a62344a"
+  },
+  {
+   "name": "SAMSUNG 비스포크 김치냉장고",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/6b1860ea-3fae-47a3-9606-35cf8ccd073a"
+  },
+  {
+   "name": "SAMSUNG 푸드쇼케이스냉장고",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/fef88877-3bc8-4cf6-8682-b8b620092679"
+  },
+  {
+   "name": "SAPPORO 캔맥주",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/7e61847a-caec-47e1-a2dc-ef102c26084f"
+  },
+  {
+   "name": "SNICKERS 펀사이즈 초콜릿",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/76b02776-7bbf-4450-b3db-4441fec98da3"
+  },
+  {
+   "name": "SOLEZIA 여성 덕다운 재킷",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/9bf005dc-68a6-4202-abf3-00d014934f8c"
+  },
+  {
+   "name": "SOUP 여성 구스다운자켓",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/28bc48f6-14c6-44af-b4bd-142e1d86ef5c"
+  },
+  {
+   "name": "SPACE MADE 대형 압축 파우치",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/2465a408-8ca7-452b-a93d-3b85b144e62f"
+  },
+  {
+   "name": "SVINTO 올인원 세제수세미",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/e52375f3-8ddc-49f6-b782-df8af0fa1ccb"
+  },
+  {
+   "name": "TRIUMPH 존이지젤리브라",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/4a6c3e0d-85af-487b-bc49-03e5462bae5b"
+  },
+  {
+   "name": "TRIUMPH 팬티 스타킹",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/8ecca52a-bffd-4ee3-a8c7-4f52e7d8d2d8"
+  },
+  {
+   "name": "TRUE RELIGION 여성 기모 청바지",
+   "category": "제품",
+   "disambig": "코스트코 코리아 여성의류",
+   "url": "https://thealibrary.org/p/a501f82c-c461-4af5-ba9d-83c71b2b21d7"
+  },
+  {
+   "name": "VINE 남성캐시미어가디건",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/5d5075f8-1830-48dd-938f-f487ce6b4c38"
+  },
+  {
+   "name": "VOLVIK 남성골프다운재킷",
+   "category": "제품",
+   "disambig": "코스트코 코리아 남성의류",
+   "url": "https://thealibrary.org/p/017b8938-90b9-40e4-8c4e-02e1e442975f"
+  },
+  {
+   "name": "VONBEE 꿀매실청",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/4cd24252-7ade-4ec1-a0e8-c204972d8d25"
+  },
+  {
+   "name": "VONBEE 아카시아 스틱꿀",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/200a76f0-2f26-47e1-b762-7ff32204ed92"
+  },
+  {
+   "name": "VONBEE 호두아몬드 율무차",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/d61f4d4b-9347-42b1-b47f-d00d7faf9afa"
+  },
+  {
+   "name": "WITOR'S 이탈리안 트러플",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/76734e73-2aeb-4f43-9072-3ba8d88ce769"
+  },
+  {
+   "name": "ZIPLOC 냉장용 지퍼백",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/b045b230-365b-49a4-aa72-a2eb7febf205"
+  },
+  {
+   "name": "ZOOBIES 동물 셔파 쿠션",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/4018d2d4-9d1e-4d35-bf1f-34997bd49029"
+  },
+  {
+   "name": "감홍사과",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/4f229b31-53ac-4b3c-9038-7a54eb5f0efd"
+  },
+  {
+   "name": "고메 고기짜장",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/0851a2c3-9d9a-41f4-b8a4-15fe3561c798"
+  },
+  {
+   "name": "고메 베이컨트러플파스타",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/2700a78d-d25a-478b-ade0-c3887973f5fd"
+  },
+  {
+   "name": "고메 소바바소이허니순살",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/5f590f83-8005-4205-8feb-cb15b908e741"
+  },
+  {
+   "name": "고메 중화짬뽕",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/7d7906d1-db6b-41c3-96b4-2028a7cdb137"
+  },
+  {
+   "name": "고메 함박 스테이크 (소스포함)",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/e7b61eec-61d1-419d-96c9-d7bcbe325467"
+  },
+  {
+   "name": "고삼농협 한우곰탕",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/de5b294f-bfe3-4710-a572-fd1262377262"
+  },
+  {
+   "name": "골드망고",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/44e3f068-03b4-44a3-800f-efcd43c8c3a7"
+  },
+  {
+   "name": "광동 보감쌍화진액",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/e8f84cd5-f8a2-4afa-8440-16648e0f19c9"
+  },
+  {
+   "name": "국내산 돈육 삼겹살 도매",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/c65dd29c-5e05-4314-b77a-9a6ed7fa266f"
+  },
+  {
+   "name": "국내산 돈육 삼겹살 로스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/f392b78f-3e07-4b33-a73e-a99a5efa1b9b"
+  },
+  {
+   "name": "국내산 돈육 통삼겹살",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/edf497ef-2615-42ca-8fda-8216aaf482e4"
+  },
+  {
+   "name": "글라스락 보온도시락 (가방 포함)",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/bd3be44b-4d83-48b9-a50b-003c79b858d8"
+  },
+  {
+   "name": "기라로쉬 모달선염 타월세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/50a0c8d6-2de5-4306-a673-4a277b9c52b7"
+  },
+  {
+   "name": "기린 오후의홍차 밀크티",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/50c1bfdc-9d3d-4248-b756-5e38419a2278"
+  },
+  {
+   "name": "김화농협 오대쌀",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/20e06217-d4bf-4b98-bb3d-c3906140fb3e"
+  },
+  {
+   "name": "까시제로델디아블로 까베르네쇼비뇽",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/c17f058d-5f21-4309-b314-ecf8164aa966"
+  },
+  {
+   "name": "까시제로델디아블로 샤도네이",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/7d75b50b-2b67-421b-ac3c-049b179fbb8b"
+  },
+  {
+   "name": "꼬박꼬밥 프로틴쉐이크 초코맛",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/a980466d-5189-44e5-8724-445333b355b7"
+  },
+  {
+   "name": "네스프레소 에센자 미니 C30 캡슐 커피 머신",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/fa9fdbf9-0dec-4658-b5fb-b2b025bd3303"
+  },
+  {
+   "name": "네이처스트루스 애플사이다비니거구미",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/0734e97c-9820-4eab-b0b7-4a51b3524248"
+  },
+  {
+   "name": "농심 너구리",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/12cb6ba5-5a92-4b75-8f3c-654f5b5a678a"
+  },
+  {
+   "name": "농심 새우탕 / 튀김우동",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/397c2932-f4ea-4311-ad8a-67b3c282daf3"
+  },
+  {
+   "name": "농심 신라면 블랙",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/d42b9cac-7d1d-47df-a376-bc39318b5ba7"
+  },
+  {
+   "name": "농심 신라면 소컵",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/40827b79-b5ac-4f03-ab14-97efd54b0af1"
+  },
+  {
+   "name": "농심 안성탕면",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/2dbd2bf6-644b-4924-bccf-eaaf61045957"
+  },
+  {
+   "name": "농심 올리브 짜파게티",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/fdc1546a-eec7-491c-8160-427a17b9633c"
+  },
+  {
+   "name": "눅스 멀티 리치오일",
+   "category": "제품",
+   "disambig": "코스트코 코리아 화장품",
+   "url": "https://thealibrary.org/p/8361d1f2-7281-4e53-bb26-265b67c620a2"
+  },
+  {
+   "name": "뉴트리플랜 뉴트리트릿 닭안심 동결건조 간식",
+   "category": "제품",
+   "disambig": "코스트코 코리아 간식",
+   "url": "https://thealibrary.org/p/b2ad4809-8c9a-4420-aad7-c3fb8298cc39"
+  },
+  {
+   "name": "닌자 4 IN 1 블렌더",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/77a552a0-0c32-4059-b096-a5f8c53535ce"
+  },
+  {
+   "name": "닌자 듀오 블렌더",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/e3006b3a-819c-4f46-93e9-cc1f0ec1123a"
+  },
+  {
+   "name": "다담 바지락순두부찌개양념",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/6a386309-dd82-4160-b603-9b1a5a7aa803"
+  },
+  {
+   "name": "다우니 섬유유연제 화이트 티",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/b6525d64-7889-4b01-bf24-3d89ab564a41"
+  },
+  {
+   "name": "다우니 향기부스터 화이트티",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/e2f0b27e-f0bb-4359-9316-5f397d90cdda"
+  },
+  {
+   "name": "대림바스 필터 주방헤드",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/610b2124-9be0-40de-a581-1e4b1a563940"
+  },
+  {
+   "name": "대림바스 필터샤워헤드세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/861edec1-566d-45cb-821e-3ed2ec356f62"
+  },
+  {
+   "name": "덴프스 트루바이타민이뮨",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/b0b5ae2d-a9e2-4b4a-a21f-1445f5b25828"
+  },
+  {
+   "name": "돌체구스토 캡슐 커피머신 지니오 S 쉐어",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방가전",
+   "url": "https://thealibrary.org/p/d01ec54c-7144-4d3c-8c54-738a085c086b"
+  },
+  {
+   "name": "동구밭 샴푸&트리트먼트바",
+   "category": "제품",
+   "disambig": "코스트코 코리아 헤어·바디",
+   "url": "https://thealibrary.org/p/8e9b124e-fe0d-4a0c-b42e-b3844effdcf6"
+  },
+  {
+   "name": "동원 EPA 참치",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/314c5001-c41f-4d68-a8ab-b77af9488a55"
+  },
+  {
+   "name": "동원 GRILLY 트러플 도이치햄",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/a627be83-6e63-4aba-820c-4cecedac12ad"
+  },
+  {
+   "name": "동원 도이치비엔나 소시지",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/8aa1cae5-b2b4-469d-8288-a8e52f597bd8"
+  },
+  {
+   "name": "동원 보성말차",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/97275131-6ad8-48cf-8762-9baf842f4e25"
+  },
+  {
+   "name": "동원 저스트 육포 화이트 페퍼",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/a00dc03e-0227-45e0-af8d-66afc888b6a0"
+  },
+  {
+   "name": "동원 캠핑통그릴부어스트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/cc6e0f8d-bdd6-4e31-8f55-7b2335fb7002"
+  },
+  {
+   "name": "듀라셀 알카라인 건전지 AA",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/523aec21-40cb-4367-a1c4-b628a3ac53a3"
+  },
+  {
+   "name": "듀라셀 알카라인 건전지 AAA",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/d7176764-757a-48b4-8caf-44a079206c0f"
+  },
+  {
+   "name": "듀얼바이탈이뮨",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/57958dae-3502-4fd4-9c9d-6715b66e2e90"
+  },
+  {
+   "name": "드시모네 키즈 케어",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/2e0b72b7-a6f7-4a90-8668-779a869007cc"
+  },
+  {
+   "name": "디월트 햄머드릴세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/c84f39db-6e81-4f35-bba1-c663976adc5c"
+  },
+  {
+   "name": "디펜드 안심 성인용기저귀 (남녀공용)",
+   "category": "제품",
+   "disambig": "코스트코 코리아 구강·위생",
+   "url": "https://thealibrary.org/p/12963808-b4be-4a17-ae31-5054600cd862"
+  },
+  {
+   "name": "라프로익 오크셀렉트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/f32de59d-53c3-427d-b43b-7b69ae1d56ca"
+  },
+  {
+   "name": "럭스나인 컴바인폼매트리스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 매트리스·토퍼",
+   "url": "https://thealibrary.org/p/862ebef6-35ae-4933-b651-2fd3b9e85d3c"
+  },
+  {
+   "name": "레고 모형 보관함",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/b6774386-e8b2-447c-93c8-6f920a80bbd0"
+  },
+  {
+   "name": "레노아 섬유유연제 화이트머스크향",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/6f29e50f-634f-4974-961e-c9745f62e7aa"
+  },
+  {
+   "name": "레몬",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/a84f218a-8a14-4b66-afd2-d01a56da7b67"
+  },
+  {
+   "name": "로메인하트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/737cde84-d423-41c3-af21-7fadc76c4d9d"
+  },
+  {
+   "name": "로얄브라클라 12년",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/fe23de53-7729-4018-b43f-d005019b989e"
+  },
+  {
+   "name": "론드 미러링 목걸이",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가방·잡화",
+   "url": "https://thealibrary.org/p/44bbc3f4-3778-4ae3-b877-ed4807507ef0"
+  },
+  {
+   "name": "론드 벨리네다이아귀걸이",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가방·잡화",
+   "url": "https://thealibrary.org/p/fc9734cf-36f8-485d-82d4-da33e53e5980"
+  },
+  {
+   "name": "롯데햄 의성마늘순한구이쌈햄",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/08c1611d-d003-47af-ad06-37ce7157ac06"
+  },
+  {
+   "name": "루꼴라 샐러드",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/528520ba-e1c6-4927-be63-31c8b2d21b85"
+  },
+  {
+   "name": "루마인홈 밴드형순면베개커버",
+   "category": "제품",
+   "disambig": "코스트코 코리아 침구",
+   "url": "https://thealibrary.org/p/a5c7c6d5-ed05-4a57-bd03-de2a76841f6b"
+  },
+  {
+   "name": "리치스 스위트콘",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/fd6f935e-6103-4b73-96fa-2c35985a5572"
+  },
+  {
+   "name": "링티 쿨 가드 레몬맛",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/b5de7f27-d74f-4464-b930-9f1330f7d677"
+  },
+  {
+   "name": "마이노멀 두부면",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/5cb3da17-9957-4a5d-8529-1163af55d18f"
+  },
+  {
+   "name": "마장농협 이천쌀",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/a7f31ca4-9db8-40b5-9289-3dfad5caea68"
+  },
+  {
+   "name": "마카롱 볼세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/85d3c649-bbae-4a52-a423-8fe0e96b6464"
+  },
+  {
+   "name": "매일 마이카페라떼 브라운슈가밀크티",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/b7876887-76ce-463b-bcc1-4feb8eee195f"
+  },
+  {
+   "name": "매일두유 고단백 플레인",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/ee6b8105-bf03-48c0-924d-c708d9d1dd1f"
+  },
+  {
+   "name": "메디큐브 제로 모공 패드",
+   "category": "제품",
+   "disambig": "코스트코 코리아 화장품",
+   "url": "https://thealibrary.org/p/4647331a-d763-44a7-a14f-6827b4a91877"
+  },
+  {
+   "name": "멕리듬 스팀 아이마스크",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활가전",
+   "url": "https://thealibrary.org/p/be128665-ab6f-468b-a2c8-b2c7de4eae29"
+  },
+  {
+   "name": "명랑 모짜렐라핫도그",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/bdc3d551-5b7f-4756-9f26-9178f1e709b2"
+  },
+  {
+   "name": "몬테스 ID",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/7fa95f06-ba99-4f30-a13e-dc5778754d9b"
+  },
+  {
+   "name": "몽키숄더",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/233aac6f-6597-4890-a088-19aea277cd5f"
+  },
+  {
+   "name": "무농약 팽이버섯",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/d89a3d6f-7920-4693-bee3-d9aa4cc4f047"
+  },
+  {
+   "name": "무화과",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/2a355d9c-4153-45e0-b55c-43ce6518fde2"
+  },
+  {
+   "name": "미네마인 스파클링워터",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/dfae6979-d90e-4621-b913-bf9ffde2b77b"
+  },
+  {
+   "name": "미니 대추토마토",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/ec745d2c-5147-4125-9d40-0ccf95076269"
+  },
+  {
+   "name": "미니버터크라상",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/e2247501-0d31-43ff-8a2a-478f03e2a73d"
+  },
+  {
+   "name": "미이랑 캐나다산 햄프씨드",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/ec329253-a06f-43e6-9630-5bcde773d897"
+  },
+  {
+   "name": "미이랑 파로 혼합 15곡",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/a1923514-3537-428c-81e3-76d0e19596b9"
+  },
+  {
+   "name": "바툼 욕실 온풍기 BTF-4001",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활가전",
+   "url": "https://thealibrary.org/p/85cd2cd1-a246-425e-a0d7-f3542ad834e2"
+  },
+  {
+   "name": "백설 소갈비양념",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/6ed03292-4aa3-4caa-8925-b8ca1999701c"
+  },
+  {
+   "name": "백설 저당제육볶음소스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/98761860-bb40-4e4a-92f9-6bc877fe0fbc"
+  },
+  {
+   "name": "백설 하선정멸치액젓",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/bbea0471-2362-499c-a962-aad167f06a00"
+  },
+  {
+   "name": "버츠비 립밤 세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 화장품",
+   "url": "https://thealibrary.org/p/81ae6fda-67af-4032-b3ad-ba793ce31e28"
+  },
+  {
+   "name": "베리 스키르 케익",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/019d4dc5-3e36-42b8-aae9-3cc9114b3b67"
+  },
+  {
+   "name": "벨레다 슈퍼푸드 너리싱 크림",
+   "category": "제품",
+   "disambig": "코스트코 코리아 화장품",
+   "url": "https://thealibrary.org/p/797a4b19-4dfe-484e-9454-2e4b607b00e9"
+  },
+  {
+   "name": "봉지굴 (대)",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/0df1d3e9-1ec7-4a01-ba85-43afdcc03752"
+  },
+  {
+   "name": "불스원 3 IN 1 에탄올워셔",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/13107480-eb21-4e16-92eb-a329c65d62c3"
+  },
+  {
+   "name": "브라운 전기 면도기 8663CC / 8667CC",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활가전",
+   "url": "https://thealibrary.org/p/65e602a1-faf1-4a7d-be89-ed0fbc9bce4c"
+  },
+  {
+   "name": "브레드앤버터 샤도네이",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/86803f23-25e0-43fb-bc56-e4609e8e85d6"
+  },
+  {
+   "name": "블랙모어스 피쉬오일미니캡슐",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/f75dd702-1347-4914-81b9-6bc6bef19c55"
+  },
+  {
+   "name": "비겐 크림톤 염모제",
+   "category": "제품",
+   "disambig": "코스트코 코리아 헤어·바디",
+   "url": "https://thealibrary.org/p/3622703c-7e16-46d3-a348-ae1d64618f2b"
+  },
+  {
+   "name": "비비고 들기름막국수",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/a024eb61-ea92-4a31-8417-9079bd7c94d3"
+  },
+  {
+   "name": "비비고 떡볶이",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/0a4abaea-54e2-4f9e-9189-2fb7ed3fd527"
+  },
+  {
+   "name": "비비고 사골시래기된장국",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/11acab74-95a7-4340-b804-1dacd9d7da0f"
+  },
+  {
+   "name": "비비고 수제만둣집 진한김치만두",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/4f3d4fc2-57d0-4fd9-9053-55ce42659f1a"
+  },
+  {
+   "name": "비비고 스팸듬뿍부대찌개",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/82daf8b7-07c8-4eb3-88b9-0abf011e7e31"
+  },
+  {
+   "name": "비비고 참기름",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/fd1c4e06-4c69-4e3a-8819-5f3d99f14fcb"
+  },
+  {
+   "name": "비비고 총각김치",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/669512e8-db2f-4caa-8227-af9a9aac7aab"
+  },
+  {
+   "name": "비비고 플랜테이블 물만두",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/9ff937c6-516c-4479-b073-11622f98a1ac"
+  },
+  {
+   "name": "비비고 플랜테이블 오리지널 왕교자",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/477f217d-46bd-4744-8f0f-e8f60c67b791"
+  },
+  {
+   "name": "빌라마리아 쇼비뇽 블랑",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/5210caf6-809c-4777-beef-1dcf7d6cdc44"
+  },
+  {
+   "name": "빙그레 더단백 단백질칩",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/a337aa8e-53fd-45fa-bf9f-02c92f61a9b3"
+  },
+  {
+   "name": "산토리위스키 가쿠빈",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/9783ded4-814b-4e4e-bc2f-bfa8953a8b54"
+  },
+  {
+   "name": "삼성 커브드모니터",
+   "category": "제품",
+   "disambig": "코스트코 코리아 컴퓨터·주변기기",
+   "url": "https://thealibrary.org/p/353b2136-84a2-42e7-8a3f-6e423db9dc95"
+  },
+  {
+   "name": "삼성물산 프리미엄A4복사용지",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/2fee771a-579c-4148-a43f-5bc2aa339e3f"
+  },
+  {
+   "name": "삼진어묵 김치어묵우동",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/953cc558-8488-4131-8b18-b2f1d6f81f81"
+  },
+  {
+   "name": "삼진어묵 정통어묵탕모듬",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/cabe9560-82fc-454a-b9e2-427c253ff42d"
+  },
+  {
+   "name": "삼풍 종이용기세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/8337343c-c8f0-40ed-97fd-06274d941ab6"
+  },
+  {
+   "name": "상하목장 유기농 파우치그릭요거트 사과케일",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/b34d793c-8a2e-4454-b0b1-8e2b86155575"
+  },
+  {
+   "name": "상하키친 비프 카레",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/e131f71b-c750-4cca-9eee-579d09f210bc"
+  },
+  {
+   "name": "샘표 연두",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/ddfdcedc-3318-4da8-947d-64f297ac9f44"
+  },
+  {
+   "name": "서울우유 무가당플레인요거트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/bb57f582-ccfd-44e0-8a8a-a9387d9584ec"
+  },
+  {
+   "name": "서울우유 비요뜨 초코링",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/584251cd-d411-41c0-8727-1b1f4bd2c568"
+  },
+  {
+   "name": "세이프라이프 소화기 Z07 자동차/캠핑/가정",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/2d81c091-b710-489c-9d8f-2d7b4f673a2f"
+  },
+  {
+   "name": "셀리맥스 어성초 지우개패드",
+   "category": "제품",
+   "disambig": "코스트코 코리아 화장품",
+   "url": "https://thealibrary.org/p/17e4eccc-cb90-4aec-be97-5e993c4a4175"
+  },
+  {
+   "name": "수려한 비책진생 윤 2X 스킨",
+   "category": "제품",
+   "disambig": "코스트코 코리아 화장품",
+   "url": "https://thealibrary.org/p/f5b0cee4-c976-4409-8101-3a68c9de3c74"
+  },
+  {
+   "name": "수려한 비책진생 윤 2X 에멀젼",
+   "category": "제품",
+   "disambig": "코스트코 코리아 화장품",
+   "url": "https://thealibrary.org/p/79f467fe-cc75-4757-b71c-f41c92535b6b"
+  },
+  {
+   "name": "쉬크 인튜이션 제모기 세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 헤어·바디",
+   "url": "https://thealibrary.org/p/3048f3c9-4acc-45f3-b44d-8d7a83666756"
+  },
+  {
+   "name": "슈가버블 과탄산소다 표백제",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/d2e3fa52-097c-4d30-bb37-7dc26eee6021"
+  },
+  {
+   "name": "슈가버블 식기세척기세제",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/8794edd8-ec2c-4ac0-a2f5-483276ff84e3"
+  },
+  {
+   "name": "슈가버블 애플향 주방세제",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/74327cb6-da67-4c1e-8212-29db434ab94e"
+  },
+  {
+   "name": "스카치브라이트 베이킹소다 물걸레 청소포",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/0ccded7c-924b-4c68-b4d5-c9694a1895a8"
+  },
+  {
+   "name": "스카치브라이트 초강력 린트롤러",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/e8fd737b-3b64-4afc-9fdd-fd5a12ee3647"
+  },
+  {
+   "name": "스타벅스 네스프레소 호환 캡슐커피",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/dfb1b445-26d0-4266-933e-94918d42b617"
+  },
+  {
+   "name": "스팸 클래식",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/3a9c46ea-07f7-48be-826f-e7098bda1fc2"
+  },
+  {
+   "name": "신라명과 마들렌",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/268ce89c-b9ef-4443-ad22-eb6e46b3bbad"
+  },
+  {
+   "name": "신라명과 프리미엄 탕종식빵",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/f1c53c87-2b76-4f79-b5ad-56c1f5e6e7d7"
+  },
+  {
+   "name": "쓰리엠 박스 테이프",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/dc564286-e331-42e2-aac1-f774bd589664"
+  },
+  {
+   "name": "씨앗젓",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/2dddc472-35e8-41c3-8173-648b2d3f0c34"
+  },
+  {
+   "name": "씰리 스탠다드 베개",
+   "category": "제품",
+   "disambig": "코스트코 코리아 침구",
+   "url": "https://thealibrary.org/p/f7ca051d-b9df-4818-9553-7b9403b65f74"
+  },
+  {
+   "name": "아리타리아 고양이 접시세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/8d7643d9-9af0-4f1e-b655-7cc5f9d1f961"
+  },
+  {
+   "name": "아비노 바디로션 라벤더향OR무향",
+   "category": "제품",
+   "disambig": "코스트코 코리아 헤어·바디",
+   "url": "https://thealibrary.org/p/6e47af85-5aac-42f3-9e36-ee3f6b0313f6"
+  },
+  {
+   "name": "아스파라거스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/9ee182ec-0ce3-4173-8452-ae0cd02d04e0"
+  },
+  {
+   "name": "아워홈 갈치김치",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/e2ec836c-e395-4c69-a409-b7b2982a6867"
+  },
+  {
+   "name": "아이리스 포켓용핫팩",
+   "category": "제품",
+   "disambig": "코스트코 코리아 방한·핫팩",
+   "url": "https://thealibrary.org/p/a68cec4a-a35c-46c3-a58d-92d55420a3b1"
+  },
+  {
+   "name": "안옥남 누룽지 미역국",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/0f68e43e-a2fb-4049-a361-0a57c1a4d6f3"
+  },
+  {
+   "name": "알러텍트 알러지케어무봉제이불 싱글",
+   "category": "제품",
+   "disambig": "코스트코 코리아 침구",
+   "url": "https://thealibrary.org/p/6f27e619-ef93-4a12-9033-b2152e0e85d0"
+  },
+  {
+   "name": "앵커FP 무염버터",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/95e5711e-e27b-4d56-8ecf-3f88bd41ab4c"
+  },
+  {
+   "name": "얄스버그 슬라이스치즈",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/8b1c9f21-24b9-478a-a914-5526a98fb701"
+  },
+  {
+   "name": "양반 그릴리부대찌개",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/9593aff0-492c-4b9b-957c-d6abff4e306f"
+  },
+  {
+   "name": "어리굴젓",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/2f8b972c-7932-42d2-8d7a-28aced07f9e0"
+  },
+  {
+   "name": "얼라이브 삼부커스 엘더베리",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/55d9180b-00f7-4901-b912-6b3be55385dc"
+  },
+  {
+   "name": "에밀리오 모로 뗌쁘라니요",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/2a86b04c-a1a4-43bc-b97a-7491c2cc8c9c"
+  },
+  {
+   "name": "에버스트로겐",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/3640112a-d93a-498d-8b68-6cc83c77c9e5"
+  },
+  {
+   "name": "에스트라 아토베리어365 로션플러스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 화장품",
+   "url": "https://thealibrary.org/p/14396446-d309-46e4-9efc-8a9a6a194fed"
+  },
+  {
+   "name": "엠즈베이커즈 크레이프 바움 쿠키앤크림",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/52b0f55e-bbab-4b59-b5fb-ebd7005f2bff"
+  },
+  {
+   "name": "여에스더 글루타치온 9X",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/3c71edc9-4337-43a0-8ec1-e6f893f908d1"
+  },
+  {
+   "name": "예거마이스터",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/afc20600-32dc-4b1a-9ad5-881fe0877ee1"
+  },
+  {
+   "name": "옐로우테일 샤도네이",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/76e79935-151e-4968-8035-e109a23863de"
+  },
+  {
+   "name": "옐로우테일 쉬라즈",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/0eba8229-44cc-4010-8ac2-ff8cd3e3e591"
+  },
+  {
+   "name": "오드앵글 테이블 히터 CTH613",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활가전",
+   "url": "https://thealibrary.org/p/853a2a77-9a98-4065-9fcd-25e36e6ce66b"
+  },
+  {
+   "name": "오뚜기 유기농 낫또",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/c4f36d58-e6ef-4c16-88a1-bc1970bb25ae"
+  },
+  {
+   "name": "오랄비 전동 칫솔 IO 센서티브 클린",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활가전",
+   "url": "https://thealibrary.org/p/93d7aa3b-ce72-4a8b-818c-06a9e472ce57"
+  },
+  {
+   "name": "오리늘보 무항생제훈제슬라이스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/6be6c3d8-dc72-4a68-83b0-19d3e5f67077"
+  },
+  {
+   "name": "오리온 태양의 맛 썬",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/902b59ba-d942-4312-ac17-e7675c45923f"
+  },
+  {
+   "name": "온그리디언츠 스킨 베리어 카밍 로션",
+   "category": "제품",
+   "disambig": "코스트코 코리아 화장품",
+   "url": "https://thealibrary.org/p/0efcdf12-0379-4cc6-926d-c5d055f0c654"
+  },
+  {
+   "name": "올리브나무 플라스틱 화분",
+   "category": "제품",
+   "disambig": "코스트코 코리아 원예",
+   "url": "https://thealibrary.org/p/33cbd523-83c4-4d5f-9861-8665be08d3f3"
+  },
+  {
+   "name": "우삼겹 낙곱새",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/94b4ec85-fe26-46bd-9825-24b78fa7aa8c"
+  },
+  {
+   "name": "윙크 위생 롤도마",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/9f5d3cb2-0778-4031-bfd3-2cc22052081f"
+  },
+  {
+   "name": "이가자연면 신길동 얼큰짬뽕",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/840a3d75-65aa-4db3-989b-f3d3581c90ad"
+  },
+  {
+   "name": "이지엔 일회용 비닐장갑",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/3db70b0a-a168-44f0-bb72-d14efff000d7"
+  },
+  {
+   "name": "익스트림 트리플 아르기닌",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/7f12020c-428d-41e8-87c1-3860ffbeb9bf"
+  },
+  {
+   "name": "인라이프 부착용 핫팩",
+   "category": "제품",
+   "disambig": "코스트코 코리아 방한·핫팩",
+   "url": "https://thealibrary.org/p/fed31088-ad7a-45e8-9cb1-9edaafb0b9a7"
+  },
+  {
+   "name": "일일곡식 카무트저당쉐이크",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/b8bcba27-e232-4cf6-9b6a-5a6d30b6b16c"
+  },
+  {
+   "name": "자몽",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/f19db402-1b99-4c59-8eaa-93b722d9580c"
+  },
+  {
+   "name": "정관장 홍삼정 현",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/0a37d4bd-91de-4d91-88de-2b0a72da90d0"
+  },
+  {
+   "name": "정관장 활삼면역",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/752cdc59-e1d8-46b3-be49-99e57fc45ac7"
+  },
+  {
+   "name": "정직하개 애견용 소고기육포",
+   "category": "제품",
+   "disambig": "코스트코 코리아 간식",
+   "url": "https://thealibrary.org/p/e36e3717-ddb3-40f5-89fc-6833e3d30aa6"
+  },
+  {
+   "name": "제브라 샤프 세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/8e7bdd08-f3e0-4bb8-8b9a-524e273159a9"
+  },
+  {
+   "name": "조공 산양유 양갱 애견용",
+   "category": "제품",
+   "disambig": "코스트코 코리아 간식",
+   "url": "https://thealibrary.org/p/b80d0fcc-b237-4899-9853-e7c3a422b5a2"
+  },
+  {
+   "name": "좋은느낌 유기농순면맥시슬림",
+   "category": "제품",
+   "disambig": "코스트코 코리아 구강·위생",
+   "url": "https://thealibrary.org/p/47202bce-9d7e-45e9-849a-550e28819083"
+  },
+  {
+   "name": "창 암막 콤비 블라인드 185X240",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/6c423cbb-a259-4fe9-86e1-5a9134902eec"
+  },
+  {
+   "name": "청년떡집 말랑말랑 꿀오랑",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/bc404f84-234a-4f43-a2b7-38497cb1c132"
+  },
+  {
+   "name": "청정원 순창 100%국산 고추장",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/e945c320-0179-4ba7-9624-b2d9c38053e7"
+  },
+  {
+   "name": "청정원 순창 저당초고추장",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/bbf80c70-e71f-460c-9636-0d5c43215ea6"
+  },
+  {
+   "name": "친환경 컷앤슬라이스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/92983fb1-2753-45f6-a952-d37bca5dca88"
+  },
+  {
+   "name": "칠성사이다",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/462f7080-39de-48c2-8b02-62d04550867b"
+  },
+  {
+   "name": "카밀 핸드크림",
+   "category": "제품",
+   "disambig": "코스트코 코리아 헤어·바디",
+   "url": "https://thealibrary.org/p/8dcbf65e-9483-4c86-8d0b-d49d88bda4af"
+  },
+  {
+   "name": "카이켄 샤도네이",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/bb3c6498-2ad9-48f3-91d8-e3fb589e5c8a"
+  },
+  {
+   "name": "카프리썬 멀티 비타민주스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/f37642e0-bae0-41c1-bb25-3ca6213c31e9"
+  },
+  {
+   "name": "칼레오 캡슐 커피 네스프레소 호환",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/6623638a-69c3-43d6-9d8d-c48b3ea8174a"
+  },
+  {
+   "name": "캐치티니핑 캠핑세트",
+   "category": "제품",
+   "disambig": "코스트코 코리아 역할놀이",
+   "url": "https://thealibrary.org/p/06b775fd-6220-402b-a4d8-36f88eeda402"
+  },
+  {
+   "name": "컬럼비아 키즈푸퍼다운재킷",
+   "category": "제품",
+   "disambig": "코스트코 코리아 아동의류",
+   "url": "https://thealibrary.org/p/8c31faf3-20d4-48a9-bcf3-4bb93e5557a4"
+  },
+  {
+   "name": "케어팟 가습기 스탠드 MS043 LIGHTING PLUS",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활가전",
+   "url": "https://thealibrary.org/p/0bb17c8a-beba-4387-8921-835ef5e5bac8"
+  },
+  {
+   "name": "코어틴 프로틴 단백질볼",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/3ad81e31-4544-4d93-932c-244c9e16f9c4"
+  },
+  {
+   "name": "쿠치나레 통5중 곰솥냄비",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/5e746ec2-a2e0-44aa-89c1-75381ac12899"
+  },
+  {
+   "name": "쿠치나레 통5중전골냄비",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/b13c85fb-bfa4-4542-9399-8d6293ed1557"
+  },
+  {
+   "name": "퀸즈테이블 쫀득바삭꿔바로우",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/64687a37-d85e-4cc3-a40d-6536f4ab5a8c"
+  },
+  {
+   "name": "퀸즈테이블 통살바삭유린기",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/db169ea7-7d85-4542-81f9-09355ee9ef8f"
+  },
+  {
+   "name": "크라운 쿠크다스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/4e0a8853-fb78-451d-a134-adfdc9d30783"
+  },
+  {
+   "name": "크리스마스 장식 LED 대형 리본",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/5f07a869-05bf-4de6-8b7a-04528accea3c"
+  },
+  {
+   "name": "크리스마스 장식 LED 우든 아이콘",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/cfadf090-ee43-480c-956b-fb5f042c91d1"
+  },
+  {
+   "name": "크리스마스 장식 강아지 모형",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/a1cb9f32-c99f-47e1-8340-5eb5491d672a"
+  },
+  {
+   "name": "크리스마스 장식 눈사람 인형",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/c8cb2d33-6093-4b4a-ae86-8a5e38f6e78f"
+  },
+  {
+   "name": "크리스마스 장식 뜨개 인형",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/7267762e-8c89-40a2-9500-58894e3c1627"
+  },
+  {
+   "name": "크리스마스 장식 멜로디 티비",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/11d3f26a-c046-4e15-a50c-25fcede74617"
+  },
+  {
+   "name": "크리스마스 장식 진저브레드 패밀리",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/d40a53e3-d494-4dc6-b16e-303cf4cf291e"
+  },
+  {
+   "name": "크리스마스 트리 LED 전구 포함 1.3M",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/83d37efc-c1fe-4d8b-9747-961b39e9960d"
+  },
+  {
+   "name": "테라브레스 헬시검스 오랄린스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 구강·위생",
+   "url": "https://thealibrary.org/p/214d5abd-fdb9-4568-b92a-a24ea2503695"
+  },
+  {
+   "name": "테크 울드라이 캡슐세제",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/2a84a165-7a71-4ac9-a97e-faa50131ee83"
+  },
+  {
+   "name": "테팔 티타늄포스 웍",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/9360d912-8e9e-4f07-92e5-eaf7f988df7d"
+  },
+  {
+   "name": "테팔 프라이팬",
+   "category": "제품",
+   "disambig": "코스트코 코리아 주방용품",
+   "url": "https://thealibrary.org/p/b37eb8a4-739e-43ec-ae5a-a6908935a679"
+  },
+  {
+   "name": "토레타 과채이온음료",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/68ec8a28-3453-42b5-91a3-abdeb803fdfc"
+  },
+  {
+   "name": "파워에이드 이온음료",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/e6b0105c-aa4b-4ea5-abae-5ba29d4c7ff8"
+  },
+  {
+   "name": "파이어폭스 바베큐 석쇠",
+   "category": "제품",
+   "disambig": "코스트코 코리아 캠핑·바비큐",
+   "url": "https://thealibrary.org/p/f9bdb7f1-c7ae-4fb7-8253-7019abea36da"
+  },
+  {
+   "name": "팬시피스트 고양이 주식캔",
+   "category": "제품",
+   "disambig": "코스트코 코리아 사료",
+   "url": "https://thealibrary.org/p/b0d05266-b715-4164-8adf-234ff4a94fd2"
+  },
+  {
+   "name": "팽성농협 아끼바레현미",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/1503822d-258f-4126-8750-e9e1fb284dd9"
+  },
+  {
+   "name": "펄세스 스테비아커피믹스",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/b3c86fd9-c162-4999-b1b3-c94eb3a8ded7"
+  },
+  {
+   "name": "페브리즈 섬유탈취제 다우니향",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/5bf3708a-01ea-4404-b486-b1939d539c6e"
+  },
+  {
+   "name": "페브리즈 화장실비치형 방향제/탈취제",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/9a1a5683-1f6c-4f09-84c7-26d7af59824c"
+  },
+  {
+   "name": "펩시콜라",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/0dcb3f26-29e1-40af-a3e9-75f92257fe40"
+  },
+  {
+   "name": "포담 빼빼어포",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/97ec72ca-9f87-4b28-9ca6-180f95c17b18"
+  },
+  {
+   "name": "풀무원 국물 떡볶이",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/9698c966-28b8-4dcd-b043-4b3220b846de"
+  },
+  {
+   "name": "풀무원 생만두 고기미나리",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/66f67129-b176-4496-806f-c0375f8be821"
+  },
+  {
+   "name": "풀무원 생만두 고기배추",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/1047f6d0-c668-4b1d-96d8-391e91503c22"
+  },
+  {
+   "name": "풍국면 들기름막국수",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/9dec1d93-a282-4a69-aaf3-c45628ad7bca"
+  },
+  {
+   "name": "프로쉬 알로에베라세탁세제",
+   "category": "제품",
+   "disambig": "코스트코 코리아 세제·청소",
+   "url": "https://thealibrary.org/p/d3b6a5f9-0f14-422d-bc14-0d0f1ff612eb"
+  },
+  {
+   "name": "필립스 소닉케어 전동칫솔 2인용세트 HX6403/70",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활가전",
+   "url": "https://thealibrary.org/p/b88a6352-a945-42aa-b82a-7bdce34e0761"
+  },
+  {
+   "name": "하림 버팔로 핫 봉",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/5e5d9f4b-b93e-4fdb-8ac9-ae0e8b9e2e5d"
+  },
+  {
+   "name": "하림 용가리 치킨",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/f4e0d0c4-edbf-4cbf-9c76-daaf5616b0fb"
+  },
+  {
+   "name": "하우스밀감",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/fd6c78c3-d61c-4f55-8372-bca41c95f989"
+  },
+  {
+   "name": "한미양행 콘드로이친1200",
+   "category": "제품",
+   "disambig": "코스트코 코리아 건강기능식품",
+   "url": "https://thealibrary.org/p/cb3cd0eb-f478-4fef-8788-377365349e88"
+  },
+  {
+   "name": "한성기업 크래미",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/2dfb2a13-0d59-47c2-8a76-90eb85633e1d"
+  },
+  {
+   "name": "한우 냉동 사골",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/0e793ce2-c561-4db4-8a38-6689529c7660"
+  },
+  {
+   "name": "한우곰탕",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/f77236d7-01bd-435e-8d07-fd5170d79dbf"
+  },
+  {
+   "name": "한우물 새우볶음밥",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/1008ce34-e789-4588-89a7-42884803710f"
+  },
+  {
+   "name": "한우물 유기농 곤드레나물밥",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/3e5c6949-09cc-44ca-95cb-5cdf2ce62dd0"
+  },
+  {
+   "name": "해리농협 천만금탈수천일염",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/1d9c964b-b25c-42bb-9a29-ed0573ac9003"
+  },
+  {
+   "name": "해찬들 고기전용쌈장",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/e6bc4fa8-ea11-4e63-975b-d1afaae2bcb3"
+  },
+  {
+   "name": "해찬들 구수한가정식집된장",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/1112d627-8560-4b01-9a53-130c4fbf3989"
+  },
+  {
+   "name": "햇반 김치치즈주먹밥",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/c8235402-4c97-4ecf-83a6-ef4b606f7fe3"
+  },
+  {
+   "name": "햇반 서리태 흑미밥",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/e49ee2a7-cb4f-4f73-b3a9-7d5decef1cd6"
+  },
+  {
+   "name": "햇반 솥반 꿀약밥",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/aad27455-fecd-4a80-b6a8-a2f6ad0fb78a"
+  },
+  {
+   "name": "햇반 컵반 치킨마요덮밥",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/cbc20483-3402-46ed-ab1e-607fc6339ec8"
+  },
+  {
+   "name": "헤드앤숄더 울트라 쿨멘솔 샴푸",
+   "category": "제품",
+   "disambig": "코스트코 코리아 헤어·바디",
+   "url": "https://thealibrary.org/p/5f887296-d21b-4413-8ea7-f97e458dcf04"
+  },
+  {
+   "name": "헤라 선 메이트 크림",
+   "category": "제품",
+   "disambig": "코스트코 코리아 화장품",
+   "url": "https://thealibrary.org/p/facbb9cb-e628-4b87-9143-52228e939a2e"
+  },
+  {
+   "name": "현대 모비스 멀티 하이브리드 와이퍼 350-500MM",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/4c27c2e3-f91c-4f09-9b93-aae68b87a5b6"
+  },
+  {
+   "name": "호주산냉장양고기 로인찹/양티본",
+   "category": "제품",
+   "disambig": "코스트코 코리아 축산·수산·건식품",
+   "url": "https://thealibrary.org/p/f0a32a49-320c-45d5-9eda-eed3fc45a6d1"
+  },
+  {
+   "name": "호텔 그랜드 화이트 다운이불 싱글",
+   "category": "제품",
+   "disambig": "코스트코 코리아 침구",
+   "url": "https://thealibrary.org/p/3be0ca2a-4e2b-45ce-aefd-d870e4761361"
+  },
+  {
+   "name": "홍감자",
+   "category": "제품",
+   "disambig": "코스트코 코리아 과일·채소·양곡",
+   "url": "https://thealibrary.org/p/244a1224-3ee2-46da-96ee-430318a38c8d"
+  },
+  {
+   "name": "화과방 도넛팥빵",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/0da3bf55-1835-43ed-bc44-49c92b2bf76a"
+  },
+  {
+   "name": "후르츠 거셔스 트로피칼 펀치",
+   "category": "제품",
+   "disambig": "코스트코 코리아 음료·주류",
+   "url": "https://thealibrary.org/p/c68bbba4-a87d-46b2-92d4-24763302f63b"
+  },
+  {
+   "name": "APRIL AT HOME 워싱면 요 퀸",
+   "category": "제품",
+   "disambig": "코스트코 코리아 침구",
+   "url": "https://thealibrary.org/p/f7e7ccfb-54e8-4502-9fad-883aedd8709d"
+  },
+  {
+   "name": "IRIS 서랍형 수납함 12L 2개",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/de0da70d-4c8d-47a9-a33f-3546d97d612d"
+  },
+  {
+   "name": "알러텍트 알러지케어무봉제이불 퀸",
+   "category": "제품",
+   "disambig": "코스트코 코리아 침구",
+   "url": "https://thealibrary.org/p/115acf4a-5bce-48d5-8701-8add37ff4f9c"
+  },
+  {
+   "name": "창 암막 콤비 블라인드 125X240",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/6ceeb042-a195-4281-991e-deb97333cee8"
+  },
+  {
+   "name": "크리스마스 트리 LED 전구 포함 1.9M",
+   "category": "제품",
+   "disambig": "코스트코 코리아 홈데코",
+   "url": "https://thealibrary.org/p/fb39f509-0ec8-4e56-a9b3-532b816b62f1"
+  },
+  {
+   "name": "현대 모비스 멀티 하이브리드 와이퍼 550-650MM",
+   "category": "제품",
+   "disambig": "코스트코 코리아 생활잡화",
+   "url": "https://thealibrary.org/p/a1ce4f1a-7984-4343-8ce3-657fbc542db2"
+  },
+  {
+   "name": "호텔 그랜드 화이트 다운이불 퀸",
+   "category": "제품",
+   "disambig": "코스트코 코리아 침구",
+   "url": "https://thealibrary.org/p/658c551a-0f91-412d-93e8-d6d6eb4d8978"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-11-03T23:50:52+00:00"
+}

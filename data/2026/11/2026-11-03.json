@@ -1,0 +1,1479 @@
+{
+ "date": "2026-11-03",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 101,
+  "new_planets": 92,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "'KAMIGATA EXPO PARK FES 2026' 이틀간 12만 명",
+   "type": "콘서트",
+   "date": "2026-11-01",
+   "about": [
+    "なにわ男子"
+   ],
+   "url": "https://thealibrary.org/p/f494c18a-3a18-4765-99d9-0e59efe692d8"
+  },
+  {
+   "title": "'The Black Parade' 20년 만에 빌보드 200 첫 1위",
+   "type": "흥행 기록",
+   "date": "2026-11-01",
+   "about": [
+    "My Chemical Romance"
+   ],
+   "url": "https://thealibrary.org/p/825ab724-ef27-42a9-b082-2241829c76b3"
+  },
+  {
+   "title": "'삐그덕' 뮤직비디오 1천만 뷰",
+   "type": "흥행 기록",
+   "date": "2026-11-02",
+   "about": [
+    "크러쉬"
+   ],
+   "url": "https://thealibrary.org/p/ed15d52b-e55f-440c-b46e-a8ac6e51821e"
+  },
+  {
+   "title": "10월 기업심리지수 101.6, 장기평균 웃돎",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "제주특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/98ece86c-c65c-4efa-945c-b6514e3dd450"
+  },
+  {
+   "title": "11월 14일 첫 방송, KBS 3년 만의 대하드라마",
+   "type": "개봉·방영",
+   "date": "2026-11-02",
+   "about": [
+    "문무"
+   ],
+   "url": "https://thealibrary.org/p/d93ddc2b-d133-4407-af1f-98cba7d3cab2"
+  },
+  {
+   "title": "11월 18일 개봉, 2차 스틸 공개",
+   "type": "개봉·방영",
+   "date": "2026-11-18",
+   "about": [
+    "폭설"
+   ],
+   "url": "https://thealibrary.org/p/a5942738-56b1-4e8b-bcae-327c9d4f73cd"
+  },
+  {
+   "title": "11월 19일 위버스 공개, 6부작",
+   "type": "개봉·방영",
+   "date": "2026-11-02",
+   "about": [
+    "정답 없는 여행"
+   ],
+   "url": "https://thealibrary.org/p/23e65977-e689-45ed-b909-e9f60a031f7d"
+  },
+  {
+   "title": "11월 4일 개봉",
+   "type": "개봉·방영",
+   "date": "2026-11-04",
+   "about": [
+    "최종면접"
+   ],
+   "url": "https://thealibrary.org/p/5f863dbd-422b-46ee-98b5-06ee39830620"
+  },
+  {
+   "title": "11월 4일 디즈니+ 공개, 1~4회 스틸",
+   "type": "개봉·방영",
+   "date": "2026-11-04",
+   "about": [
+    "재혼 황후"
+   ],
+   "url": "https://thealibrary.org/p/36e85dc0-e286-444a-8b4e-d48fa6e50ffe"
+  },
+  {
+   "title": "12월 5일 첫 방송, 캐릭터 포스터 공개",
+   "type": "개봉·방영",
+   "date": "2026-12-05",
+   "about": [
+    "기프트"
+   ],
+   "url": "https://thealibrary.org/p/88ce2ec5-b042-4ddc-b9d3-e4ab40795225"
+  },
+  {
+   "title": "2026 경남 글로벌 대학 혁신 페스타",
+   "type": "행사",
+   "date": "2026-11-02",
+   "about": [
+    "창원시"
+   ],
+   "url": "https://thealibrary.org/p/b6cce420-01c2-49cc-b8aa-999732ea641f"
+  },
+  {
+   "title": "2026여수세계섬박람회 4일 폐막",
+   "type": "행사",
+   "date": "2026-11-04",
+   "about": [
+    "여수시"
+   ],
+   "url": "https://thealibrary.org/p/9f61af87-45a5-42d5-bf2c-42fb77978d9a"
+  },
+  {
+   "title": "2027년 2월 12일 개봉 확정, 예고편 공개",
+   "type": "개봉·방영",
+   "date": "2026-11-02",
+   "about": [
+    "Koe yo Hirogare"
+   ],
+   "url": "https://thealibrary.org/p/b738784a-b0ec-4edf-9829-88211d8d1823"
+  },
+  {
+   "title": "9번째 단독 콘서트 'ISLAND' 홍콩 앙코르",
+   "type": "콘서트",
+   "date": "2026-11-03",
+   "about": [
+    "루시"
+   ],
+   "url": "https://thealibrary.org/p/78e1c79c-ac36-43cd-815e-f624ea6a2ef4"
+  },
+  {
+   "title": "K팝 그룹 첫 시드니 아코르 스타디움 단독 공연",
+   "type": "투어",
+   "date": "2026-10-31",
+   "about": [
+    "빅뱅"
+   ],
+   "url": "https://thealibrary.org/p/8e77d255-32c8-4903-85e8-d3cecb7fb75f"
+  },
+  {
+   "title": "TOP7 굿바이 콘서트 '다시, 우리' 부산 공연",
+   "type": "콘서트",
+   "date": "2026-10-31",
+   "about": [
+    "미스터트롯3"
+   ],
+   "url": "https://thealibrary.org/p/4a432a22-4515-4c5a-bce2-74d7ea4cca4d"
+  },
+  {
+   "title": "「맨발 걷기, 속초」 행사",
+   "type": "행사",
+   "date": "2026-11-07",
+   "about": [
+    "속초시"
+   ],
+   "url": "https://thealibrary.org/p/c57cf9c1-a0fc-4b00-858f-57bdb7453df4"
+  },
+  {
+   "title": "「엔비디아 AI 데이 서울 2026」 9~10일 코엑스",
+   "type": "행사",
+   "date": "2026-11-09",
+   "about": [
+    "Nvidia"
+   ],
+   "url": "https://thealibrary.org/p/dbedc7dc-8587-413d-a03c-ac8ae620365d"
+  },
+  {
+   "title": "간동면 18홀 파크골프장 준공",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "화천군"
+   ],
+   "url": "https://thealibrary.org/p/8caf5ca4-1180-4615-949b-04745e631cc7"
+  },
+  {
+   "title": "강릉 AI 데이터센터 수사 여파로 기업 투자 접촉 중단",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "강원특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/e60adb36-645b-4e26-beb1-f41a9f8c2849"
+  },
+  {
+   "title": "강원도·IBK기업은행 지역경제 활성화 협약",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "강원특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/ffdbf0f1-903e-483c-b296-85f34a9a364a"
+  },
+  {
+   "title": "건설기계·화물차·캠핑카 불법 주차 집중 단속",
+   "type": "뉴스",
+   "date": "2026-11-16",
+   "about": [
+    "삼척시"
+   ],
+   "url": "https://thealibrary.org/p/3a9f92a5-81a9-491e-8bdb-150dee23ae5d"
+  },
+  {
+   "title": "경주 공연 무대 이탈 해명",
+   "type": "논란",
+   "date": "2026-11-02",
+   "about": [
+    "원이"
+   ],
+   "url": "https://thealibrary.org/p/ee1ae72f-1343-460c-a3c0-a9f6f69d6f9a"
+  },
+  {
+   "title": "고려인 동포 자녀 정착 지원 확대",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "김해시"
+   ],
+   "url": "https://thealibrary.org/p/c37b5703-f93c-45ab-8773-3146de6ce48a"
+  },
+  {
+   "title": "고속철도 열차 운행 개선 건의",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "목포시"
+   ],
+   "url": "https://thealibrary.org/p/63cddeaa-f309-4e01-ae92-31e4657398fa"
+  },
+  {
+   "title": "광안대교 퇴근길 통행료 면제 1시간 늘리는 조례 발의",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/12c8d2f7-af89-451b-8d64-2d8df444b5f6"
+  },
+  {
+   "title": "광주공장 노동자 사망, 생산 이틀째 중단",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "금호타이어"
+   ],
+   "url": "https://thealibrary.org/p/cb0ee370-c248-4d04-bf5b-f3f235a13c46"
+  },
+  {
+   "title": "국방부 직할 국방드론본부 창설",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "국방드론본부"
+   ],
+   "url": "https://thealibrary.org/p/0221b24d-4148-4431-919e-c1e633acae59"
+  },
+  {
+   "title": "김다현 발언 논란, 무대에서 다시 사과",
+   "type": "논란",
+   "date": "2026-10-31",
+   "about": [
+    "심수봉"
+   ],
+   "url": "https://thealibrary.org/p/bf1df0e4-728c-40cc-aa13-03caae2f7483"
+  },
+  {
+   "title": "넷플릭스가 세계 판권 사들여 2027년 가을 극장 개봉",
+   "type": "개봉·방영",
+   "date": "2026-11-02",
+   "about": [
+    "Jack of Spades"
+   ],
+   "url": "https://thealibrary.org/p/18a92207-44eb-44a1-8674-c3ce0de54c6d"
+  },
+  {
+   "title": "대전시립미술관 기증 작품 1점 행방 몰라 특별감사",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "대전광역시"
+   ],
+   "url": "https://thealibrary.org/p/d3d5a56a-b70f-4f3e-b077-e7383430a17b"
+  },
+  {
+   "title": "대통령 전용기 탑승자 168명 여권정보 노출",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/86aa0b99-a816-4e15-98c7-524e7125a043"
+  },
+  {
+   "title": "도시철도 3호선 출근길 16분 멈춤",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "대구광역시"
+   ],
+   "url": "https://thealibrary.org/p/743f9e90-2d99-412a-9333-e37fdcf6160e"
+  },
+  {
+   "title": "디지털 싱글 'SHOCK' 발매",
+   "type": "싱글",
+   "date": "2026-11-02",
+   "about": [
+    "트레저"
+   ],
+   "url": "https://thealibrary.org/p/40ba2373-6b1e-4be3-82c8-55ca945383ab"
+  },
+  {
+   "title": "리얼미터 대통령 지지율 36.9%",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/f7bbfe62-7bbd-48c3-ac93-58c758b04a16"
+  },
+  {
+   "title": "마라케시 국제영화제 개막작 선정",
+   "type": "행사",
+   "date": "2026-11-02",
+   "about": [
+    "The Debut"
+   ],
+   "url": "https://thealibrary.org/p/4d83fd11-964d-4030-a27b-9fa02d843984"
+  },
+  {
+   "title": "매디슨 스퀘어 가든 30회 레지던시 마무리",
+   "type": "콘서트",
+   "date": "2026-10-31",
+   "about": [
+    "Harry Styles"
+   ],
+   "url": "https://thealibrary.org/p/ca5d52a0-74a2-48d8-8b59-5d37fe871bbb"
+  },
+  {
+   "title": "문래동1가~신도림역 연결도로 개통",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "영등포구"
+   ],
+   "url": "https://thealibrary.org/p/ff6f63a9-7405-4cbd-86f2-6c695b311606"
+  },
+  {
+   "title": "미니 15집 'GOLDEN HOUR : Part.6' 11월 13일 발매",
+   "type": "미니앨범",
+   "date": "2026-11-13",
+   "about": [
+    "에이티즈"
+   ],
+   "url": "https://thealibrary.org/p/f247af03-b1f2-4724-9ab3-ea58bf2b8da8"
+  },
+  {
+   "title": "미니 1집 '나 그대를' 초동 12만 장",
+   "type": "흥행 기록",
+   "date": "2026-11-02",
+   "about": [
+    "손빈아"
+   ],
+   "url": "https://thealibrary.org/p/4324193d-901f-474f-8821-42cbbaebf9cd"
+  },
+  {
+   "title": "미니 8집 '루트 제로 : 더 콜링' 발매",
+   "type": "미니앨범",
+   "date": "2026-11-02",
+   "about": [
+    "싸이커스"
+   ],
+   "url": "https://thealibrary.org/p/1a0878d5-3c92-421b-b31c-76ca89167661"
+  },
+  {
+   "title": "민간공원 특례사업 5곳 모두 완공 못 해",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/d4b13ae1-323a-4f4e-97e4-605028986bd1"
+  },
+  {
+   "title": "바이낸스 해킹에 가상자산거래소 긴급 소집",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "금융위원회"
+   ],
+   "url": "https://thealibrary.org/p/3536784d-8910-4e29-9f46-75d91770d1b3"
+  },
+  {
+   "title": "박해진 합류, 장나라와 맞수",
+   "type": "출연 확정",
+   "date": "2026-11-02",
+   "about": [
+    "굿파트너 2"
+   ],
+   "url": "https://thealibrary.org/p/26cab28c-d51d-40f1-b46f-80e0466f1adf"
+  },
+  {
+   "title": "방학 끝나자 고교생 봉쇄 시위 재개",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/fbddda87-80fa-4e5b-ae82-dda5a3193b69"
+  },
+  {
+   "title": "부산지점 개소, 두바이 직항 추진",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "에미레이트 항공"
+   ],
+   "url": "https://thealibrary.org/p/6b583595-1283-43ac-a8f7-3b68bdaca930"
+  },
+  {
+   "title": "부산항만공사, 부산항 분산에너지 특화지역 지정 추진",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/15004d3b-5abb-4fc9-b7bc-f77cc0e2e77d"
+  },
+  {
+   "title": "사내 시스템 외부 침입, 개인정보 유출",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "하이브"
+   ],
+   "url": "https://thealibrary.org/p/5b52e440-f263-4812-b455-627e9f5fb702"
+  },
+  {
+   "title": "사등 변전소, 호남 반도체 변압기 전용 검토에 2년 지연 우려",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "거제시"
+   ],
+   "url": "https://thealibrary.org/p/bfbc5cea-5b71-4dbe-ac39-69d309c5dbdc"
+  },
+  {
+   "title": "사토 고이치·다카하시 잇세이·기무라 후미노·스즈키 안 출연",
+   "type": "출연 확정",
+   "date": "2026-11-02",
+   "about": [
+    "Sonzai no Subete o"
+   ],
+   "url": "https://thealibrary.org/p/ec8bbe62-f2a8-40b3-bb02-d5c8dca996c9"
+  },
+  {
+   "title": "산은인프라자산운용 전주사무소 개소",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "전주시"
+   ],
+   "url": "https://thealibrary.org/p/07a046f0-1840-4816-ac9b-172cbb59be06"
+  },
+  {
+   "title": "상어 「부캉이」 엿새째 안 보여",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "동구"
+   ],
+   "url": "https://thealibrary.org/p/e018ed52-8a44-40bc-9328-d2d9f3de8131"
+  },
+  {
+   "title": "성범죄 재판 최종 변론, 변호인 「채널4 다큐가 고소인을 오염」",
+   "type": "논란",
+   "date": "2026-11-02",
+   "about": [
+    "Russell Brand"
+   ],
+   "url": "https://thealibrary.org/p/2a8c802b-6592-4080-9cfe-a936ce8e361c"
+  },
+  {
+   "title": "세계해양포럼 개막, 북극항로·AI 주제",
+   "type": "행사",
+   "date": "2026-11-03",
+   "about": [
+    "동구"
+   ],
+   "url": "https://thealibrary.org/p/c2b597a7-0fcd-4798-8ed9-dfa6dec9ab45"
+  },
+  {
+   "title": "손석구·박보영 주연, 10월 31일 촬영 시작",
+   "type": "출연 확정",
+   "date": "2026-10-31",
+   "about": [
+    "너와 함께라면"
+   ],
+   "url": "https://thealibrary.org/p/f5907ddc-b3dc-4b96-a177-2a53a7b04b6c"
+  },
+  {
+   "title": "스포츠콤플렉스 입지 용역 내년 추진",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "청주시"
+   ],
+   "url": "https://thealibrary.org/p/3455a985-4343-45bd-aac6-d6d91e21552b"
+  },
+  {
+   "title": "시즌 2 무료 다시보기 1억 회 돌파",
+   "type": "흥행 기록",
+   "date": "2026-11-02",
+   "about": [
+    "VIVANT"
+   ],
+   "url": "https://thealibrary.org/p/06a1d680-fb29-402d-ae3c-fbe31431364b"
+  },
+  {
+   "title": "시즌 20으로 종영 확정, 배우들 작별 인사",
+   "type": "시즌 종영",
+   "date": "2026-11-01",
+   "about": [
+    "Criminal Minds: Evolution"
+   ],
+   "url": "https://thealibrary.org/p/659bcd09-0099-48d2-8093-6db648f0409b"
+  },
+  {
+   "title": "시즌3 11월 11일 첫 방송",
+   "type": "시즌 공개",
+   "date": "2026-11-11",
+   "about": [
+    "내 새끼의 연애"
+   ],
+   "url": "https://thealibrary.org/p/c2eeebe5-0210-41a4-ab23-29759bf6f145"
+  },
+  {
+   "title": "신계룡~신천안 송전선로 노선 확정에 백지화 요구",
+   "type": "논란",
+   "date": "2026-11-02",
+   "about": [
+    "한국전력공사"
+   ],
+   "url": "https://thealibrary.org/p/ed778eea-fff2-42b8-8461-449bf0c8dc6e"
+  },
+  {
+   "title": "악성 게시물 법적 대응, 군 복무 조롱 무관용",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "세븐틴"
+   ],
+   "url": "https://thealibrary.org/p/e4c1f962-f770-497d-ae72-9d8a044f55e9"
+  },
+  {
+   "title": "악플러 항소심도 징역 8개월, 법정 구속",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "신세경"
+   ],
+   "url": "https://thealibrary.org/p/60414c04-8cb7-4db8-b16e-8f2695f097ba"
+  },
+  {
+   "title": "여·야·정 협치위원회 출범",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "경기도"
+   ],
+   "url": "https://thealibrary.org/p/0f965f8c-7b27-48ac-9f3d-4f9e1467ff8d"
+  },
+  {
+   "title": "영동고속도로 양지IC 부근 4중 추돌, 6명 다침",
+   "type": "뉴스",
+   "date": "2026-11-01",
+   "about": [
+    "용인시"
+   ],
+   "url": "https://thealibrary.org/p/b78b299b-82d9-4a56-ab4d-f2ab2c4c7a43"
+  },
+  {
+   "title": "오세훈 시장 「도심 마라톤 코스·일정 원점 협의」",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "서울특별시"
+   ],
+   "url": "https://thealibrary.org/p/43f40fea-cac6-4d8f-8b44-a7bc3c2ab6d6"
+  },
+  {
+   "title": "온산제련소 2공장 화재 4시간 30분 만에 꺼짐",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "고려아연"
+   ],
+   "url": "https://thealibrary.org/p/e1727f86-e29a-4617-a21d-7dba4416bc62"
+  },
+  {
+   "title": "올해 출생아 5년 만에 6천 명 넘을 듯",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "울산광역시"
+   ],
+   "url": "https://thealibrary.org/p/27151651-1170-4591-9954-43ef84e62e1c"
+  },
+  {
+   "title": "외국인 주민 4만 6천 명, 인구의 4.2%",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "울산광역시"
+   ],
+   "url": "https://thealibrary.org/p/98344a4a-4902-41b0-b83d-ba2f6dfec55d"
+  },
+  {
+   "title": "울산 제네시스 생산라인 멈춤",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "현대자동차"
+   ],
+   "url": "https://thealibrary.org/p/6b43022a-2fe0-4383-b5e8-ddcff1ed0607"
+  },
+  {
+   "title": "월드투어 '아리랑' 남미 14회 전석 매진",
+   "type": "투어",
+   "date": "2026-10-31",
+   "about": [
+    "방탄소년단"
+   ],
+   "url": "https://thealibrary.org/p/87ea1c9d-d64c-4fa1-a9b7-3d0bfb8a47ea"
+  },
+  {
+   "title": "월악산국립공원 가을 성수기 안전 집중 관리",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "제천시"
+   ],
+   "url": "https://thealibrary.org/p/f351c9c8-b229-4b69-b775-76399b9e1f7c"
+  },
+  {
+   "title": "유니세프에 1억 원 기부",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "플레이브"
+   ],
+   "url": "https://thealibrary.org/p/35603139-3ea7-4ef0-91b3-a0ae258dd85b"
+  },
+  {
+   "title": "유아 「레벨테스트」 금지 조례 공포",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "전북특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/c9f9ee98-ab9c-43ed-b67b-1ffbe67c1222"
+  },
+  {
+   "title": "이재명 대통령 시정연설 「모두의 성장」 대전환",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/2e070176-25e9-4e74-8c5e-fa9bf6fa0a5f"
+  },
+  {
+   "title": "자체 캐릭터 관리 조례 입법예고",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "진천군"
+   ],
+   "url": "https://thealibrary.org/p/6ae6a41b-c591-4212-8eac-01878fca47a2"
+  },
+  {
+   "title": "재개발·재건축 기준 완화, 주거정비지수 폐지",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "울산광역시"
+   ],
+   "url": "https://thealibrary.org/p/31600bfa-09e8-4bec-9c2d-ae52b2d97652"
+  },
+  {
+   "title": "저소득 어르신 임플란트 지원 치과 8곳으로",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "태백시"
+   ],
+   "url": "https://thealibrary.org/p/d572d3da-8652-4f9f-9371-492657b7e3f5"
+  },
+  {
+   "title": "전 세계 흥행 4억 달러, 시리즈 최고",
+   "type": "흥행 기록",
+   "date": "2026-11-01",
+   "about": [
+    "Resident Evil"
+   ],
+   "url": "https://thealibrary.org/p/3ded385f-f333-411c-9caf-d38d0af4a20d"
+  },
+  {
+   "title": "전방부대 20대 하사 숨진 채 발견",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "철원군"
+   ],
+   "url": "https://thealibrary.org/p/c13a6e58-efc4-46d4-9bd1-33e518609dd0"
+  },
+  {
+   "title": "제2공항 갈등조정협의회 13명 구성 마쳐",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "제주특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/de640278-6347-47e3-8a31-2e1a83f8af28"
+  },
+  {
+   "title": "제97주년 학생독립운동 기념식",
+   "type": "행사",
+   "date": "2026-11-03",
+   "about": [
+    "북구"
+   ],
+   "url": "https://thealibrary.org/p/197562c1-4c1c-4847-b85f-195280d8838a"
+  },
+  {
+   "title": "조원태 회장, 한진칼 지분 370억 원어치 추가 매입",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "한진그룹"
+   ],
+   "url": "https://thealibrary.org/p/c89f8747-9b77-4520-b368-58581f3c1a70"
+  },
+  {
+   "title": "주식 결제주기 T+1, 2028년으로 미뤄짐",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/223b3166-16f3-40db-b0ad-d150c2f6ef22"
+  },
+  {
+   "title": "주제가는 요네즈 겐시 신곡 「こんにちはごきげんよう！」",
+   "type": "OST",
+   "date": "2026-11-02",
+   "about": [
+    "The Tiger and Her Wings: The Movie"
+   ],
+   "url": "https://thealibrary.org/p/2aae8816-b77e-425d-80ca-f2adde0029c1"
+  },
+  {
+   "title": "중간선거 D-1, 사전투표 5300만 명 넘어",
+   "type": "선거",
+   "date": "2026-11-02",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/181f53f9-69f6-446d-85b6-9ff43bc65ec2"
+  },
+  {
+   "title": "중증장애인 거주시설 재난 대응 협약",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "남원시"
+   ],
+   "url": "https://thealibrary.org/p/2fa359c9-5607-42dd-b957-0ac58bb11744"
+  },
+  {
+   "title": "지예은 축가 논란에 「약속한 적 없다」",
+   "type": "논란",
+   "date": "2026-10-30",
+   "about": [
+    "로이킴"
+   ],
+   "url": "https://thealibrary.org/p/63e07ce9-7325-406d-8a20-3faa0a8a431e"
+  },
+  {
+   "title": "첫 미니앨범 'Lovesick'으로 솔로 데뷔",
+   "type": "미니앨범",
+   "date": "2026-11-09",
+   "about": [
+    "채령"
+   ],
+   "url": "https://thealibrary.org/p/e02fb647-e24d-4005-8fb3-f4585d6b6213"
+  },
+  {
+   "title": "첫 일본 솔로 공연 'Lost&Found'",
+   "type": "콘서트",
+   "date": "2026-11-01",
+   "about": [
+    "효정"
+   ],
+   "url": "https://thealibrary.org/p/c6a5c935-17c4-41a4-b7ff-3f6d665c83b0"
+  },
+  {
+   "title": "첫 주말 누적 7만 명, 흥행 3위",
+   "type": "흥행 기록",
+   "date": "2026-11-01",
+   "about": [
+    "수능, 출제의 비밀"
+   ],
+   "url": "https://thealibrary.org/p/d2345207-5bac-4bfa-9823-3d0e461028b4"
+  },
+  {
+   "title": "최종회 시청률 2.4%",
+   "type": "회차",
+   "date": "2026-11-01",
+   "about": [
+    "너 말고 다른 연애"
+   ],
+   "url": "https://thealibrary.org/p/19148bfe-2687-4464-a8db-58a32594ccea"
+  },
+  {
+   "title": "출금 재개 반나절 만에 36억 달러 순유출",
+   "type": "뉴스",
+   "date": "2026-11-01",
+   "about": [
+    "Binance"
+   ],
+   "url": "https://thealibrary.org/p/e476ff63-18ea-4d44-9cd9-9dc1680a889d"
+  },
+  {
+   "title": "출시 72시간 만에 400만 장 판매",
+   "type": "흥행 기록",
+   "date": "2026-11-02",
+   "about": [
+    "Phantom Blade Zero"
+   ],
+   "url": "https://thealibrary.org/p/9e73fafc-035d-4bc5-9eb6-d7c6140bd186"
+  },
+  {
+   "title": "캐릭터 「부기」 2년 연속 대한민국 캐릭터 어워즈 대상",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/d9ba34d0-f883-4e7e-88a4-0340a5c64614"
+  },
+  {
+   "title": "크레이토스 역 데이브 바티스타, 근육 20파운드 늘려",
+   "type": "뉴스",
+   "date": "2026-11-01",
+   "about": [
+    "God of War"
+   ],
+   "url": "https://thealibrary.org/p/fafbac76-f46b-4636-aafc-d0dc6b1aa800"
+  },
+  {
+   "title": "태권도, 북한 단독 유네스코 등재 유력",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/937003a4-a5b7-40ab-962c-dc7f00fccb83"
+  },
+  {
+   "title": "테일러 스위프트 엔딩곡, 할리우드 뮤직 인 미디어 어워즈 후보",
+   "type": "수상",
+   "date": "2026-11-02",
+   "about": [
+    "Toy Story 5"
+   ],
+   "url": "https://thealibrary.org/p/dbc3911a-92e0-46fb-bb5b-22957c01187c"
+  },
+  {
+   "title": "플로리다 주택가 도로에 제트기 추락, 9명 전원 사망",
+   "type": "뉴스",
+   "date": "2026-11-01",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/42a4e5c8-f8fc-4505-8183-5e3ca0cc1324"
+  },
+  {
+   "title": "해군 1함대 군항 공개",
+   "type": "행사",
+   "date": "2026-11-07",
+   "about": [
+    "동해시"
+   ],
+   "url": "https://thealibrary.org/p/575fb33f-c266-43ac-aba8-997bf8ed0fd7"
+  },
+  {
+   "title": "행안부, 인제 지방우대지수 재산정 검토",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "인제군"
+   ],
+   "url": "https://thealibrary.org/p/0a4cdb28-9368-4672-9b14-8b89e2bd0943"
+  },
+  {
+   "title": "후평산단 복합문화공간 「공간 후」 개관",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "춘천시"
+   ],
+   "url": "https://thealibrary.org/p/cf48f90c-6c9f-49f8-b01b-c5363eeb6e3e"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "A. J. Cook",
+   "category": "인물",
+   "disambig": "캐나다의 배우",
+   "url": "https://thealibrary.org/p/e921afac-3e5f-4c1b-af48-a9700b8ba922"
+  },
+  {
+   "name": "Ae! group",
+   "category": "단체",
+   "disambig": "일본의 아이돌 그룹",
+   "url": "https://thealibrary.org/p/f451143d-62d7-45ff-b1b8-1920079f1901"
+  },
+  {
+   "name": "Anne Suzuki",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/063d5ae3-4eb3-40fe-a248-de993f718a66"
+  },
+  {
+   "name": "Austin Abrams",
+   "category": "인물",
+   "disambig": "미국의 배우",
+   "url": "https://thealibrary.org/p/52863376-9a69-4ef0-91d7-606126dd78d5"
+  },
+  {
+   "name": "Criminal Minds: Evolution",
+   "category": "작품",
+   "disambig": "파라마운트+ 범죄 수사 드라마 시리즈",
+   "url": "https://thealibrary.org/p/3aecfbad-7739-4619-ad6f-636bbf409a57"
+  },
+  {
+   "name": "Damian Lewis",
+   "category": "인물",
+   "disambig": "영국의 배우",
+   "url": "https://thealibrary.org/p/daa66eec-4403-4d84-849c-051e29ff07e2"
+  },
+  {
+   "name": "Dave Bautista",
+   "category": "인물",
+   "disambig": "미국의 배우, 전 프로레슬러",
+   "url": "https://thealibrary.org/p/442d3c2c-c6f5-4fd3-ab30-0f7eb90047de"
+  },
+  {
+   "name": "Fumino Kimura",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/ae53f364-74e5-4fab-a08c-934ef945cb36"
+  },
+  {
+   "name": "Genki Iwahashi",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/c1b3680d-9879-454e-ae8d-e141bbbe3050"
+  },
+  {
+   "name": "God of War",
+   "category": "작품",
+   "disambig": "프라임 비디오 실사 드라마 시리즈",
+   "url": "https://thealibrary.org/p/6886a3f4-1eb3-4538-99ba-35b0d73d7a05"
+  },
+  {
+   "name": "Harry Styles",
+   "category": "인물",
+   "disambig": "영국의 가수",
+   "url": "https://thealibrary.org/p/fc92cef3-022f-4ef8-b503-378db309301f"
+  },
+  {
+   "name": "Hidetoshi Nishijima",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/c3e5da96-b68c-4a3b-b89a-2d52d931d580"
+  },
+  {
+   "name": "Issey Takahashi",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/410045d4-f240-45ac-9795-a618ed1fbc7e"
+  },
+  {
+   "name": "Jack of Spades",
+   "category": "작품",
+   "disambig": "조엘 코엔 감독의 2027년 영화",
+   "url": "https://thealibrary.org/p/8f51beb0-8e19-441f-be89-9748607f34c0"
+  },
+  {
+   "name": "Jesse Eisenberg",
+   "category": "인물",
+   "disambig": "미국의 배우, 영화감독",
+   "url": "https://thealibrary.org/p/02bb2d2d-c07d-4d42-94ca-a371885180ac"
+  },
+  {
+   "name": "Joel Coen",
+   "category": "인물",
+   "disambig": "미국의 영화감독",
+   "url": "https://thealibrary.org/p/681f6829-afea-4a8c-b397-6d1e76a25b73"
+  },
+  {
+   "name": "Josh O'Connor",
+   "category": "인물",
+   "disambig": "영국의 배우",
+   "url": "https://thealibrary.org/p/ccbf5205-9f69-4a4c-85f8-8fc8d230b39f"
+  },
+  {
+   "name": "Julianne Moore",
+   "category": "인물",
+   "disambig": "미국의 배우",
+   "url": "https://thealibrary.org/p/fae67a68-08df-4db4-881b-88dfc2008e45"
+  },
+  {
+   "name": "KQ엔터테인먼트",
+   "category": "단체",
+   "disambig": "대한민국의 연예 기획사",
+   "url": "https://thealibrary.org/p/cc3a60f0-f108-4969-a903-21b2f1e43bc6"
+  },
+  {
+   "name": "Kirsten Vangsness",
+   "category": "인물",
+   "disambig": "미국의 배우",
+   "url": "https://thealibrary.org/p/3cf922b9-2c37-4b37-b9f1-5d098dbed822"
+  },
+  {
+   "name": "Koe yo Hirogare",
+   "category": "작품",
+   "disambig": "2027년 일본 영화",
+   "url": "https://thealibrary.org/p/c9a7378d-d149-4caf-82d9-688d6ba20691"
+  },
+  {
+   "name": "Koichi Sato",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/3619d830-f234-4269-9ddf-a1cfbd0376f0"
+  },
+  {
+   "name": "Lesley Manville",
+   "category": "인물",
+   "disambig": "영국의 배우",
+   "url": "https://thealibrary.org/p/fb7591da-5522-4563-a9a9-b77089fc5944"
+  },
+  {
+   "name": "Moga Mogami",
+   "category": "인물",
+   "disambig": "일본의 가수, 배우",
+   "url": "https://thealibrary.org/p/35b0fefe-982a-4195-bd2b-cea15acff302"
+  },
+  {
+   "name": "My Chemical Romance",
+   "category": "단체",
+   "disambig": "미국의 록 밴드",
+   "url": "https://thealibrary.org/p/168d3584-ca90-42aa-aab1-b445e15a91aa"
+  },
+  {
+   "name": "Paget Brewster",
+   "category": "인물",
+   "disambig": "미국의 배우",
+   "url": "https://thealibrary.org/p/d06b95a9-79bb-4ccd-a4e6-dc53daa70cc2"
+  },
+  {
+   "name": "Patsy Ferran",
+   "category": "인물",
+   "disambig": "스페인 출신 영국 배우",
+   "url": "https://thealibrary.org/p/076efdbd-75ac-48ac-98e5-72d445713224"
+  },
+  {
+   "name": "Phantom Blade Zero",
+   "category": "게임",
+   "disambig": "2026년 중국 S-Game의 액션 게임",
+   "url": "https://thealibrary.org/p/d7e05b85-1eca-45c1-baaa-b9017c182646"
+  },
+  {
+   "name": "Resident Evil",
+   "category": "작품",
+   "disambig": "2026년 잭 크레거 감독 영화",
+   "url": "https://thealibrary.org/p/8a673776-b156-449c-b844-c726fc469d66"
+  },
+  {
+   "name": "Russell Brand",
+   "category": "인물",
+   "disambig": "영국의 코미디언, 배우",
+   "url": "https://thealibrary.org/p/45af813f-d5db-48d1-b77d-2c34636037f4"
+  },
+  {
+   "name": "S-Game",
+   "category": "단체",
+   "disambig": "중국의 게임 개발사",
+   "url": "https://thealibrary.org/p/d0638481-0762-4129-9a1d-748d17082fbd"
+  },
+  {
+   "name": "Sairi Ito",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/db899336-e62f-4aca-ab90-40104e3f66a3"
+  },
+  {
+   "name": "Satoru Soma",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/e45611bb-109d-4f16-b8a5-df7dbbc06ba1"
+  },
+  {
+   "name": "Sonzai no Subete o",
+   "category": "작품",
+   "disambig": "제제 다카히사 감독의 일본 영화",
+   "url": "https://thealibrary.org/p/a4092377-bea4-4bb3-9f71-c04d974005c2"
+  },
+  {
+   "name": "Super Eight",
+   "category": "단체",
+   "disambig": "일본의 아이돌 그룹",
+   "url": "https://thealibrary.org/p/59a73877-c578-4cb1-a82e-fe60a0496023"
+  },
+  {
+   "name": "Takahisa Zeze",
+   "category": "인물",
+   "disambig": "일본의 영화감독",
+   "url": "https://thealibrary.org/p/9d050e2f-f088-4e8d-8386-a3030865f85f"
+  },
+  {
+   "name": "The Debut",
+   "category": "작품",
+   "disambig": "제시 아이젠버그 감독 영화",
+   "url": "https://thealibrary.org/p/cea3d833-daaa-42ab-9413-6007747b5a4d"
+  },
+  {
+   "name": "The Tiger and Her Wings: The Movie",
+   "category": "작품",
+   "disambig": "2027년 일본 영화(아침 드라마 '호랑이에게 날개' 극장판)",
+   "url": "https://thealibrary.org/p/445c08dc-5c51-413e-aefd-cca63e1f3fc4"
+  },
+  {
+   "name": "Toy Story 5",
+   "category": "작품",
+   "disambig": "2026년 앤드루 스탠턴 감독 애니메이션 영화",
+   "url": "https://thealibrary.org/p/abdd7577-21ca-4a2f-b2ba-c2e7e98a686f"
+  },
+  {
+   "name": "Zach Cregger",
+   "category": "인물",
+   "disambig": "미국의 영화감독, 배우",
+   "url": "https://thealibrary.org/p/8639fde5-6c43-477a-a3f3-d6e6d36922c0"
+  },
+  {
+   "name": "강형철",
+   "category": "인물",
+   "disambig": "대한민국의 영화감독",
+   "url": "https://thealibrary.org/p/8b6d7101-a750-4bde-a08e-487790976574"
+  },
+  {
+   "name": "고려아연",
+   "category": "단체",
+   "disambig": "대한민국의 비철금속 제련 기업",
+   "url": "https://thealibrary.org/p/e48ad054-d382-42d2-bbe5-81361f446b64"
+  },
+  {
+   "name": "국방드론본부",
+   "category": "단체",
+   "disambig": "대한민국 국방부 직할 드론 부대",
+   "url": "https://thealibrary.org/p/a164b516-9e60-449c-982f-987f75719aa0"
+  },
+  {
+   "name": "금융위원회",
+   "category": "단체",
+   "disambig": "대한민국의 금융 정책 기관",
+   "url": "https://thealibrary.org/p/25b4b535-b461-49ec-a97a-86a911508b6c"
+  },
+  {
+   "name": "금호타이어",
+   "category": "단체",
+   "disambig": "대한민국의 타이어 제조 기업",
+   "url": "https://thealibrary.org/p/356525e0-5e5a-4aed-845f-35941e7a292f"
+  },
+  {
+   "name": "김강우",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/f9f38db6-6c1e-4edb-b5a7-4b46f21b40be"
+  },
+  {
+   "name": "김다현",
+   "category": "인물",
+   "disambig": "대한민국의 트로트 가수(2009년생)",
+   "url": "https://thealibrary.org/p/f80878b0-1b07-40ee-aa93-59ad2133f13e"
+  },
+  {
+   "name": "김용빈",
+   "category": "인물",
+   "disambig": "대한민국의 트로트 가수",
+   "url": "https://thealibrary.org/p/ddc038e8-bf88-4176-9c6b-5e9c92e83e47"
+  },
+  {
+   "name": "김우빈",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/6524f600-86c5-4f58-83c5-e93ea3d3160c"
+  },
+  {
+   "name": "김윤석",
+   "category": "인물",
+   "disambig": "대한민국의 배우, 영화감독",
+   "url": "https://thealibrary.org/p/dbc2b10a-2832-4806-bcd8-6235b08f9c51"
+  },
+  {
+   "name": "김종국",
+   "category": "인물",
+   "disambig": "대한민국의 가수(터보)",
+   "url": "https://thealibrary.org/p/3bee9129-850a-47a1-9ae7-4acd11a97c7e"
+  },
+  {
+   "name": "김혜윤",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/5f6d4c88-231e-423c-90b9-90da965698fd"
+  },
+  {
+   "name": "내 새끼의 연애",
+   "category": "작품",
+   "disambig": "tvN STORY·E채널 연애 예능",
+   "url": "https://thealibrary.org/p/e20ac158-248b-484f-905e-c9a3e34371af"
+  },
+  {
+   "name": "너와 함께라면",
+   "category": "작품",
+   "disambig": "강형철 감독의 로맨틱 코미디 영화",
+   "url": "https://thealibrary.org/p/c783fa77-d7be-48eb-886a-b4b01c808025"
+  },
+  {
+   "name": "루시",
+   "category": "단체",
+   "disambig": "대한민국의 4인조 밴드",
+   "url": "https://thealibrary.org/p/ae830dce-8f99-4593-ab17-f02372455969"
+  },
+  {
+   "name": "미스터트롯3",
+   "category": "작품",
+   "disambig": "TV조선 트로트 경연 예능",
+   "url": "https://thealibrary.org/p/3100941a-3432-447e-98b3-471021749ce7"
+  },
+  {
+   "name": "민재",
+   "category": "인물",
+   "disambig": "대한민국의 가수(싸이커스 리더)",
+   "url": "https://thealibrary.org/p/c3bb8d94-d866-4da7-8031-caab8a9e524b"
+  },
+  {
+   "name": "박보영",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/1a0401dc-ab73-4bd8-afec-518fc51f86dc"
+  },
+  {
+   "name": "박해진",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/a69bf4d9-22e3-4130-bfee-dd562963ab67"
+  },
+  {
+   "name": "빅뱅",
+   "category": "단체",
+   "disambig": "대한민국의 보이 그룹",
+   "url": "https://thealibrary.org/p/960784fe-1a1d-4a78-95e2-8fca2689b4b7"
+  },
+  {
+   "name": "손빈아",
+   "category": "인물",
+   "disambig": "대한민국의 트로트 가수",
+   "url": "https://thealibrary.org/p/c522a7d0-423f-4efa-823c-9dd0d62d0045"
+  },
+  {
+   "name": "수능, 출제의 비밀",
+   "category": "작품",
+   "disambig": "2026년 이용재 감독의 코미디 영화",
+   "url": "https://thealibrary.org/p/1c6be857-1ff3-43a6-9e99-329da0022dc8"
+  },
+  {
+   "name": "심수봉",
+   "category": "인물",
+   "disambig": "대한민국의 가수",
+   "url": "https://thealibrary.org/p/964988bf-caba-4498-8504-d3faf49c1ba7"
+  },
+  {
+   "name": "싸이커스",
+   "category": "단체",
+   "disambig": "대한민국의 보이 그룹(KQ엔터테인먼트)",
+   "url": "https://thealibrary.org/p/40b4d6ab-f27b-4a0d-81d0-2b702308d60a"
+  },
+  {
+   "name": "에미레이트 항공",
+   "category": "단체",
+   "disambig": "아랍에미리트의 국적 항공사",
+   "url": "https://thealibrary.org/p/31f5f1c6-d9e5-4abe-8fd6-e8c7f71d7e8a"
+  },
+  {
+   "name": "이선빈",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/3a2b62ff-2ca4-4be6-941c-52ddb232ebb0"
+  },
+  {
+   "name": "이세영",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/ff9b4a69-154a-4ed3-96bc-b0775518dec5"
+  },
+  {
+   "name": "이종석",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/0de747f5-64c0-4b87-8123-b8d5322cce84"
+  },
+  {
+   "name": "이현욱",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/ae650ff5-b801-4777-bf00-347d33aa6e1d"
+  },
+  {
+   "name": "장나라",
+   "category": "인물",
+   "disambig": "대한민국의 배우, 가수",
+   "url": "https://thealibrary.org/p/b031c34e-00bf-4511-bafa-24b3d9c89870"
+  },
+  {
+   "name": "장혁",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/80d723b0-8fc5-4959-831c-650b5a89f648"
+  },
+  {
+   "name": "재혼 황후",
+   "category": "작품",
+   "disambig": "2026년 디즈니+ 드라마",
+   "url": "https://thealibrary.org/p/b0fb338b-d83a-42af-b3f6-8b5c8935d181"
+  },
+  {
+   "name": "정답 없는 여행",
+   "category": "작품",
+   "disambig": "세븐틴 정한·도겸의 위버스 여행 예능",
+   "url": "https://thealibrary.org/p/7477351e-d7a7-4691-8c2b-907cb612a01e"
+  },
+  {
+   "name": "조이현",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/7b078bdf-85f4-4794-a010-2a40b4f18b0e"
+  },
+  {
+   "name": "주지훈",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/9ef7e36e-2d16-4e81-83f2-1f88164ed942"
+  },
+  {
+   "name": "지예은",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/ff34855d-e964-4b1f-ab22-d5956a75a4e6"
+  },
+  {
+   "name": "최종면접",
+   "category": "작품",
+   "disambig": "2026년 김정훈 감독의 영화",
+   "url": "https://thealibrary.org/p/79ab26e6-9cd2-4936-a453-b9969ce31319"
+  },
+  {
+   "name": "폭설",
+   "category": "작품",
+   "disambig": "2026년 홍의정·박선우 감독의 미스터리 영화",
+   "url": "https://thealibrary.org/p/9b46c211-b740-46b0-b4f8-26b5957c58bb"
+  },
+  {
+   "name": "플레이브",
+   "category": "단체",
+   "disambig": "대한민국의 버추얼 보이 그룹",
+   "url": "https://thealibrary.org/p/dffe01fb-4b7a-479e-815a-f3cbe33e03e5"
+  },
+  {
+   "name": "한국거래소",
+   "category": "단체",
+   "disambig": "대한민국의 증권·파생상품 거래소",
+   "url": "https://thealibrary.org/p/6580fc70-ffcf-4a90-900a-fe09ccf32080"
+  },
+  {
+   "name": "Sam Altman",
+   "category": "인물",
+   "disambig": "OpenAI 최고경영자",
+   "url": "https://thealibrary.org/p/e0227e5f-193d-4de3-91de-e1d8b21fad5c"
+  },
+  {
+   "name": "김영민",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/46e21e3c-54b3-4f43-893e-22f2e86ab5a9"
+  },
+  {
+   "name": "남승민",
+   "category": "인물",
+   "disambig": "대한민국의 트로트 가수",
+   "url": "https://thealibrary.org/p/56d99c0d-75b4-4755-a931-197446a6d944"
+  },
+  {
+   "name": "노윤서",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/b86eae04-9c83-4ef7-8d91-c3faa976c367"
+  },
+  {
+   "name": "박수영",
+   "category": "인물",
+   "disambig": "1970년생 대한민국의 배우",
+   "url": "https://thealibrary.org/p/cf360bd5-3ba1-4c39-ba20-add81f231c65"
+  },
+  {
+   "name": "서은수",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/37cdb534-30c4-4583-9896-84df5ecc2a65"
+  },
+  {
+   "name": "전석호",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/2d41728a-67c6-417d-a775-4cc54f9a6139"
+  },
+  {
+   "name": "천록담",
+   "category": "인물",
+   "disambig": "대한민국의 트로트 가수",
+   "url": "https://thealibrary.org/p/8f9e4e91-6a43-4b2c-af26-2cade49f4a01"
+  },
+  {
+   "name": "최재명",
+   "category": "인물",
+   "disambig": "대한민국의 트로트 가수",
+   "url": "https://thealibrary.org/p/169ce6fa-485e-4624-87b4-c8547d9ba2bc"
+  },
+  {
+   "name": "추혁진",
+   "category": "인물",
+   "disambig": "대한민국의 트로트 가수",
+   "url": "https://thealibrary.org/p/5bd7abdd-57a3-41af-971c-8f31dc2b455e"
+  },
+  {
+   "name": "춘길",
+   "category": "인물",
+   "disambig": "대한민국의 트로트 가수",
+   "url": "https://thealibrary.org/p/e9d720ed-6d1a-43c6-9fe5-5a7366a36fa5"
+  },
+  {
+   "name": "쿠라콘 시오콘부염장다시마",
+   "category": "제품",
+   "disambig": "코스트코 코리아 가공식품·간식",
+   "url": "https://thealibrary.org/p/4503e9f9-67b8-4a77-ad0a-0b325176c36a"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-11-03T23:50:40+00:00"
+}

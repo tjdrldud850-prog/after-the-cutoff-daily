@@ -1,0 +1,4284 @@
+{
+ "date": "2026-11-21",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 356,
+  "new_planets": 177,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "10년 만에 국내 감염 추정 콜레라 환자 확인",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/df609b12-08ed-4364-b088-44173215058b"
+  },
+  {
+   "title": "10월 생산자물가 0.1% 하락, 석 달 만에 내림",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/073327c3-323e-4756-8f68-acde6e419ba3"
+  },
+  {
+   "title": "13회 스틸, 관저 폭발 뒤 기송관실 대치",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "100일의 거짓말"
+   ],
+   "url": "https://thealibrary.org/p/47ac2e82-922f-40c3-be9b-54c540f4efa1"
+  },
+  {
+   "title": "2026 MAMA 「올해의 가수」 대상 등 3관왕",
+   "type": "수상",
+   "date": "2026-11-20",
+   "about": [
+    "방탄소년단"
+   ],
+   "url": "https://thealibrary.org/p/a1dbb5b1-e568-4da7-8567-4c1b2c50f83b"
+  },
+  {
+   "title": "2026 MAMA 「올해의 팬스 초이스」 2년 연속 대상, 3관왕",
+   "type": "수상",
+   "date": "2026-11-20",
+   "about": [
+    "엔하이픈"
+   ],
+   "url": "https://thealibrary.org/p/f4f2699a-2cf1-4b39-815d-62f49d703ccc"
+  },
+  {
+   "title": "2026 MAMA 오사카 개막, 세대 아우른 특별 무대",
+   "type": "행사",
+   "date": "2026-11-20",
+   "about": [
+    "MAMA AWARDS"
+   ],
+   "url": "https://thealibrary.org/p/cdfd6536-3597-4c74-9ed9-561c76b03b67"
+  },
+  {
+   "title": "2026 MAMA 첫날, 대상은 BTS·엔하이픈",
+   "type": "수상",
+   "date": "2026-11-20",
+   "about": [
+    "MAMA AWARDS"
+   ],
+   "url": "https://thealibrary.org/p/3166850a-da4e-40cd-8b2f-a2ec17fd6cbc"
+  },
+  {
+   "title": "2026 홍콩 최고 공중화장실, 3,830만 달러 鯉魚門 화장실 금상",
+   "type": "뉴스",
+   "date": "2026-11-18",
+   "about": [
+    "Hong Kong"
+   ],
+   "url": "https://thealibrary.org/p/a89f12c3-9024-4a17-ac66-1809005b77c8"
+  },
+  {
+   "title": "2027년 2월 KSPO DOME 「에바뛰콘」",
+   "type": "콘서트",
+   "date": "2026-11-20",
+   "about": [
+    "씨엔블루"
+   ],
+   "url": "https://thealibrary.org/p/6f2b598e-5773-464e-a1c9-a4e74b819f21"
+  },
+  {
+   "title": "2027년 공동주택 공시가격 현실화율 69%로 5년째 동결",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/b92656d2-48f6-44d1-8cd9-2576e261d9f4"
+  },
+  {
+   "title": "2029년 OSEAL 포럼 강릉 개최 확정",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "강릉시"
+   ],
+   "url": "https://thealibrary.org/p/b7f53772-3000-46bf-acb3-b404fe04560b"
+  },
+  {
+   "title": "25일 개봉 앞두고 박유림 「죠죠」 스틸·작품 소개",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "슬픈 열대"
+   ],
+   "url": "https://thealibrary.org/p/d81d180b-720b-4063-83d7-2665590c3ea9"
+  },
+  {
+   "title": "2부작 첫 편 개봉, 2편은 2027년",
+   "type": "개봉·방영",
+   "date": "2026-11-20",
+   "about": [
+    "装甲騎兵ボトムズ 灰色の魔女"
+   ],
+   "url": "https://thealibrary.org/p/2277d1e2-24a0-4c79-8c22-820e5bb9a060"
+  },
+  {
+   "title": "2호선 성수지선 출근길 3시간여 운행 중단",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "성동구"
+   ],
+   "url": "https://thealibrary.org/p/d2a10d7c-c5e5-447d-9c5e-f7adaa76e71f"
+  },
+  {
+   "title": "31년 만의 정규 4집 발매",
+   "type": "앨범",
+   "date": "2026-11-21",
+   "about": [
+    "듀스"
+   ],
+   "url": "https://thealibrary.org/p/d2c72fde-9dc8-41d3-a6d4-9d652a0783b1"
+  },
+  {
+   "title": "3분기 신규 주담대 1인 평균 2억1451만원, 622만원 늘어",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/23230f38-cfd1-4092-98a2-71be02bf731c"
+  },
+  {
+   "title": "3회 스틸, 고구려·백제 협공에 대야성 위기",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "문무"
+   ],
+   "url": "https://thealibrary.org/p/c8707de8-7bdd-43a3-8d75-fae6c852014e"
+  },
+  {
+   "title": "4회, 권도혁의 키스 제안",
+   "type": "회차",
+   "date": "2026-11-19",
+   "about": [
+    "보스의 노골적 취향"
+   ],
+   "url": "https://thealibrary.org/p/f7cb164a-d359-4d3a-987f-a0048a455b78"
+  },
+  {
+   "title": "4회, 아수라 해체 철회",
+   "type": "회차",
+   "date": "2026-11-19",
+   "about": [
+    "뜨거운 안녕"
+   ],
+   "url": "https://thealibrary.org/p/57ee1048-4524-43a0-92ea-48a1114bb042"
+  },
+  {
+   "title": "5·16 저지하려던 고 김웅수 소장, 65년 만에 재심 무죄",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/a142bbf1-9e10-43ca-8516-de497a866c3e"
+  },
+  {
+   "title": "5년 만의 솔로 싱글 「ICONIC」 발매",
+   "type": "싱글",
+   "date": "2026-11-20",
+   "about": [
+    "CL"
+   ],
+   "url": "https://thealibrary.org/p/0014d679-2ee6-4974-b4d3-cf010ad95cd8"
+  },
+  {
+   "title": "6년 이어 온 라이브커머스 방송 쉬기로",
+   "type": "활동 중단·복귀",
+   "date": "2026-11-19",
+   "about": [
+    "박성광"
+   ],
+   "url": "https://thealibrary.org/p/33b211ef-bb41-487c-a0c8-9bc87cd7993c"
+  },
+  {
+   "title": "AG 3대3 금메달 이동근, KBL 신인 드래프트 전체 1순위로 kt행",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "수원 KT 소닉붐"
+   ],
+   "url": "https://thealibrary.org/p/fb49bcff-d8bc-4045-b403-d37ce15d3b3c"
+  },
+  {
+   "title": "AMD 주가 7.72% 급락, 공매도 업체 「중국 문제」 보고서",
+   "type": "논란",
+   "date": "2026-11-19",
+   "about": [
+    "AMD"
+   ],
+   "url": "https://thealibrary.org/p/2fc1b98c-236e-432e-a5f0-82afa8124998"
+  },
+  {
+   "title": "AMD, 제재 中기업에 펌웨어 공급 의혹…주가 7.7% 하락",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "AMD"
+   ],
+   "url": "https://thealibrary.org/p/3019fad0-f9bd-4179-becc-975c73ecc1e7"
+  },
+  {
+   "title": "APEC 만찬 오른 리치 아이스와인 품절 대란",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Shunchangyuan Wine & Spirits"
+   ],
+   "url": "https://thealibrary.org/p/593adf82-37db-4bcf-8de7-bd50a5827dca"
+  },
+  {
+   "title": "BBC 드라마 「더 위치 팜」 11월 22일 첫 방송",
+   "type": "개봉·방영",
+   "date": "2026-11-22",
+   "about": [
+    "The Witch Farm"
+   ],
+   "url": "https://thealibrary.org/p/037b01c3-0bdb-402b-8e52-b041c4dd557a"
+  },
+  {
+   "title": "EU · 영국 정상회담, 브렉시트 뒤 관계 재설정 합의",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "United Kingdom"
+   ],
+   "url": "https://thealibrary.org/p/1904ddce-5bef-44d5-bb7c-9e5ab3811145"
+  },
+  {
+   "title": "GTA 6 라디오에 林子祥 「敢愛敢做」",
+   "type": "기타",
+   "date": "2026-11-19",
+   "about": [
+    "Grand Theft Auto VI"
+   ],
+   "url": "https://thealibrary.org/p/8c5f45a5-0d89-4fe9-82ba-1de448052fdc"
+  },
+  {
+   "title": "HD현대중공업, 미 해군 함정 MRO 네 번째 수주",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "HD현대중공업"
+   ],
+   "url": "https://thealibrary.org/p/8d10a9fc-022b-45ee-8344-ae8be2e2ff99"
+  },
+  {
+   "title": "JP모건 「연준, 내년 3월까지 세 차례 연속 금리 인상」 전망",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "JPMorgan Chase"
+   ],
+   "url": "https://thealibrary.org/p/dcb62099-4c9c-4497-a8e0-998934754fb8"
+  },
+  {
+   "title": "LA 다운타운 100년 식당 「오리지널 팬트리 카페」 다시 문 열어",
+   "type": "개장",
+   "date": "2026-11-19",
+   "about": [
+    "Original Pantry Cafe"
+   ],
+   "url": "https://thealibrary.org/p/6d1b9b53-8e3e-465e-804c-7d0db7393034"
+  },
+  {
+   "title": "LA 식료품점 에레혼, 소호에 뉴욕 첫 공개 토닉 바",
+   "type": "개장",
+   "date": "2026-11-20",
+   "about": [
+    "The Tonic Bar by Erewhon"
+   ],
+   "url": "https://thealibrary.org/p/899f9f88-1027-485a-ac69-cdb724f4004a"
+  },
+  {
+   "title": "LG헬로비전 채널 송출 중단 막으려 가처분 신청",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "CJ ENM"
+   ],
+   "url": "https://thealibrary.org/p/ee786567-1b54-4d1f-a6c2-3dad8f6aec2a"
+  },
+  {
+   "title": "M!LK 소노 슌타 출연, 캐릭터 비주얼 공개",
+   "type": "출연 확정",
+   "date": "2026-11-20",
+   "about": [
+    "不可抗力のI LOVE YOU"
+   ],
+   "url": "https://thealibrary.org/p/1ff463ba-25c2-4c6f-abf6-e7b4316396f5"
+  },
+  {
+   "title": "MLB 사무국, FA 구자욱 신분조회 요청",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "삼성 라이온즈"
+   ],
+   "url": "https://thealibrary.org/p/8e6e24b2-b030-41f0-a933-4184ef14ec52"
+  },
+  {
+   "title": "PIK 경비원, 경찰차 보닛에 올라탄 영상 확산",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Kota Administrasi Jakarta Barat"
+   ],
+   "url": "https://thealibrary.org/p/57bc5c91-1a9e-4104-bb55-89bd753fe912"
+  },
+  {
+   "title": "SBS 금토드라마 첫 방송, 제작발표회",
+   "type": "개봉·방영",
+   "date": "2026-11-20",
+   "about": [
+    "굿파트너 2"
+   ],
+   "url": "https://thealibrary.org/p/6dda93a6-bef6-45b8-a769-aae5286a1f41"
+  },
+  {
+   "title": "SK하이닉스, 키옥시아 전환사채 주식 전환해 지분 14.1% 간접 보유",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "SK하이닉스"
+   ],
+   "url": "https://thealibrary.org/p/86262a7f-974d-444d-971b-218a9a82e166"
+  },
+  {
+   "title": "TVB 59주년 「萬千星輝賀台慶2026」",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "TVB"
+   ],
+   "url": "https://thealibrary.org/p/1bdbd3bd-4809-4a3f-a6b2-364cf1da4908"
+  },
+  {
+   "title": "tvN 「기프트」 종합 예고, 12월 5일 첫 방송",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "기프트"
+   ],
+   "url": "https://thealibrary.org/p/2fa247dd-3864-49af-bfad-8c661fd8aea0"
+  },
+  {
+   "title": "「95 서울가요제」 히든 참가자 섭외, 고경표 자리 채움",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "놀면 뭐하니?"
+   ],
+   "url": "https://thealibrary.org/p/c397af45-6e41-4ade-a7a9-efbd46489c1e"
+  },
+  {
+   "title": "「Angel Bite」 퍼포먼스 필름 공개",
+   "type": "새 영상",
+   "date": "2026-11-19",
+   "about": [
+    "TOMORROW X TOGETHER"
+   ],
+   "url": "https://thealibrary.org/p/8689dbfd-ff97-4415-8ea8-9b2abe46c93c"
+  },
+  {
+   "title": "「In My Life」 새 뮤직비디오, 오언 쿠퍼 주연",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "The Beatles"
+   ],
+   "url": "https://thealibrary.org/p/7d394784-574b-43d0-9da2-8ae0f8b8fa52"
+  },
+  {
+   "title": "「さらばの合法オークション」 2회, 만화가 마나베 쇼헤이 출품",
+   "type": "회차",
+   "date": "2026-11-18",
+   "about": [
+    "さらばの合法オークション"
+   ],
+   "url": "https://thealibrary.org/p/95bc3d9d-74ba-487b-888c-051092efbbcd"
+  },
+  {
+   "title": "「玫瑰戰爭」 따귀 장면 엇갈린 말, 傅嘉莉 「매번 세게 안 때렸다」",
+   "type": "논란",
+   "date": "2026-11-18",
+   "about": [
+    "玫瑰戰爭"
+   ],
+   "url": "https://thealibrary.org/p/165f12db-705a-42bd-aeae-3a49b3a92431"
+  },
+  {
+   "title": "「경선 금품 제공 의혹」 남명숙 의원 불송치",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/41e15df0-db43-4425-9b7f-da849ffc2164"
+  },
+  {
+   "title": "「관저 이전 감사 무마」 유병호 감사위원 첫 공판서 혐의 부인",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/f84d0f35-b45e-4fd9-b2f0-c7fb66716f67"
+  },
+  {
+   "title": "「관저 이전 의혹」 김오진 전 국토차관 1심 징역형 집행유예",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/c32b487c-f1a2-4b1e-96f2-3aabb62491ba"
+  },
+  {
+   "title": "「댄싱 위드 더 스타」 시즌 35 준결승, 해리 셤 주니어 탈락",
+   "type": "회차",
+   "date": "2026-11-17",
+   "about": [
+    "Dancing with the Stars"
+   ],
+   "url": "https://thealibrary.org/p/09bfcc3e-c7a6-41ed-9c28-11089047974d"
+  },
+  {
+   "title": "「멀리서 찾아온 벗」 최종회 시청률 5.0%로 종영",
+   "type": "시즌 종영",
+   "date": "2026-11-19",
+   "about": [
+    "언더커버 셰프"
+   ],
+   "url": "https://thealibrary.org/p/866cbb39-1254-49ff-a93b-1731db0e5876"
+  },
+  {
+   "title": "「비전랩」 설치, 위원장에 조국",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "조국혁신당"
+   ],
+   "url": "https://thealibrary.org/p/4961bf97-4e5a-4874-90c6-4f0e22a8deee"
+  },
+  {
+   "title": "「빛의 위원회」 예산 78억원 놓고 예결소위 파행",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/3a1e4431-6dea-4410-bd9c-9b56375e3b70"
+  },
+  {
+   "title": "「아메토크」 「네타 쓰는 개그맨 vs 안 쓰는 개그맨」",
+   "type": "회차",
+   "date": "2026-11-19",
+   "about": [
+    "アメトーーク!"
+   ],
+   "url": "https://thealibrary.org/p/108cff92-ae0b-48ea-bd7f-060719ddd2fd"
+  },
+  {
+   "title": "「인빈서블」 시즌 5, 2027년 2월 17일 공개",
+   "type": "시즌 공개",
+   "date": "2027-02-17",
+   "about": [
+    "Invincible"
+   ],
+   "url": "https://thealibrary.org/p/ae3db280-2c10-4cd2-a6af-ef77b7892039"
+  },
+  {
+   "title": "「전자칠판 납품 비리」 신충식 · 조현영 전 인천시의원 징역 12년 · 10년, 법정구속",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "인천광역시"
+   ],
+   "url": "https://thealibrary.org/p/3a18dc46-4c50-45f5-9ff9-5c9dcef873d2"
+  },
+  {
+   "title": "「퍼펫 스운스운」 첫 상설 매장 시부야 히카리에에 개장",
+   "type": "개장",
+   "date": "2026-11-20",
+   "about": [
+    "PUPPET SUNSUN STORE"
+   ],
+   "url": "https://thealibrary.org/p/9796c278-27a5-4125-9a4f-a75b8b1fa835"
+  },
+  {
+   "title": "가세연 김세의 대표, 13명 명예훼손·모욕 혐의 추가 기소",
+   "type": "뉴스",
+   "date": "2026-11-03",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/d74cf073-2883-4b74-bae8-643600d3a2a5"
+  },
+  {
+   "title": "갓포 소노, 원 브라이언트 파크로 옮겨 재개장",
+   "type": "개장",
+   "date": "2026-11-18",
+   "about": [
+    "Kappo Sono"
+   ],
+   "url": "https://thealibrary.org/p/dcd3ca60-a9f9-4f1c-8fd6-9dad8414bcc4"
+  },
+  {
+   "title": "강릉시, 강릉페이 부정 유통 일제 단속(12월 11일까지)",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "강릉시"
+   ],
+   "url": "https://thealibrary.org/p/0d7bbe1b-e39b-44f2-add9-9a3320f4749d"
+  },
+  {
+   "title": "강원 고성 산불 초기 진화 도와",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "김민"
+   ],
+   "url": "https://thealibrary.org/p/e028c708-84bd-4dd8-8a12-70044a1fd186"
+  },
+  {
+   "title": "강원 학부모단체, 학교 정기시험 AI 부정행위 대책 요구",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "강원특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/63747fe7-3235-41cb-92bb-ea27b2e629c1"
+  },
+  {
+   "title": "강원대 춘천캠퍼스 3년 만에 총학생회 출범",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "춘천시"
+   ],
+   "url": "https://thealibrary.org/p/4410f3d7-b0a1-4e4f-821d-317e34ff388e"
+  },
+  {
+   "title": "강원랜드 이사회, 이사 선임·조직개편·자사주 200억 의결",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "강원랜드"
+   ],
+   "url": "https://thealibrary.org/p/3259c095-c8f6-4f35-bb55-9b9713338932"
+  },
+  {
+   "title": "개봉 이틀째 박스오피스 1위, 주말 예매율도 1위",
+   "type": "경과",
+   "date": "2026-11-19",
+   "about": [
+    "폭설"
+   ],
+   "url": "https://thealibrary.org/p/8cd00bcd-6abf-4888-85ba-bba3d53091a5"
+  },
+  {
+   "title": "건스 앤 로지스 자카르타 공연 날 무료 셔틀버스",
+   "type": "뉴스",
+   "date": "2026-11-21",
+   "about": [
+    "DKI Jakarta"
+   ],
+   "url": "https://thealibrary.org/p/3846edc9-34fc-4be0-a111-3a9bcaa864e0"
+  },
+  {
+   "title": "경기 중등 임용시험 19개 시험장에 전파탐지기",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "경기도"
+   ],
+   "url": "https://thealibrary.org/p/fdea5f04-0736-49e0-9008-fd4aa6e525ae"
+  },
+  {
+   "title": "경기 택시 노사 4개 단체, 도청 앞 예산 삭감 반발 집회",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "경기도"
+   ],
+   "url": "https://thealibrary.org/p/1e74c59a-a0e3-4e9e-a8fe-a3224ccab5ba"
+  },
+  {
+   "title": "경남 1~10월 수출 391억 8천만 달러, 3.5% 줄어",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "경상남도"
+   ],
+   "url": "https://thealibrary.org/p/c43220e0-0a2a-4221-819e-5696ba23b23b"
+  },
+  {
+   "title": "경산 친구 살해 피고인 정신감정, 사물 분별 능력 결여 아님",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/029f60bc-8b9c-40f0-b4f6-a855c0066a0d"
+  },
+  {
+   "title": "경산 하양읍 다가구주택 화재, 주민 3명 다침",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "경산시"
+   ],
+   "url": "https://thealibrary.org/p/920cb009-5b59-48ee-9d05-33c08bf9278f"
+  },
+  {
+   "title": "경주 인왕동서 4세기 신라 지배층 추정 덧널무덤 확인",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "경주시"
+   ],
+   "url": "https://thealibrary.org/p/2e1dad3e-fa96-4d4d-829e-d65d814a1ee8"
+  },
+  {
+   "title": "경찰, 대통령 도청 내란 혐의로 보고르·탕에랑 집 압수수색",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "Indonesia"
+   ],
+   "url": "https://thealibrary.org/p/9bacea1d-2b3c-47de-9965-917a3ba56329"
+  },
+  {
+   "title": "고양시 내년 예산 3조 4천402억 원 편성",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "고양시"
+   ],
+   "url": "https://thealibrary.org/p/1c9f4016-8fb1-4471-9bdd-c894b8a57ea0"
+  },
+  {
+   "title": "고위공직자 60명 재산 공개, 김휘강 비서관 75억 최다",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/3791f58e-6189-4603-8316-2ff83a96d6da"
+  },
+  {
+   "title": "공군사관학교, 명예시험 중 시험지 촬영 생도 퇴교",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/a533ef54-5e94-4ed0-bc98-32bb55ccec1a"
+  },
+  {
+   "title": "공소청, 박대준 전 쿠팡 대표 위증 사건 보완수사 요구",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/691cffb5-a947-4fde-947f-f89ab45863be"
+  },
+  {
+   "title": "공식 사운드트랙 「Grand Theft Auto VI: The Album」 공개",
+   "type": "OST",
+   "date": "2026-11-20",
+   "about": [
+    "Grand Theft Auto VI"
+   ],
+   "url": "https://thealibrary.org/p/1c1a03f4-43ea-4fd2-b1db-2696412f58ac"
+  },
+  {
+   "title": "공식 사운드트랙 앨범 「Grand Theft Auto VI: The Album」 발매",
+   "type": "OST",
+   "date": "2026-11-20",
+   "about": [
+    "Grand Theft Auto VI"
+   ],
+   "url": "https://thealibrary.org/p/f732b2b6-30ac-47d7-b57b-022918b52fb1"
+  },
+  {
+   "title": "공익소송비용 지원, 전남광주 전역으로 확대",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "전남광주통합특별시"
+   ],
+   "url": "https://thealibrary.org/p/d5c06169-cff1-4dcb-870b-129e2808c855"
+  },
+  {
+   "title": "공정위, 태양광 패널 담합 의혹 한화솔루션 등 현장조사",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/0880d285-fd5d-4437-b862-dc94172d21f9"
+  },
+  {
+   "title": "관련 영상 누적 12억 뷰, 아마존 프라임 비영어 오리지널 2위",
+   "type": "흥행 기록",
+   "date": "2026-11-18",
+   "about": [
+    "나의 유죄인간"
+   ],
+   "url": "https://thealibrary.org/p/68470d87-6d7b-4c92-9a51-8f02cafd2989"
+  },
+  {
+   "title": "광주 용봉동 차량 2대에 잇따라 치인 배달 오토바이 운전자 숨져",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "북구"
+   ],
+   "url": "https://thealibrary.org/p/7cd03143-d661-4ec9-aa0c-610a4b84020b"
+  },
+  {
+   "title": "교육부 장관 「사퇴하라면 해야」",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/28e4aec6-24ed-4b3f-b655-e5c96a002499"
+  },
+  {
+   "title": "교육부, 대학별고사 부정행위 긴급대응반 구성",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/1f70cab5-d233-43e9-84f8-9ab6f3733fe5"
+  },
+  {
+   "title": "교총·전교조 「감독 강화론 한계, 대입제도 바꿔야」",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "한국교원단체총연합회"
+   ],
+   "url": "https://thealibrary.org/p/952e565a-e6b1-4c6a-8883-fb470adae70a"
+  },
+  {
+   "title": "구례 수능 시험장서 50대 응시생 재난경보에 퇴실",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "구례군"
+   ],
+   "url": "https://thealibrary.org/p/3ecf959a-0cb3-40c1-b823-23746eda38ec"
+  },
+  {
+   "title": "국가유산위원회, 종묘 앞 세운4구역 유적 보존 방안 부결",
+   "type": "뉴스",
+   "date": "2026-11-18",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/fa4816a0-9370-4f17-af35-3885dd017d7a"
+  },
+  {
+   "title": "국가자격시험 이번 주말부터 안경·필기구 검사",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/5d1955b3-234d-46a1-99d0-94e5e9f5037a"
+  },
+  {
+   "title": "국립새만금수목원 공사장서 60대 하청 노동자 추락사",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "김제시"
+   ],
+   "url": "https://thealibrary.org/p/2099f2f5-d697-4f65-abdd-779258944e15"
+  },
+  {
+   "title": "국토부, 테슬라 FSD 특례 신청 반려",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/20154cb5-bca5-4ea5-9563-0b7586b27da2"
+  },
+  {
+   "title": "국회예산정책처 「지역인구전망」, 2045년 부산 270만 명대",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/4a0dfcea-93e6-4b8b-8529-4a3dc5d8874d"
+  },
+  {
+   "title": "군공항 무안 이전 연내 주민투표 촉박 지적",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "전남광주통합특별시"
+   ],
+   "url": "https://thealibrary.org/p/1275ee90-b9fd-4548-a776-bf09f131691f"
+  },
+  {
+   "title": "권익현 부안군수, 공직선거법 허위사실공표 혐의 불구속 송치",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "부안군"
+   ],
+   "url": "https://thealibrary.org/p/0e5cdc50-8a2a-42cf-b4e9-a311622b0226"
+  },
+  {
+   "title": "그랜드 센트럴에 「오스테리아 첸트랄레」·「메르카토 첸트랄레」",
+   "type": "개장",
+   "date": "2026-11-17",
+   "about": [
+    "Osteria Centrale"
+   ],
+   "url": "https://thealibrary.org/p/2e9eee5c-8dc7-4ac4-a30b-ff748d495484"
+  },
+  {
+   "title": "그린포인트 북부 멕시코 식당 「보더 타운」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Border Town"
+   ],
+   "url": "https://thealibrary.org/p/b83a9a58-da24-4ae2-b9b2-4a379b86ec54"
+  },
+  {
+   "title": "금감원, AI 부정행위 세무사 수석 합격자 고소",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/d0aa5f5d-2bdb-44b9-a786-1c452302822f"
+  },
+  {
+   "title": "김건희, 유죄 확정 다음 날 법정서 사법부 비판",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/dfddf5e7-d638-4649-a7f7-6a5172e0d90e"
+  },
+  {
+   "title": "김민호 「박민석」 캐릭터 스틸",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "신병 더 무비: 군병원에 귀신이 산다"
+   ],
+   "url": "https://thealibrary.org/p/c32afa89-e52d-4657-aee9-767c93c19a0a"
+  },
+  {
+   "title": "김범수, SM엔터 시세조종 혐의 항소심도 무죄",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "카카오"
+   ],
+   "url": "https://thealibrary.org/p/50c375ac-0b68-4965-81c3-2a167fe4cc1e"
+  },
+  {
+   "title": "김승원 「경기도당 회계 부정」 의혹 서울경찰청이 수사",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "더불어민주당"
+   ],
+   "url": "https://thealibrary.org/p/fefdb624-313c-49a4-a7db-4d4cfbcfa55b"
+  },
+  {
+   "title": "김영삼 전 대통령 서거 11주기 추도식",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/894b7ec0-6aed-466b-8ba6-864acb847814"
+  },
+  {
+   "title": "김정관 산업장관, 경제6단체와 수출 1조 달러 뒤 과제 논의",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/1d93032b-4548-48e3-b80a-0148a4249328"
+  },
+  {
+   "title": "김종철 경찰청장 임명",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "경찰청"
+   ],
+   "url": "https://thealibrary.org/p/64564703-3afd-4da6-b1a3-151d9ea674da"
+  },
+  {
+   "title": "김태성 신안군수 동생, 선거법 위반 공무원 도피 도운 혐의로 긴급체포",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "신안군"
+   ],
+   "url": "https://thealibrary.org/p/393d44f7-f0ab-4862-9945-a45148df8419"
+  },
+  {
+   "title": "김포시 특별조사, 김포FC 83억 횡령·방만 경영 확인",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "김포 FC"
+   ],
+   "url": "https://thealibrary.org/p/fec5b153-9217-4fe7-82f3-8585a8b1cfff"
+  },
+  {
+   "title": "껀터 리앤드만 제지공장 원료 창고 큰불",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Thanh pho Can Tho"
+   ],
+   "url": "https://thealibrary.org/p/e8ec4b9c-4807-44b8-ac16-702c5b8b5fc2"
+  },
+  {
+   "title": "나가노 소바집 「젠코지 오모테산도 다키자와」 도쿄 첫 지점 신바시에",
+   "type": "개장",
+   "date": "2026-10-29",
+   "about": [
+    "善光寺表参道 たき澤 新橋"
+   ],
+   "url": "https://thealibrary.org/p/2235ad11-0079-4c7b-a0dc-a3d7efc457be"
+  },
+  {
+   "title": "남아오야마 소바 갓포 「아오야마 아라이」 개업",
+   "type": "개장",
+   "date": "2026-11-20",
+   "about": [
+    "青山あら井"
+   ],
+   "url": "https://thealibrary.org/p/e3d51d57-c997-4bd8-a543-1c99b6a39c1c"
+  },
+  {
+   "title": "내포 보훈공원에 의병기념관 신축",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "충청남도"
+   ],
+   "url": "https://thealibrary.org/p/1502edde-9dc5-4863-b797-9410b03e68d4"
+  },
+  {
+   "title": "넷플릭스와 각본 시리즈 · 스탠드업 특집 계약",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Nikki Glaser"
+   ],
+   "url": "https://thealibrary.org/p/4c43eff0-f8b6-41ef-a2ce-61c55b8fa960"
+  },
+  {
+   "title": "놀리타 스테이크하우스 「오리아나」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Oriana"
+   ],
+   "url": "https://thealibrary.org/p/9f27f718-73f5-43c6-b238-070f16bbed8b"
+  },
+  {
+   "title": "농어촌 기본소득 시범사업 대상지 발표 12월로 연기",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/9fb12883-9adf-4411-8cb8-7f5c23e7c55b"
+  },
+  {
+   "title": "뉴올리언스 재즈 페스트 2027 라인업 발표",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "New Orleans Jazz & Heritage Festival"
+   ],
+   "url": "https://thealibrary.org/p/dd6ed379-ea4b-4be7-84ed-c730a0ace3df"
+  },
+  {
+   "title": "뉴욕증시 3대 지수 2%대 하락, 다우 50,000선 무너짐",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/73c0ab0b-8b8f-41fc-8130-5a2ac9111a1c"
+  },
+  {
+   "title": "다카이치 총리, 의지의 연합에 「우크라 지원 · 대러 제재 지속」 메시지",
+   "type": "경과",
+   "date": "2026-11-19",
+   "about": [
+    "Japan"
+   ],
+   "url": "https://thealibrary.org/p/072a8f79-9ada-41e6-b6e8-77a8e1960b12"
+  },
+  {
+   "title": "대구시의회, 두류공원 돔구장 선정 촉구 건의안 처리",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "대구광역시"
+   ],
+   "url": "https://thealibrary.org/p/ff0a022f-36d1-43b1-9355-d6f057aa8131"
+  },
+  {
+   "title": "대구시의회, 추경호 무죄 「환영 입장문」 협의 없이 내 논란",
+   "type": "경과",
+   "date": "2026-11-18",
+   "about": [
+    "대구광역시"
+   ],
+   "url": "https://thealibrary.org/p/cfe4a508-dd7b-44ef-9b21-453f420b2d54"
+  },
+  {
+   "title": "대법원장 탄핵 당론에 「광기」 반발, 홍대 도보 행진",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "국민의힘"
+   ],
+   "url": "https://thealibrary.org/p/60fd81d7-447b-48f5-81e2-3a505ac208a1"
+  },
+  {
+   "title": "대소읍 행정복지센터서 주취 민원인 난동·직원 폭행",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "음성군"
+   ],
+   "url": "https://thealibrary.org/p/6053f92c-2c40-4878-8801-fca55347c698"
+  },
+  {
+   "title": "대전 부사동 주택 화재, 70대 거주자 화상",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "중구"
+   ],
+   "url": "https://thealibrary.org/p/d3681fb4-8c0d-4d6c-9085-ab0d10016247"
+  },
+  {
+   "title": "대전시, 도시·주거환경 정비 기본계획 변경",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "대전광역시"
+   ],
+   "url": "https://thealibrary.org/p/f4d074fa-7cdd-4759-b20b-1a0061e681ee"
+  },
+  {
+   "title": "대전신세계에 티파니앤코 부티크 개장",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "대전신세계 아트앤사이언스"
+   ],
+   "url": "https://thealibrary.org/p/9ddd105e-fba4-44bc-ab73-6a4a9779e63d"
+  },
+  {
+   "title": "대통령, AI 부정행위 「일벌백계」·국가시험 전면 개편 지시",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/451b9257-695e-469a-bd75-b77eb5156a5c"
+  },
+  {
+   "title": "대형 게임사 빠진 지스타 2026, 41개국 1200여 곳 참가",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "지스타"
+   ],
+   "url": "https://thealibrary.org/p/90e32f5b-9fc6-45a1-9454-e1ec4ecaf074"
+  },
+  {
+   "title": "덴자 B5, 바퀴 두 개로 보잉 747 견인",
+   "type": "기타",
+   "date": "2026-11-18",
+   "about": [
+    "Denza B5"
+   ],
+   "url": "https://thealibrary.org/p/79299641-f9a4-46cd-9e02-e0f7403100c2"
+  },
+  {
+   "title": "독감 입원환자 일주일 새 1.5배, 지난 절기 정점 넘어",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/d379e670-c603-40b2-bf8a-814d679ebec4"
+  },
+  {
+   "title": "또 럼 서기장 겸 국가주석, APEC·중국 방문 마치고 귀국",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "Vietnam"
+   ],
+   "url": "https://thealibrary.org/p/9b207ac0-30d7-45af-b918-ac31c9dbed18"
+  },
+  {
+   "title": "또 럼·트럼프 선전 회담, 트럼프 12월 G20 초청",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Vietnam"
+   ],
+   "url": "https://thealibrary.org/p/f25816b9-1718-4172-aad8-7f90dcc051f8"
+  },
+  {
+   "title": "런던 이베리코 타파스 「예레나」, 핀즈버리파크에 2호점",
+   "type": "개장",
+   "date": "2026-11-17",
+   "about": [
+    "Llerena Finsbury Park"
+   ],
+   "url": "https://thealibrary.org/p/b368ec8d-0c1c-4349-8873-89ce33b20b8d"
+  },
+  {
+   "title": "레이징 케인스, 런던 첫 매장 2027년 봄·추가 4곳 예정",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Raising Cane's"
+   ],
+   "url": "https://thealibrary.org/p/6b158549-b181-465d-9a66-d180d711b943"
+  },
+  {
+   "title": "로사리오 도슨, 확장판 나이트 너스 장면 첫 사진 공개",
+   "type": "경과",
+   "date": "2026-11-19",
+   "about": [
+    "Spider-Man: Brand New Day"
+   ],
+   "url": "https://thealibrary.org/p/f635b3e0-4c70-406f-9efe-98919bb73e3b"
+  },
+  {
+   "title": "롯데-키움, 정철원 · 임지열 1대1 트레이드",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "롯데 자이언츠"
+   ],
+   "url": "https://thealibrary.org/p/899ed070-e6f0-441e-a2cf-147cdd5c7632"
+  },
+  {
+   "title": "롱아일랜드시티 「리틀 반찬 숍」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Little Banchan Shop"
+   ],
+   "url": "https://thealibrary.org/p/5c19c018-94b9-4a90-96ad-fe2e901d7685"
+  },
+  {
+   "title": "루프트한자, 프랑크푸르트 · 뮌헨 허브 정규직 1,000자리 감축 추진",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Lufthansa"
+   ],
+   "url": "https://thealibrary.org/p/79e2232a-2106-4090-b897-333a2bc00f9b"
+  },
+  {
+   "title": "리트 만점자 부검서 타살 정황 없어, 경찰 수사 계속",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "서울특별시"
+   ],
+   "url": "https://thealibrary.org/p/9a9945ab-9fd8-467f-928d-6a0118c63323"
+  },
+  {
+   "title": "만취해 70대 택시기사 폭행한 50대, 항소심도 징역 12년",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/db4d042b-7132-405f-9bed-a0725021d94b"
+  },
+  {
+   "title": "머스크 방중 「나는 중국 열렬한 팬…테슬라 중국 생산 늘릴 것」",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Tesla"
+   ],
+   "url": "https://thealibrary.org/p/48bfea12-33ae-4548-8d27-1116ad2e434f"
+  },
+  {
+   "title": "메인 포스터 공개, 12월 5일 첫 방송",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "신의 구슬"
+   ],
+   "url": "https://thealibrary.org/p/606b0e03-1a04-4510-a9e0-390a176d08ac"
+  },
+  {
+   "title": "무라카미 하루키 「가호」 4주 연속 교보문고 종합 1위",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "가호"
+   ],
+   "url": "https://thealibrary.org/p/405f8237-967f-4b1c-b55e-901bf33a9fbc"
+  },
+  {
+   "title": "무상급식 뷔페식 200곳으로 확대",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Indonesia"
+   ],
+   "url": "https://thealibrary.org/p/6d7b1ec4-4802-4be9-9f67-eba7907288a5"
+  },
+  {
+   "title": "무상급식 식재료 지출, 올해 145조 루피아 넘어",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Indonesia"
+   ],
+   "url": "https://thealibrary.org/p/9b071ec2-194f-464a-a2cf-ef9cf5115339"
+  },
+  {
+   "title": "미 상원, 인허가 개혁법 BAAJA 62 대 33으로 통과",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/c97fb33f-18aa-4863-b3db-8e677f4d2c5f"
+  },
+  {
+   "title": "미국 ABC 디즈니 연말 특집 출연 확정",
+   "type": "출연 확정",
+   "date": "2026-11-20",
+   "about": [
+    "aespa"
+   ],
+   "url": "https://thealibrary.org/p/a6f528a1-929d-40c8-8144-30422e7b5abb"
+  },
+  {
+   "title": "미니 15집 첫 주 205만 장, 첫 더블 밀리언셀러",
+   "type": "주요 기록",
+   "date": "2026-11-20",
+   "about": [
+    "에이티즈"
+   ],
+   "url": "https://thealibrary.org/p/722712c0-68dd-4cfe-ab4d-63171603552a"
+  },
+  {
+   "title": "미암면 메추리농장 불, 2만 6천여 마리 폐사",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "영암군"
+   ],
+   "url": "https://thealibrary.org/p/cb783a91-6c5b-4024-9630-d0bf8d764ba0"
+  },
+  {
+   "title": "민주당 대전시당, 국회 앞 2차 공공기관 대전 이전 결의대회",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "더불어민주당"
+   ],
+   "url": "https://thealibrary.org/p/3dfaec79-634b-44e0-b935-7deb6df469cf"
+  },
+  {
+   "title": "민주유공자법 국회 본회의 통과",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/436b955e-44a9-474c-a950-0c4154b28a74"
+  },
+  {
+   "title": "박지윤 겨냥 악성 댓글 혐의로 불구속 송치",
+   "type": "논란",
+   "date": "2026-10-30",
+   "about": [
+    "최동석"
+   ],
+   "url": "https://thealibrary.org/p/f468b79b-f3e0-46f5-aa90-215e06c38ddf"
+  },
+  {
+   "title": "방코네, 파리 마레에 2027년 여름 첫 해외 매장",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Bancone"
+   ],
+   "url": "https://thealibrary.org/p/2257c8a3-c560-4666-a580-8394cad581d1"
+  },
+  {
+   "title": "백성현 논산시장 항소심도 당선무효형",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/9e7030b3-2f15-404f-b1f6-120504c569ac"
+  },
+  {
+   "title": "백악관 「힘을 통한 평화」 영상, 트럼프 「3자 회담 12점」",
+   "type": "경과",
+   "date": "2026-11-19",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/bdf13eb2-7db2-4d3e-86ea-f28fdfe43b79"
+  },
+  {
+   "title": "버뱅크 공항 관제탑 비어, 조종사들이 직접 이착륙 알려",
+   "type": "뉴스",
+   "date": "2026-11-18",
+   "about": [
+    "Hollywood Burbank Airport"
+   ],
+   "url": "https://thealibrary.org/p/38155aa7-188a-4f1a-ab19-4d88e0c4c41a"
+  },
+  {
+   "title": "법원, 국제신문 회생계획 강제인가",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "국제신문"
+   ],
+   "url": "https://thealibrary.org/p/cd1f5f11-4839-4708-8db2-94a560363195"
+  },
+  {
+   "title": "법원, 소속사가 쿠쿠에 8억7천여만 원 배상 판결",
+   "type": "논란",
+   "date": "2026-11-20",
+   "about": [
+    "김수현"
+   ],
+   "url": "https://thealibrary.org/p/d39b839f-baa8-451a-ab4d-cf6d60fdf14a"
+  },
+  {
+   "title": "베트남 국회 입양법 통과, 조부모·형제 사이 입양 금지",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Vietnam"
+   ],
+   "url": "https://thealibrary.org/p/162c9513-5777-4599-b47c-48c42bc86bf5"
+  },
+  {
+   "title": "보라 급성 충수염 수술, 사전 녹화 불참",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "A2O LITE"
+   ],
+   "url": "https://thealibrary.org/p/da036d5d-9c8b-4f96-93ad-d38f4390d8c3"
+  },
+  {
+   "title": "본예고 · 포스터 공개, 2027년 2월 19일 개봉",
+   "type": "개봉·방영",
+   "date": "2027-02-19",
+   "about": [
+    "殺人の門"
+   ],
+   "url": "https://thealibrary.org/p/7552ee37-0c92-44cf-907d-7cfa7fe5f388"
+  },
+  {
+   "title": "부산 맨발 산책로 65곳 첫 전수조사, 중금속 모두 기준치 이하",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/38d03c4d-74cc-4a88-aad2-051828ad5e0c"
+  },
+  {
+   "title": "부산대, 논술 수험생에 「시험용 가운」 지급",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "부산대학교"
+   ],
+   "url": "https://thealibrary.org/p/7a053de7-ac8d-47da-97d2-7b5b46899904"
+  },
+  {
+   "title": "부산시, 웰니스 관광지 7곳 추가 지정",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/f9c78df2-516e-4b1d-96cd-e20494875214"
+  },
+  {
+   "title": "부산시의회, 시 · 교육청 내년 예산안 심의 착수",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/3e9a4b18-0788-4a30-a705-8dcd6d275ba2"
+  },
+  {
+   "title": "부산신용보증재단 보증사고율 전국 최고 수준",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/5aeda137-727b-4638-a97d-cbfff67216c7"
+  },
+  {
+   "title": "부산행 KTX 동대구역 부근 고장, 승객 450명 환승",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "한국철도공사"
+   ],
+   "url": "https://thealibrary.org/p/5147e0fd-772e-4fb3-bf41-28306e17bc28"
+  },
+  {
+   "title": "부천 아파트 주차장 지붕 작업 중 추락한 50대 노동자 숨져",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "원미구"
+   ],
+   "url": "https://thealibrary.org/p/84d2b369-0f21-4319-9d6c-bc85c0f16220"
+  },
+  {
+   "title": "부패척결위원회, BNPB 사무총장 재소환해 긴급예산 수의계약 조사",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Indonesia"
+   ],
+   "url": "https://thealibrary.org/p/48cf60a6-417b-4add-b04c-c7234c68dbb8"
+  },
+  {
+   "title": "북미 개봉 첫날 5100만 달러, 첫 주말 1억 1천만 달러 전망",
+   "type": "흥행 기록",
+   "date": "2026-11-20",
+   "about": [
+    "The Hunger Games: Sunrise on the Reaping"
+   ],
+   "url": "https://thealibrary.org/p/eef7b526-e8da-4f2e-87e6-cf7a7e1973a8"
+  },
+  {
+   "title": "브라질 젤라토 「바시오 디 라테」 뉴욕 첫 매장",
+   "type": "개장",
+   "date": "2026-11-20",
+   "about": [
+    "Bacio di Latte"
+   ],
+   "url": "https://thealibrary.org/p/06b31a19-e376-425a-9e12-b0edca47ac27"
+  },
+  {
+   "title": "브루클린하이츠 「가넷」 옛 클로버 힐 자리에 개장",
+   "type": "개장",
+   "date": "2026-11-18",
+   "about": [
+    "Garnet"
+   ],
+   "url": "https://thealibrary.org/p/ff2ed400-6fe4-41b6-9be3-6a209a4cf6bd"
+  },
+  {
+   "title": "블랙 액스 망갈 자리, 리 티어넌의 「티어넌 앤드 선스」로",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Tiernan & Sons"
+   ],
+   "url": "https://thealibrary.org/p/ce2ef6aa-ab84-4575-8208-bbdbb6f336e6"
+  },
+  {
+   "title": "사쿠라다 히요리 주연, 2027년 1월 후지TV 목요극장",
+   "type": "출연 확정",
+   "date": "2026-11-20",
+   "about": [
+    "この世は戦う価値がある"
+   ],
+   "url": "https://thealibrary.org/p/aa2af12d-ce08-4114-ab94-3426f988fea0"
+  },
+  {
+   "title": "산림부 장관 「우중쿨론 국립공원에 광산 허가 절대 안 내」",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Indonesia"
+   ],
+   "url": "https://thealibrary.org/p/dddb1dd9-0e8c-44c2-a4bf-ca442065e1d0"
+  },
+  {
+   "title": "살아 있는 사람의 CTE 찾는 피 검사 가능성, JAMA 연구",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Boston University"
+   ],
+   "url": "https://thealibrary.org/p/e730bf7a-c403-463c-a014-c8317e9a7f8d"
+  },
+  {
+   "title": "삼성전자 2027년 사장단 인사, 전영현 · 노태문 2인 대표 유지",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "삼성전자"
+   ],
+   "url": "https://thealibrary.org/p/11428ed5-804a-4a67-a610-7527bf151eab"
+  },
+  {
+   "title": "새 디지털 싱글 「기립(GiiiRIP)」 깜짝 발매",
+   "type": "싱글",
+   "date": "2026-11-20",
+   "about": [
+    "빅뱅"
+   ],
+   "url": "https://thealibrary.org/p/ba5c6940-76ab-4b35-9cea-7ce2f9f1c521"
+  },
+  {
+   "title": "새 시리즈 제작 확정, 2027년 넷플릭스 공개",
+   "type": "속편 확정",
+   "date": "2026-11-20",
+   "about": [
+    "地面師たち"
+   ],
+   "url": "https://thealibrary.org/p/cf86a3c3-95c6-409f-8a4f-7e25cdb9ba08"
+  },
+  {
+   "title": "새 싱글 「NA-sty」 발매",
+   "type": "싱글",
+   "date": "2026-11-20",
+   "about": [
+    "나연"
+   ],
+   "url": "https://thealibrary.org/p/4e63abc7-808d-4482-b7d5-89ed5c37633d"
+  },
+  {
+   "title": "생일에 새 싱글 「CAKE」 발매",
+   "type": "싱글",
+   "date": "2026-11-20",
+   "about": [
+    "딘딘"
+   ],
+   "url": "https://thealibrary.org/p/3e1d5abf-c573-4ee6-b349-9b9bfc44e8f7"
+  },
+  {
+   "title": "서울 수능 부정행위 2건 경찰 수사, 휴대전화 포렌식",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "서울특별시"
+   ],
+   "url": "https://thealibrary.org/p/78a74ff2-ef3d-48c9-9b08-635bf6bef833"
+  },
+  {
+   "title": "서울 중등 임용시험, 단추에 스티커·개인 지우개 금지",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "서울특별시"
+   ],
+   "url": "https://thealibrary.org/p/cf43b3fe-4af6-4c02-abc0-ac699082c4c3"
+  },
+  {
+   "title": "서울시오페라단 신임 단장에 소프라노 김은경",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "서울특별시"
+   ],
+   "url": "https://thealibrary.org/p/f516f9f9-20a8-48f3-8f36-d81c30097f4b"
+  },
+  {
+   "title": "서울지하철 노조 준법투쟁 돌입",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "서울특별시"
+   ],
+   "url": "https://thealibrary.org/p/f02f00e9-83df-4817-a7ab-9edd3dbb769f"
+  },
+  {
+   "title": "서초구, 국토부 반포현대 재초환 회신에 제도 폐지 거듭 촉구",
+   "type": "경과",
+   "date": "2026-11-19",
+   "about": [
+    "서초구"
+   ],
+   "url": "https://thealibrary.org/p/87a2c6f2-7aa9-42f5-8c82-b10dafc0cb47"
+  },
+  {
+   "title": "성남 하대원동 주택 지하창고 화재로 70대 중상",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "중원구"
+   ],
+   "url": "https://thealibrary.org/p/5e40779b-c9df-4e67-9819-610d5a951e91"
+  },
+  {
+   "title": "성북구 15세 살해 50대 보복살인 혐의로 송치, 전 연인은 살인교사 입건",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "성북구"
+   ],
+   "url": "https://thealibrary.org/p/8a467c18-edcd-4bf6-bb31-93eaee815467"
+  },
+  {
+   "title": "세종 중등교사 임용시험 28일, 스마트안경 등 반입 집중 단속",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "세종특별자치시"
+   ],
+   "url": "https://thealibrary.org/p/54c3e4fc-91d0-40f1-ad6b-02804208e4bb"
+  },
+  {
+   "title": "소득 연동 지원금 대상, 연 수입 56만 엔 정도부터 검토",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Japan"
+   ],
+   "url": "https://thealibrary.org/p/709a80bf-97d6-41f6-83a5-3b108e4b02d5"
+  },
+  {
+   "title": "소프트뱅크그룹 주가 장중 16% 넘게 폭락",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "SoftBank Group"
+   ],
+   "url": "https://thealibrary.org/p/0d23cab9-a4b4-4766-bf46-c22fe45eac48"
+  },
+  {
+   "title": "소호 「로시올리」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Roscioli"
+   ],
+   "url": "https://thealibrary.org/p/eb959237-dd2e-4b8d-b815-0c5e37ae3a12"
+  },
+  {
+   "title": "소호 「오레시」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Or'esh"
+   ],
+   "url": "https://thealibrary.org/p/bd129fbe-4212-4d02-a056-766a7a6e7eee"
+  },
+  {
+   "title": "소호 이자카야 「누리」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Noury"
+   ],
+   "url": "https://thealibrary.org/p/cd9e1932-8088-4e0a-988f-d21c87e35e31"
+  },
+  {
+   "title": "속초 · 삼척항 테트라포드 무단출입 단속 강화",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "강원특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/ba5fa6a2-fe9b-467a-bba8-6e2009ffc680"
+  },
+  {
+   "title": "손흥민 MLS 연봉 순위 4위로 내려가",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Los Angeles FC"
+   ],
+   "url": "https://thealibrary.org/p/af1a069b-df61-4756-9fd6-7e1699d42e3c"
+  },
+  {
+   "title": "송도 상수도관 파열, 복구 늦어져 아파트 단수 우려",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "연수구"
+   ],
+   "url": "https://thealibrary.org/p/bc5a9cae-df1f-452d-8d5b-0d0aa81f0cb6"
+  },
+  {
+   "title": "송산면 음식점서 일행에 흉기, 40대 입건",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "당진시"
+   ],
+   "url": "https://thealibrary.org/p/9e7c9cd4-1603-48e5-88c8-8da0e8361533"
+  },
+  {
+   "title": "송상현광장 올해 마지막 시민 나눔장터",
+   "type": "뉴스",
+   "date": "2026-11-21",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/731a7e4c-2c91-4532-a13c-4b47c869fecd"
+  },
+  {
+   "title": "수능 전자기기 부정행위 최종 111건",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/6556a83d-9fbd-45e8-806e-4dd23960019d"
+  },
+  {
+   "title": "스토리제이컴퍼니와 재계약",
+   "type": "이적·계약",
+   "date": "2026-11-20",
+   "about": [
+    "오연서"
+   ],
+   "url": "https://thealibrary.org/p/32cc553c-f230-4255-af69-f51188f3202b"
+  },
+  {
+   "title": "스토킹 신고한 전 연인 살해 40대 구속기소",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/9985b7ea-4819-4afa-ac28-d95a6f80c4ca"
+  },
+  {
+   "title": "스튜디오앤뉴 제작, 넷플릭스 등 OTT로 해외 공개",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "굿파트너 2"
+   ],
+   "url": "https://thealibrary.org/p/ae29204a-3be9-4553-b8ee-4794f37836ee"
+  },
+  {
+   "title": "스페이스X 채권단, 담보 AI 칩의 우주 발사 반대",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "SpaceX"
+   ],
+   "url": "https://thealibrary.org/p/ab0351d6-d507-465a-b096-56906bb37d48"
+  },
+  {
+   "title": "스페인 기관사 노조 Semaf, 11월 23일 파업 철회",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Semaf"
+   ],
+   "url": "https://thealibrary.org/p/3edad3e1-9656-4c63-9fa8-ea665ed0b73a"
+  },
+  {
+   "title": "시모노세키·기타큐슈 도로 촉진대회, 조사비 예산 반영 요구",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Kitakyushu"
+   ],
+   "url": "https://thealibrary.org/p/95151de8-ba92-431d-a946-512b3670d5f2"
+  },
+  {
+   "title": "시즌 2 제작 확정",
+   "type": "속편 확정",
+   "date": "2026-11-19",
+   "about": [
+    "The Traitors: New Blood"
+   ],
+   "url": "https://thealibrary.org/p/5cce3e73-2f71-4dd6-b32e-5e1c9fcebb46"
+  },
+  {
+   "title": "시즌 2 티저 공개, 2027년 2월 19일 시작",
+   "type": "개봉·방영",
+   "date": "2027-02-19",
+   "about": [
+    "Presumed Innocent"
+   ],
+   "url": "https://thealibrary.org/p/abf95e8f-a030-4b8d-8515-e4bb1e150428"
+  },
+  {
+   "title": "시즌2 7회 예고, 첫 해외 원정 베트남 라오까이전",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "신인감독 김연경"
+   ],
+   "url": "https://thealibrary.org/p/149dd449-9ed5-4927-afe7-c8721102cef0"
+  },
+  {
+   "title": "시즌2 심사위원 사진·참가자 티저, 27일 공개",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "저스트 메이크업"
+   ],
+   "url": "https://thealibrary.org/p/9f306403-2626-4a6d-8abf-8a722b0e0400"
+  },
+  {
+   "title": "시즌2 제작발표회, 27일 웨이브 공개",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "연애남매"
+   ],
+   "url": "https://thealibrary.org/p/678fce2f-2e4f-4b60-946d-8a2fa7765e50"
+  },
+  {
+   "title": "시진핑, 선전서 인니 · 호주 · 싱가포르 · 태국 · 말레이 정상과 연쇄 회담",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "China"
+   ],
+   "url": "https://thealibrary.org/p/112005f5-aa21-4b41-bb4b-02516e421f56"
+  },
+  {
+   "title": "신장식 대표, 대법원장 탄핵안 즉시 표결 촉구",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "조국혁신당"
+   ],
+   "url": "https://thealibrary.org/p/9a5e70cc-ccf4-4509-9457-cd10421830d1"
+  },
+  {
+   "title": "아동 돌봄 통합 플랫폼 「평창 키즈온」 시범 운영",
+   "type": "뉴스",
+   "date": "2026-11-23",
+   "about": [
+    "평창군"
+   ],
+   "url": "https://thealibrary.org/p/70d9fc6b-80c3-4c72-9214-7fabe1c2f08a"
+  },
+  {
+   "title": "아마존, 현대판 새 시리즈 판권 확보",
+   "type": "리메이크",
+   "date": "2026-11-19",
+   "about": [
+    "The Prisoner"
+   ],
+   "url": "https://thealibrary.org/p/5694f780-b219-4b11-9507-769c670e19ae"
+  },
+  {
+   "title": "아모데이 「AI 속도 조절하겠다, 안전은 회사 DNA」",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Anthropic"
+   ],
+   "url": "https://thealibrary.org/p/ca4e4419-8160-45d5-bf76-8ce058fd9cea"
+  },
+  {
+   "title": "안양 경부선 지하화, 국토부 종합계획안에 조건부 반영",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "안양시"
+   ],
+   "url": "https://thealibrary.org/p/c4d0a681-7f1b-4560-ab1b-55ff4b9bfc5d"
+  },
+  {
+   "title": "알리바바, 「앨리스 황 관계 은폐」 美 주주 집단소송 피소",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Alibaba Group"
+   ],
+   "url": "https://thealibrary.org/p/6095197c-f9dd-4630-a278-d719b2bd8d17"
+  },
+  {
+   "title": "알리예프 아제르바이잔 대통령, 베트남 공식 방문",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Vietnam"
+   ],
+   "url": "https://thealibrary.org/p/e5129894-0b5c-4a1b-804f-ad8ff76eb650"
+  },
+  {
+   "title": "앙코르 콘서트 「CORE」 내년 1월 부산",
+   "type": "콘서트",
+   "date": "2026-11-20",
+   "about": [
+    "JX"
+   ],
+   "url": "https://thealibrary.org/p/3fc10a24-26eb-48d4-855b-7376f06bbc2b"
+  },
+  {
+   "title": "애스토리아 「레반트」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Levant"
+   ],
+   "url": "https://thealibrary.org/p/dc1cd190-7157-47f1-8a41-2c57da72f105"
+  },
+  {
+   "title": "앤디 바라가니 「디토」 유니언 스퀘어 개장",
+   "type": "개장",
+   "date": "2026-11-20",
+   "about": [
+    "Ditto"
+   ],
+   "url": "https://thealibrary.org/p/27dace0f-5799-46f6-ad8c-30fd3f8eadaf"
+  },
+  {
+   "title": "앤트로픽 나스닥 상장 첫날 공모가보다 17% 오른 97.17달러 마감",
+   "type": "경과",
+   "date": "2026-11-19",
+   "about": [
+    "Anthropic"
+   ],
+   "url": "https://thealibrary.org/p/77a2c9b4-ca55-412d-b033-23e2e5fcb64b"
+  },
+  {
+   "title": "양산서 사실혼 아내 살해 40대 구속, 안전조치 해제 한 달 만",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "양산시"
+   ],
+   "url": "https://thealibrary.org/p/e7914c7e-af77-4b84-834f-c38a6c950d77"
+  },
+  {
+   "title": "여순사건 희생자, 첫 특별 재심서 78년 만에 무죄",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/0a9655fa-7804-4a67-91c9-43e26826bf29"
+  },
+  {
+   "title": "영월 38번 국도 중앙선 넘은 택시와 SUV 충돌, 2명 숨져",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "영월군"
+   ],
+   "url": "https://thealibrary.org/p/fe29ca97-4e7d-43fb-b295-167c43910fcf"
+  },
+  {
+   "title": "오남읍 4천여 가구 가스 공급 중단 9시간 만에 복구",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "남양주시"
+   ],
+   "url": "https://thealibrary.org/p/d95fb2f7-0f4b-4401-9919-76cf0a1c4f67"
+  },
+  {
+   "title": "오유진 합류, 데이터 분석팀 채동원 역",
+   "type": "출연 확정",
+   "date": "2026-11-20",
+   "about": [
+    "너의 그라운드"
+   ],
+   "url": "https://thealibrary.org/p/e3811b18-1ebd-4567-8cc8-a260a7941fad"
+  },
+  {
+   "title": "오호항 도루묵 축제 27~29일",
+   "type": "뉴스",
+   "date": "2026-11-27",
+   "about": [
+    "고성군"
+   ],
+   "url": "https://thealibrary.org/p/839d13a4-c0d0-4f03-82df-3fe02d110c65"
+  },
+  {
+   "title": "옥포 어촌계, 한화오션 부유식 건조시설 증설에 보상 요구",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "거제시"
+   ],
+   "url": "https://thealibrary.org/p/07469c14-e972-4099-b18d-dfca53297522"
+  },
+  {
+   "title": "올림픽공원 「올공 시위」 텐트 강제 철거, 직원 다치게 한 70대 체포",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "송파구"
+   ],
+   "url": "https://thealibrary.org/p/db614a8b-f75d-4c67-96dc-b579d2804839"
+  },
+  {
+   "title": "올해 인니 재난 2,397건, 산불과 홍수가 대부분",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Indonesia"
+   ],
+   "url": "https://thealibrary.org/p/55ff93c8-a5c9-4b8c-94bc-90894e422be3"
+  },
+  {
+   "title": "왕이 「미중러 회담은 역사책에 실릴 상징적 사건」",
+   "type": "경과",
+   "date": "2026-11-19",
+   "about": [
+    "China"
+   ],
+   "url": "https://thealibrary.org/p/b991c119-da4f-423c-a905-a96eff581658"
+  },
+  {
+   "title": "외국인, 10월 국내 주식 25조9780억원 순매도",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/48f1b569-250f-43e2-b475-94408b8f4f99"
+  },
+  {
+   "title": "용인 수능 카메라 소지 재수생 입건, 혐의 인정",
+   "type": "경과",
+   "date": "2026-11-19",
+   "about": [
+    "용인시"
+   ],
+   "url": "https://thealibrary.org/p/7d6f60f6-b4dd-410e-9046-e610d075d380"
+  },
+  {
+   "title": "울산 상수도관 공사로 남구 흐린 물·중구 단수",
+   "type": "뉴스",
+   "date": "2026-11-24",
+   "about": [
+    "울산광역시"
+   ],
+   "url": "https://thealibrary.org/p/f0fa4263-add8-4294-97cd-982efe9e7bb1"
+  },
+  {
+   "title": "울산경찰청 불법사금융 1년 특별단속, 67명 검거",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "울산광역시"
+   ],
+   "url": "https://thealibrary.org/p/4f2e27c0-e1c0-4416-9406-4f4201a94c1b"
+  },
+  {
+   "title": "울산공항 활주로 제동시설 설치 지연",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "울산광역시"
+   ],
+   "url": "https://thealibrary.org/p/eda57cf0-1764-4123-a61c-0197d838e5fc"
+  },
+  {
+   "title": "울산시, 해킹 대비 정보시스템 42개 긴급 점검",
+   "type": "뉴스",
+   "date": "2026-11-18",
+   "about": [
+    "울산광역시"
+   ],
+   "url": "https://thealibrary.org/p/80639923-f533-46b8-bc26-c9400341e489"
+  },
+  {
+   "title": "원주 K-매운맛 페스티벌에 18만 2천여 명",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "원주시"
+   ],
+   "url": "https://thealibrary.org/p/895af763-7627-4b6f-abef-53d28b034cc7"
+  },
+  {
+   "title": "원주천 반려견 놀이터 「멍꿈자람」 개장",
+   "type": "뉴스",
+   "date": "2026-11-24",
+   "about": [
+    "원주시"
+   ],
+   "url": "https://thealibrary.org/p/6b575b75-a677-45fe-b142-6fea5537cc0b"
+  },
+  {
+   "title": "월드투어 「SHOW WHAT I AM」 앙코르, 2027년 1월 KSPO DOME",
+   "type": "콘서트",
+   "date": "2026-11-20",
+   "about": [
+    "IVE"
+   ],
+   "url": "https://thealibrary.org/p/92e3b379-f978-4a01-a0fa-74acfc73cb79"
+  },
+  {
+   "title": "웨스트빌리지 「그라시엘라」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Graciela"
+   ],
+   "url": "https://thealibrary.org/p/2bbea560-45f9-4502-b2f1-f1e7a7a238d8"
+  },
+  {
+   "title": "위엔터테인먼트 7인조 보이그룹, 팀 이름 공개",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "TNAGR"
+   ],
+   "url": "https://thealibrary.org/p/2a869627-35c4-4eeb-8092-4dea3eb243aa"
+  },
+  {
+   "title": "유니세프 한국위원회, 「AI」 소개 사과",
+   "type": "논란",
+   "date": "2026-11-20",
+   "about": [
+    "플레이브"
+   ],
+   "url": "https://thealibrary.org/p/1893da5c-c155-4d3f-b218-0cfe6201a2e1"
+  },
+  {
+   "title": "유튜브 첫 본격 콘텐츠 공개, 「시기상조 쓴소리도」",
+   "type": "새 영상",
+   "date": "2026-11-19",
+   "about": [
+    "조세호"
+   ],
+   "url": "https://thealibrary.org/p/af19f043-cc7d-4c10-9ae9-3b93c3f0bbdd"
+  },
+  {
+   "title": "유튜브서 서울대 어린이병원 20억 기부 사연 공개",
+   "type": "새 영상",
+   "date": "2026-11-19",
+   "about": [
+    "이승기"
+   ],
+   "url": "https://thealibrary.org/p/4749a0f8-0e35-4179-8a99-b1e8714c7e20"
+  },
+  {
+   "title": "윤리심판원, 27일 최민희 징계 심의",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "더불어민주당"
+   ],
+   "url": "https://thealibrary.org/p/af2e630a-61a9-48ff-8f40-3854c9cd80c6"
+  },
+  {
+   "title": "윤석열 디올백 재판부, 공소장 변경 요구",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/506bdb43-9a57-4ffc-bd29-714e89d5c927"
+  },
+  {
+   "title": "윤우진 전 용산세무서장 뇌물 사건 2심 무죄",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/4660e19b-e6f9-4645-a56c-4164044c20ee"
+  },
+  {
+   "title": "윤재옥·이만희, 국가시험 부정행위 제재 강화 법안 발의",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "국민의힘"
+   ],
+   "url": "https://thealibrary.org/p/83e2112f-71f7-445b-afb5-71e68f711f78"
+  },
+  {
+   "title": "윤하, 웹툰 OST 「필사적 필사」 발매",
+   "type": "OST",
+   "date": "2026-11-24",
+   "about": [
+    "전지적 독자 시점"
+   ],
+   "url": "https://thealibrary.org/p/97e142cf-22f4-4978-88c6-4a9ece8d0f1f"
+  },
+  {
+   "title": "의류수거함 신생아 시신 친모, 살인 혐의 추가돼 구속",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/cf8a7ce8-4cc9-4604-beee-daf4500c3ce8"
+  },
+  {
+   "title": "이 대통령 「한반도 현안은 우리가 주도해야」",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/78e50a78-75f8-4a2b-a728-48592b38b898"
+  },
+  {
+   "title": "이 대통령 지지율 40%, 민주 36%·국힘 28%",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "한국갤럽"
+   ],
+   "url": "https://thealibrary.org/p/4d020214-c825-4ffe-8918-4e70eb5aaf9f"
+  },
+  {
+   "title": "이강인, AFC 올해의 국제선수상 2회 연속 수상",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Atlético Madrid"
+   ],
+   "url": "https://thealibrary.org/p/bdff1d1f-51fd-4476-afed-12a6149e7bb2"
+  },
+  {
+   "title": "이민호, 버추얼 아이돌 된 게임회사 디렉터 차욱현 역",
+   "type": "출연 확정",
+   "date": "2026-11-20",
+   "about": [
+    "버츄얼 러브"
+   ],
+   "url": "https://thealibrary.org/p/7999a934-7dc2-4945-bea3-73407546e65d"
+  },
+  {
+   "title": "이우제, 신라 무사 소나 역으로 합류",
+   "type": "출연 확정",
+   "date": "2026-11-20",
+   "about": [
+    "문무"
+   ],
+   "url": "https://thealibrary.org/p/ed8cef7d-cce9-4965-a1d7-74bba757bcda"
+  },
+  {
+   "title": "이재근, KB금융지주 회장 선임",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "KB금융지주"
+   ],
+   "url": "https://thealibrary.org/p/345f43d4-2f92-4250-98af-6ea20ee10427"
+  },
+  {
+   "title": "이재명 대통령 「수출 1조 달러, 일본·영국도 못 이룬 위업」",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/aa83582b-525f-474f-a8af-41bc46a5960b"
+  },
+  {
+   "title": "인권위, 경기도 이민사회국 폐지에 이주민 보호 대책 주문",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/a81d9440-cdf9-4a84-9418-84c664ba8377"
+  },
+  {
+   "title": "인지장애 위장해 보험금 15억 챙긴 16명 송치",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/ea115834-87c4-4b04-8be8-6a1cb32efec2"
+  },
+  {
+   "title": "인천 송도서 「인천아트쇼」 개막",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "인천광역시"
+   ],
+   "url": "https://thealibrary.org/p/0d01898d-df8a-4a9b-a95a-289bb419282c"
+  },
+  {
+   "title": "일본 누적 스트리밍 100억 회, 해외 가수 처음",
+   "type": "주요 기록",
+   "date": "2026-11-20",
+   "about": [
+    "방탄소년단"
+   ],
+   "url": "https://thealibrary.org/p/a14af708-8895-4bd8-8bdf-01444a63d332"
+  },
+  {
+   "title": "일본 디너쇼 일반 예매 열어",
+   "type": "행사",
+   "date": "2026-11-20",
+   "about": [
+    "박유천"
+   ],
+   "url": "https://thealibrary.org/p/0ac5ba69-17a6-40d1-bf70-2c267e8e5209"
+  },
+  {
+   "title": "일본 회전초밥 스시로, 미국 첫 매장 타임스스퀘어에",
+   "type": "개장",
+   "date": "2026-11-19",
+   "about": [
+    "Sushiro Times Square"
+   ],
+   "url": "https://thealibrary.org/p/e4f63827-39b5-4e81-8949-001e1bcb7bc9"
+  },
+  {
+   "title": "임금 · 퇴직금 21억 체불 시리우스항공 대표 징역 2년",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "시리우스항공"
+   ],
+   "url": "https://thealibrary.org/p/6ae7a2be-dece-437b-a34d-4ea15a57c5c6"
+  },
+  {
+   "title": "임성근 전 해병대 1사단장, 징역 3년 확정에 재판소원",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/ffa6df91-e827-47a5-acfd-fa8e352aa788"
+  },
+  {
+   "title": "잇단 전산 장애 속 백악관 국가사이버국장 해임",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/acb69ac8-8831-4fe7-be5e-a95b1271335f"
+  },
+  {
+   "title": "자갈치현대화시장 조합, 부산시 상대 가처분 신청",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/9c25a51b-f302-4936-9b32-5fbda474deeb"
+  },
+  {
+   "title": "자작곡 「딸기」 발매",
+   "type": "싱글",
+   "date": "2026-11-20",
+   "about": [
+    "김다현"
+   ],
+   "url": "https://thealibrary.org/p/c5724ac4-993a-4970-b272-b4b906a0d34a"
+  },
+  {
+   "title": "장호항 정비사업 준공",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "삼척시"
+   ],
+   "url": "https://thealibrary.org/p/93a056df-e1b7-4866-9ec9-4ca715462e0f"
+  },
+  {
+   "title": "잭슨 파이브 말런 잭슨, 4년째 전립선암 4기 투병 공개",
+   "type": "뉴스",
+   "date": "2026-11-17",
+   "about": [
+    "Marlon Jackson"
+   ],
+   "url": "https://thealibrary.org/p/877dbaf4-8d3c-41b4-b521-2fa14d462d3a"
+  },
+  {
+   "title": "전 연인 차에 위치추적기 단 60대 체포, 구속영장 신청",
+   "type": "뉴스",
+   "date": "2026-11-18",
+   "about": [
+    "부평구"
+   ],
+   "url": "https://thealibrary.org/p/613351fe-eeff-4d5d-8425-8eeebdd59715"
+  },
+  {
+   "title": "전곡읍 양돈농장 불, 돼지 2천 마리가량 폐사",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "연천군"
+   ],
+   "url": "https://thealibrary.org/p/b6b6ac70-28e3-492c-8f0d-4689bee99e9d"
+  },
+  {
+   "title": "전북 11월 대설, 나무 쓰러짐 등 소방 안전조치 111건",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "전북특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/f5044703-3f5f-41b8-9107-650ecfeb04ac"
+  },
+  {
+   "title": "전북 수능 부정행위 12건, AI 관련 0건",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "전북특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/582e828a-b331-407e-b7a6-fc8fc5d2838d"
+  },
+  {
+   "title": "전북 자녀 둔 기혼 취업여성 8만 6천 명, 2년 연속 감소",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "전북특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/f484a8e1-522c-4aab-a9d6-305f34b51cd4"
+  },
+  {
+   "title": "전북 하수 속 독감 바이러스 5배로, 코로나19도 4주째 증가",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "전북특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/c4a31e84-a447-4aea-a9fd-2986ab7b3ef2"
+  },
+  {
+   "title": "전북도의회 행감서 도 산하기관 부실 운영 잇따라 드러나",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "전북특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/6de602a1-1bd7-4346-90c7-be336b95bc7f"
+  },
+  {
+   "title": "전북도의회, 지방의회법 연내 제정 촉구 퍼포먼스",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "전북특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/87f2c975-07c4-4516-8e0c-6c2efe83dce7"
+  },
+  {
+   "title": "전북선관위, 6·3 지방선거 도지사 후보 고발",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "전북특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/ad41c61c-aa0a-4214-9929-e4389a9e8798"
+  },
+  {
+   "title": "전자발찌 찬 아동 성범죄 전과 70대, 주거 침입 중 체포",
+   "type": "뉴스",
+   "date": "2026-11-16",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/e55538b8-589a-435b-aa8b-ffc6aeb4e070"
+  },
+  {
+   "title": "전주대 온라인 수강 서버 해킹, 16만 명 개인정보 유출",
+   "type": "뉴스",
+   "date": "2026-11-16",
+   "about": [
+    "전주대학교"
+   ],
+   "url": "https://thealibrary.org/p/eb35bcc9-9d4e-458b-b4cc-ff8280eeab9f"
+  },
+  {
+   "title": "정동영 장관, 스틸 주한미국대사 첫 접견·브런슨 사령관과 판문점 방문",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/04ed5a2d-3109-4fc1-99a6-2ed330d89c70"
+  },
+  {
+   "title": "정영두 김해시장 「호별 방문」 혐의 송치",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "김해시"
+   ],
+   "url": "https://thealibrary.org/p/16d3625d-1d42-4890-8168-a8552dbbbf21"
+  },
+  {
+   "title": "정의당 강원도당, 강릉 AI데이터센터 행정사무조사 촉구",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "정의당"
+   ],
+   "url": "https://thealibrary.org/p/7899f5cf-0442-437e-a8ae-ceb3dd0ed9c1"
+  },
+  {
+   "title": "정치후원금 강요 의혹 간부 2명 고발",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "서울교통공사"
+   ],
+   "url": "https://thealibrary.org/p/e1b0bb23-9358-42bb-8c47-f648775d9449"
+  },
+  {
+   "title": "제30회 파주장단콩축제 27~29일",
+   "type": "뉴스",
+   "date": "2026-11-27",
+   "about": [
+    "파주시"
+   ],
+   "url": "https://thealibrary.org/p/37a090cf-a512-4feb-bea7-d63db7276d02"
+  },
+  {
+   "title": "제41회 시상자 류승룡·김무열·지창욱·황인엽·고윤정",
+   "type": "행사",
+   "date": "2026-11-20",
+   "about": [
+    "골든디스크어워즈"
+   ],
+   "url": "https://thealibrary.org/p/11dea975-dadb-4a07-8477-318f15faa0c0"
+  },
+  {
+   "title": "제47회 여우주연상 후보 5명",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "청룡영화상"
+   ],
+   "url": "https://thealibrary.org/p/d1a12c10-2123-4f99-8526-bbd4ccb124b5"
+  },
+  {
+   "title": "제49회 시상식 12월 27일 CBS 방송",
+   "type": "개봉·방영",
+   "date": "2026-12-27",
+   "about": [
+    "Kennedy Center Honors"
+   ],
+   "url": "https://thealibrary.org/p/f4362d26-d62a-41cd-a5d2-03e30f6f31f8"
+  },
+  {
+   "title": "제4회 「베트남 문화 발전」 전국 언론상 시상",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Vietnam"
+   ],
+   "url": "https://thealibrary.org/p/fc6a9601-4d76-4188-b38b-60718b109dbc"
+  },
+  {
+   "title": "제네시스 G80 하이브리드 LA오토쇼에서 세계 첫 공개",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "제네시스"
+   ],
+   "url": "https://thealibrary.org/p/ed1b556c-7188-42a6-8dc1-a567cc8582da"
+  },
+  {
+   "title": "제주 1~10월 수출 9억4304만 달러, 첫 10억 달러 눈앞",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "제주특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/1cc8b93e-d137-4c63-b51e-d78cff861dda"
+  },
+  {
+   "title": "제주 수능 부정행위 3건, 1건은 스마트폰",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "제주특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/3e36133d-f732-4ec4-b094-20f7d1b24a7e"
+  },
+  {
+   "title": "제주 콩·메밀·녹두 수발아 피해, 정부·도 합동 점검",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "제주특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/639e0590-3f1e-438b-b4f7-81058f4fcada"
+  },
+  {
+   "title": "제주4·3 80주년 기념사업 방향, 전 국민 온라인 설문",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "제주특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/5abdf8c0-a3de-4935-8ae0-5dbb503570cc"
+  },
+  {
+   "title": "제천 첫 이동노동자 쉼터 「휴마루」 문 열어",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "제천시"
+   ],
+   "url": "https://thealibrary.org/p/4f54fe25-916c-4ca7-a631-b2dee70fb2d3"
+  },
+  {
+   "title": "조합원에 현금·과일 준 현직 조합장 고발",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "전남광주통합특별시"
+   ],
+   "url": "https://thealibrary.org/p/1ceaae03-fc3c-431c-a72c-923d234a18f8"
+  },
+  {
+   "title": "조희대 대법원장 탄핵 소추 당론 채택",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "더불어민주당"
+   ],
+   "url": "https://thealibrary.org/p/28867d64-7f16-430e-9402-9d3a3bda69e9"
+  },
+  {
+   "title": "진실화해위, 6·25 전후 강원 민간인 5명 희생 진실규명",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/f93263cf-6a4d-4d77-b1df-a32047e499da"
+  },
+  {
+   "title": "진주청년센터 배건네 본격 운영",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "진주시"
+   ],
+   "url": "https://thealibrary.org/p/cc1d2351-49fc-48f3-b8fa-64773a697351"
+  },
+  {
+   "title": "천안 수능 스마트안경 수험생 입건, 사용 시인",
+   "type": "경과",
+   "date": "2026-11-19",
+   "about": [
+    "천안시"
+   ],
+   "url": "https://thealibrary.org/p/a809cdce-ecc7-481c-8e92-c7c8e6c371e0"
+  },
+  {
+   "title": "천안 오피스텔 일본인 여성 살해 30대 구속기소",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/7e0422b1-0cc7-4d93-978f-70c4d8016d60"
+  },
+  {
+   "title": "철도노조 23일 준법투쟁 예고, 코레일 비상수송대책본부 가동",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/66e83ad1-7b54-4d92-96c6-7842be663d37"
+  },
+  {
+   "title": "첫 KSPO돔 단독 콘서트 첫날, 약 8천 관객",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "로이킴"
+   ],
+   "url": "https://thealibrary.org/p/44ec119a-bbb9-4dcc-a1e2-0eaf893ce39d"
+  },
+  {
+   "title": "첫 겨울 싱글 「Greedy」 콘셉트 포토",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "키스오브 라이프"
+   ],
+   "url": "https://thealibrary.org/p/e3df7757-dea2-4e7e-b3ea-147df284caf0"
+  },
+  {
+   "title": "첫 단독 내한공연, 고양 킨텍스",
+   "type": "콘서트",
+   "date": "2026-11-19",
+   "about": [
+    "5 Seconds of Summer"
+   ],
+   "url": "https://thealibrary.org/p/c185dd83-f355-4ac2-8ee4-b9cfb79f38c2"
+  },
+  {
+   "title": "청년공간 「오산청춘스팟」 4곳 추가 지정",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "오산시"
+   ],
+   "url": "https://thealibrary.org/p/aec66a6e-8cb6-4f83-92d6-f667ef81dd98"
+  },
+  {
+   "title": "청와대 「시험 공정성 회복 TF」 구성",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/05fab851-cd4d-469c-8669-704589ad9502"
+  },
+  {
+   "title": "청주시의회, 반도체 클러스터 청주 유치 건의안 채택",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "청주시"
+   ],
+   "url": "https://thealibrary.org/p/b351e5a2-8be4-4e66-9928-113a21c8695f"
+  },
+  {
+   "title": "청주시장, 민선9기 성과 30대 지표로 매년 공개",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "청주시"
+   ],
+   "url": "https://thealibrary.org/p/755a8934-58a7-4bd4-9439-2bd7f1bb77a2"
+  },
+  {
+   "title": "체이스 은행, 외부 업체 해킹으로 고객 이름·이메일 노출 가능성",
+   "type": "논란",
+   "date": "2026-11-19",
+   "about": [
+    "JPMorgan Chase"
+   ],
+   "url": "https://thealibrary.org/p/4affee02-f8fa-46d8-9eb6-3abeec651580"
+  },
+  {
+   "title": "첼시 「무제」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Mūje"
+   ],
+   "url": "https://thealibrary.org/p/c897afd9-972b-4276-a6ba-4d940095a3da"
+  },
+  {
+   "title": "총리 주재 수능 부정행위 대응 TF 첫 회의",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/afb624c5-2248-4c22-bb48-5f0572dc9d68"
+  },
+  {
+   "title": "최유진, 미혼모 사건 얽힌 나해주 역 합류",
+   "type": "출연 확정",
+   "date": "2026-11-20",
+   "about": [
+    "크래시 2"
+   ],
+   "url": "https://thealibrary.org/p/fda481ad-f998-42b3-ba02-9df48233be5b"
+  },
+  {
+   "title": "충남 눈 · 강풍에 제설차 전도, 2명 부상",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "충청남도"
+   ],
+   "url": "https://thealibrary.org/p/fbf75574-cb45-46c9-85c7-f86a7bb3d7ba"
+  },
+  {
+   "title": "충남 중등 임용시험 스마트안경 감독 강화",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "충청남도"
+   ],
+   "url": "https://thealibrary.org/p/6f0f47e6-7e7a-444c-81d4-35055eb83365"
+  },
+  {
+   "title": "충남교육청, 수능 감독관 민원·고소 법률 지원",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "충청남도"
+   ],
+   "url": "https://thealibrary.org/p/e6867ea7-c398-468e-9130-28c7c70d7ecb"
+  },
+  {
+   "title": "충북 수능 부정행위 최종 16건",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "충청북도"
+   ],
+   "url": "https://thealibrary.org/p/f38ad04b-f027-403e-b8b9-a4336a6a2822"
+  },
+  {
+   "title": "캘리포니아주 법무장관, 엔비디아에 조사 소환장",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Nvidia"
+   ],
+   "url": "https://thealibrary.org/p/6a553c8d-34a8-4151-ae1f-5a92511ad712"
+  },
+  {
+   "title": "컬리 큐레이터 1만699명 개인정보 유출",
+   "type": "뉴스",
+   "date": "2026-11-17",
+   "about": [
+    "컬리"
+   ],
+   "url": "https://thealibrary.org/p/bc358f3e-ea3e-4cf1-b04e-f86b7fc2fa45"
+  },
+  {
+   "title": "코스피 5.21% 급락한 4,869.96 마감, 코스피·코스닥 매도 사이드카",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/3a3e4708-9953-45bc-8663-b18ae4e9b894"
+  },
+  {
+   "title": "코인베이스, 2027년 상반기 자체 예측시장 계약 추진",
+   "type": "사업 진출",
+   "date": "2026-11-19",
+   "about": [
+    "Coinbase"
+   ],
+   "url": "https://thealibrary.org/p/66519aff-66e9-4f68-bdef-a2718a49dab7"
+  },
+  {
+   "title": "쿠팡 군수 성폭력 혐의 사건, 정식 수사로",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Kabupaten Kupang"
+   ],
+   "url": "https://thealibrary.org/p/d3ea8aa9-7450-497a-90fe-f89ce472d5a1"
+  },
+  {
+   "title": "털모자 삼킨 스타 하마 피오나 끝내 숨져",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Cincinnati Zoo and Botanical Garden"
+   ],
+   "url": "https://thealibrary.org/p/63e3e377-e9e2-4cde-8e47-6e8d6e833023"
+  },
+  {
+   "title": "텍사스 험블 맥도날드 안에서 총격, 1명 다침",
+   "type": "뉴스",
+   "date": "2026-11-18",
+   "about": [
+    "Texas"
+   ],
+   "url": "https://thealibrary.org/p/97020634-0ed9-41c8-bda4-ea6366b2ffd1"
+  },
+  {
+   "title": "텐도 나겐다 사장 영입",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "Proximity Media"
+   ],
+   "url": "https://thealibrary.org/p/e95df51c-038e-4e3e-88a7-5d0363fd1b24"
+  },
+  {
+   "title": "통합시, 7차 공항개발계획에 광주공항 이전·무안·여수 활주로 연장 반영 추진",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "전남광주통합특별시"
+   ],
+   "url": "https://thealibrary.org/p/b44d3104-ced0-4641-a317-a697bab406a6"
+  },
+  {
+   "title": "트럼프 「이란 결정 서두르지 않아」…CBS 「미 · 이스라엘군 공격 채비」",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/14012a04-b0f4-4fb4-9dfb-9c10fa023401"
+  },
+  {
+   "title": "트럼프, 유럽 정상들에 「우크라 재정 지원 끊어라」 요구 보도",
+   "type": "경과",
+   "date": "2026-11-19",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/5a673640-31a9-4bda-9cce-4d80c6df30dc"
+  },
+  {
+   "title": "트럼프, 젠슨 황 스캔들 직전 엔비디아 주식 사고팔아",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/18a708df-469a-4297-a4f8-2d26ffcab7b1"
+  },
+  {
+   "title": "파주FC 선수단, 두 달 임금 체불에 긴급 시위",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "파주 프런티어 FC"
+   ],
+   "url": "https://thealibrary.org/p/74bd3b6c-cfd4-4d76-a794-ae6d290d70cc"
+  },
+  {
+   "title": "펀치, OST 「리셋」 공개",
+   "type": "OST",
+   "date": "2026-11-20",
+   "about": [
+    "굿파트너 2"
+   ],
+   "url": "https://thealibrary.org/p/e32068eb-7d3c-4e82-96b8-bd09a602d73e"
+  },
+  {
+   "title": "평택제천고속도로 평택분기점 양방향 화물차 사고",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "평택시"
+   ],
+   "url": "https://thealibrary.org/p/1ad07bf4-1a13-417b-902a-f8f8c21a1ce8"
+  },
+  {
+   "title": "포틀랜드 「부두 도넛」 뉴욕 첫 매장 유니언 스퀘어에",
+   "type": "개장",
+   "date": "2026-11-19",
+   "about": [
+    "Voodoo Doughnut Union Square"
+   ],
+   "url": "https://thealibrary.org/p/047ee301-9863-4ac5-a00d-744268db7d77"
+  },
+  {
+   "title": "포항 환호공원 인근에 5성급 호텔·리조트, 4천800억 투자 협약",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "포항시"
+   ],
+   "url": "https://thealibrary.org/p/2c589bd7-8a50-4908-a0f9-97ae3bdf290c"
+  },
+  {
+   "title": "폴란드 「러 미사일 · 드론 영공 넘어와 추락, 의도적 도발」",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Poland"
+   ],
+   "url": "https://thealibrary.org/p/dfd0b914-87d0-4a5a-a644-bc0b1577b9dc"
+  },
+  {
+   "title": "푸틴 「얄타가 뭐가 나빴나」…우크라에 점령지 인정 요구",
+   "type": "경과",
+   "date": "2026-11-19",
+   "about": [
+    "Russia"
+   ],
+   "url": "https://thealibrary.org/p/5bdb38d9-6396-4e60-9d1e-18d12e894bae"
+  },
+  {
+   "title": "핑클 「화이트」 리메이크 스페셜 앨범",
+   "type": "싱글",
+   "date": "2026-12-02",
+   "about": [
+    "온앤오프"
+   ],
+   "url": "https://thealibrary.org/p/94d81897-9288-49cd-8a45-d0714094469e"
+  },
+  {
+   "title": "하노이 「모니아 카페」, 직원이 가짜 낙엽 뿌려 줄 서는 곳",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Monia Café"
+   ],
+   "url": "https://thealibrary.org/p/ed4b3816-cb0e-4b6d-a154-aabf7706f14f"
+  },
+  {
+   "title": "하청노조 지회장, 부상으로 52일 고공농성 중단",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "한화오션"
+   ],
+   "url": "https://thealibrary.org/p/879ceea7-b214-4994-aaa3-456958bc6b13"
+  },
+  {
+   "title": "한국 누적 관객 297만 명, 300만 돌파 앞둠",
+   "type": "흥행 기록",
+   "date": "2026-11-19",
+   "about": [
+    "Chiikawa the Movie: The Secret of the Mermaid Island"
+   ],
+   "url": "https://thealibrary.org/p/4301e483-09df-4bd3-8d92-a5359ac1c6ed"
+  },
+  {
+   "title": "한국, 유엔 전자정부 평가 12년 만에 세계 1위",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/2ab02068-5b58-443d-9f2b-0510a7f2bfdc"
+  },
+  {
+   "title": "한라산 삼각봉 14.5㎝ 눈, 전 탐방로 · 1100도로 통제",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "제주특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/47a437c3-d3ac-47e2-ae84-275025799b02"
+  },
+  {
+   "title": "한수원, 대우건설 컨소시엄과 체코 원전 시공 협약 종료",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "한국수력원자력"
+   ],
+   "url": "https://thealibrary.org/p/ea9638e0-59a8-46e9-91f5-22f673f5fabe"
+  },
+  {
+   "title": "항일독립운동 사적지 2곳에 로고라이트 설치",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "부천시"
+   ],
+   "url": "https://thealibrary.org/p/9e74cba1-3623-47e5-8210-e366f67e3b08"
+  },
+  {
+   "title": "해광호 추정 위치 확인, 수중 수색 병행",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "태안군"
+   ],
+   "url": "https://thealibrary.org/p/8085edf7-2963-45f9-a07b-ff4606b637f7"
+  },
+  {
+   "title": "해수면 상승 침수 대책 필요 섬 지구 11곳 선정",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "옹진군"
+   ],
+   "url": "https://thealibrary.org/p/3b859c68-7460-480d-af17-3e78c7ce56db"
+  },
+  {
+   "title": "행안부, 세종시 보통교부세 광역시 수준으로 산정",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/5b796eb8-af0c-4f9f-99f0-48716ce4c574"
+  },
+  {
+   "title": "허드슨 스퀘어 「흄」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Humm"
+   ],
+   "url": "https://thealibrary.org/p/813e82d4-73b2-493e-b043-d85a5bda954b"
+  },
+  {
+   "title": "허드슨 야즈 「엘더」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Elder"
+   ],
+   "url": "https://thealibrary.org/p/279c7360-a0fc-4725-b4af-cf34c54792e3"
+  },
+  {
+   "title": "허드슨 야즈 「인디엔 NYC」, 미쉐린 가이드 뉴욕 추천 목록에",
+   "type": "수상",
+   "date": "2026-11-18",
+   "about": [
+    "Indienne NYC"
+   ],
+   "url": "https://thealibrary.org/p/e7681c27-f9f7-4dd1-b08d-eaf36bce6ace"
+  },
+  {
+   "title": "현대 전기 SUV 「네이라」 인니 사전 계약, 3억 8,800만 루피아부터",
+   "type": "출시",
+   "date": "2026-11-20",
+   "about": [
+    "Hyundai Neira"
+   ],
+   "url": "https://thealibrary.org/p/eabb29f3-a40f-4d53-a5d6-6b0f0fdeeca3"
+  },
+  {
+   "title": "환경미화원 숨지게 한 음주 뺑소니 50대 구속 송치",
+   "type": "경과",
+   "date": "2026-11-20",
+   "about": [
+    "광명시"
+   ],
+   "url": "https://thealibrary.org/p/3a9e056e-fdaa-4fe9-ad4c-74077d9d4ca8"
+  },
+  {
+   "title": "황정아 의원실 「AI가 세무사 회계학 만점」, 고득점자 33배",
+   "type": "뉴스",
+   "date": "2026-11-20",
+   "about": [
+    "더불어민주당"
+   ],
+   "url": "https://thealibrary.org/p/fb966b35-104b-4db0-967a-355564128f1f"
+  },
+  {
+   "title": "휘닉스파크·모나용평 22일 개장, 예정보다 앞당겨",
+   "type": "뉴스",
+   "date": "2026-11-22",
+   "about": [
+    "평창군"
+   ],
+   "url": "https://thealibrary.org/p/b7af5b58-7f88-4bde-b0fc-5dace5fefb45"
+  },
+  {
+   "title": "흥국생명-GS칼텍스 경기 중 쓰러진 70대 관중 끝내 숨져",
+   "type": "뉴스",
+   "date": "2026-11-19",
+   "about": [
+    "인천 흥국생명 핑크스파이더스"
+   ],
+   "url": "https://thealibrary.org/p/e570a5c1-5858-4ce3-b3c1-f5a8367d110f"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "A2O LITE 보라",
+   "category": "인물",
+   "disambig": "대한민국의 가수, A2O LITE 멤버",
+   "url": "https://thealibrary.org/p/0b18b9bd-a80b-458d-be37-8a1e86a63031"
+  },
+  {
+   "name": "ALLDAY PROJECT",
+   "category": "단체",
+   "disambig": "대한민국의 5인조 혼성 그룹(올데이 프로젝트), 더블랙레이블 소속",
+   "url": "https://thealibrary.org/p/78bae1ec-48bb-4312-b4ca-369fe67efaec"
+  },
+  {
+   "name": "Alibaba Group",
+   "category": "단체",
+   "disambig": "중국 최대 전자상거래 기업(항저우, CEO 우융밍)",
+   "url": "https://thealibrary.org/p/c9d870c3-ea69-4ab0-b0b5-0ee7b0a8f354"
+  },
+  {
+   "name": "Andy Garcia",
+   "category": "인물",
+   "disambig": "쿠바 태생 미국의 배우",
+   "url": "https://thealibrary.org/p/e8dea976-d428-494e-b934-3fba7343abee"
+  },
+  {
+   "name": "BBC",
+   "category": "단체",
+   "disambig": "영국 공영 방송사(British Broadcasting Corporation)",
+   "url": "https://thealibrary.org/p/1c6f5958-c4c1-4e5a-8923-d401d280c83e"
+  },
+  {
+   "name": "BYD 자동차",
+   "category": "허브",
+   "disambig": "BYD의 자동차",
+   "url": "https://thealibrary.org/p/79118323-39c2-4ffe-9115-d6d73670a529"
+  },
+  {
+   "name": "Bacio di Latte",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 웨스트빌리지의 카페",
+   "url": "https://thealibrary.org/p/41a68d33-9bef-4011-8c1d-992646072bc7"
+  },
+  {
+   "name": "Bad Bunny",
+   "category": "인물",
+   "disambig": "푸에르토리코의 래퍼 · 가수",
+   "url": "https://thealibrary.org/p/6c2a7248-4f88-44a0-800a-543f51f0321e"
+  },
+  {
+   "name": "Bandai Namco Filmworks",
+   "category": "단체",
+   "disambig": "일본 애니메이션 제작 · 배급사(옛 선라이즈 등 통합)",
+   "url": "https://thealibrary.org/p/71c9ab1f-cfde-49c1-b222-2d5ead59b499"
+  },
+  {
+   "name": "Barbara Mandrell",
+   "category": "인물",
+   "disambig": "미국의 컨트리 가수",
+   "url": "https://thealibrary.org/p/abc6c22d-62bd-4da9-998f-26a7cd1fd3e3"
+  },
+  {
+   "name": "Border Town",
+   "category": "장소",
+   "disambig": "뉴욕 브루클린의 음식점",
+   "url": "https://thealibrary.org/p/da600f5d-1a04-4bce-ae5b-18e5d31ba135"
+  },
+  {
+   "name": "Boston University",
+   "category": "단체",
+   "disambig": "미국 매사추세츠주 보스턴의 사립 연구 중심 대학(BU)",
+   "url": "https://thealibrary.org/p/c8f746ad-1c0f-46b7-8d9e-15963f6c7668"
+  },
+  {
+   "name": "Cardi B",
+   "category": "인물",
+   "disambig": "미국의 래퍼",
+   "url": "https://thealibrary.org/p/13388543-e2df-4c0f-a978-6d6be31bc1ce"
+  },
+  {
+   "name": "Cincinnati Zoo and Botanical Garden",
+   "category": "장소",
+   "disambig": "신시내티의 동물원",
+   "url": "https://thealibrary.org/p/509fbc33-ea6e-4763-afa9-dfe9313149bc"
+  },
+  {
+   "name": "Coinbase",
+   "category": "단체",
+   "disambig": "미국 최대 암호화폐 거래소 Coinbase Global(나스닥 상장)",
+   "url": "https://thealibrary.org/p/47fbe786-3fea-4c30-bcfd-5fd6007104f9"
+  },
+  {
+   "name": "Connor Wood",
+   "category": "인물",
+   "disambig": "미국 코미디언 · 팟캐스터, 「Brooke and Connor Make a Podcast」",
+   "url": "https://thealibrary.org/p/e4e05140-a522-4d66-a4dc-4dbc9ab194ef"
+  },
+  {
+   "name": "Daniel Humm",
+   "category": "인물",
+   "disambig": "스위스 출신 뉴욕 셰프, 일레븐 매디슨 파크",
+   "url": "https://thealibrary.org/p/ab930fb3-fac4-46f7-aa88-6f57c90103f1"
+  },
+  {
+   "name": "Danny Robins",
+   "category": "인물",
+   "disambig": "영국 작가 · 방송인, 「Uncanny」 · 연극 「2:22 A Ghost Story」",
+   "url": "https://thealibrary.org/p/cc7d0d52-2eee-4a70-a7c0-83773349b924"
+  },
+  {
+   "name": "David Foster",
+   "category": "인물",
+   "disambig": "캐나다의 음반 프로듀서 · 작곡가",
+   "url": "https://thealibrary.org/p/16121924-e2f3-4010-8831-fe55fa33d8f5"
+  },
+  {
+   "name": "David Mamet",
+   "category": "인물",
+   "disambig": "미국의 극작가 · 영화감독",
+   "url": "https://thealibrary.org/p/e552f839-6356-4c75-b620-f5543c4771ff"
+  },
+  {
+   "name": "Denza B5",
+   "category": "제품",
+   "disambig": "BYD 의 플러그인 하이브리드 오프로드 SUV(중국명 方程豹 豹5)",
+   "url": "https://thealibrary.org/p/ac777db2-5515-4845-92a1-6900378ac061"
+  },
+  {
+   "name": "Ditto",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 유니언 스퀘어의 음식점",
+   "url": "https://thealibrary.org/p/cf64e09c-42e4-401d-8f1f-e5afd0038ad0"
+  },
+  {
+   "name": "Elder",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 허드슨 야드의 음식점",
+   "url": "https://thealibrary.org/p/c277bf13-4936-47a8-a414-e841403c5af0"
+  },
+  {
+   "name": "Elle Fanning",
+   "category": "인물",
+   "disambig": "미국의 배우",
+   "url": "https://thealibrary.org/p/05d59aae-d78b-492e-9279-337d624e2ba8"
+  },
+  {
+   "name": "Etsushi Toyokawa",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/fa0e1866-4156-4376-a7db-26bcd025f64e"
+  },
+  {
+   "name": "Foo Fighters",
+   "category": "단체",
+   "disambig": "데이브 그롤이 1994년 시애틀에서 만든 미국 록 밴드",
+   "url": "https://thealibrary.org/p/b3ad4dfe-3d9c-4ee9-8a35-17fac844eca1"
+  },
+  {
+   "name": "Francis Lawrence",
+   "category": "인물",
+   "disambig": "미국의 영화감독",
+   "url": "https://thealibrary.org/p/9c57d3e8-2add-4e80-b809-0e950368dfe0"
+  },
+  {
+   "name": "Gabrielle Creevy",
+   "category": "인물",
+   "disambig": "웨일스 배우, 「In My Skin」 · 「The Guest」",
+   "url": "https://thealibrary.org/p/9d328800-5d37-4ab8-afc0-c083f7a29ae3"
+  },
+  {
+   "name": "Garnet",
+   "category": "장소",
+   "disambig": "뉴욕 브루클린 브루클린하이츠의 음식점",
+   "url": "https://thealibrary.org/p/d6802ee5-91ba-4ac6-b9b0-7575093f6914"
+  },
+  {
+   "name": "Gelora Bung Karno Madya Stadium",
+   "category": "장소",
+   "disambig": "자카르타 탄아방의 경기장",
+   "url": "https://thealibrary.org/p/ab4d87a9-36d4-426a-8dcd-c5c43021078d"
+  },
+  {
+   "name": "George Lam",
+   "category": "인물",
+   "disambig": "홍콩 가수 · 배우, 칸토팝 대표 가수(1987 「敢愛敢做」)",
+   "url": "https://thealibrary.org/p/47d9a8b6-0383-4f8b-9c0b-fe8b73b1c12b"
+  },
+  {
+   "name": "Go Ayano",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/14b3265a-53a4-42c6-82ce-1b88eefc356e"
+  },
+  {
+   "name": "Gwen Stefani",
+   "category": "인물",
+   "disambig": "미국 가수, 노 다웃 보컬",
+   "url": "https://thealibrary.org/p/717aa147-6339-498c-ab36-a8edcc9ce832"
+  },
+  {
+   "name": "HD현대에너지솔루션",
+   "category": "단체",
+   "disambig": "HD현대 계열 태양광 셀·모듈 기업",
+   "url": "https://thealibrary.org/p/1b924426-f9fd-461e-a1c4-200fdcae8507"
+  },
+  {
+   "name": "Harry Shum Jr.",
+   "category": "인물",
+   "disambig": "미국 배우 · 댄서, 「글리」 마이크 창",
+   "url": "https://thealibrary.org/p/a6335a16-89ba-4116-98d4-9d497845d82c"
+  },
+  {
+   "name": "Haruki Murakami",
+   "category": "인물",
+   "disambig": "일본의 소설가",
+   "url": "https://thealibrary.org/p/d6c18bba-37a2-419a-82d8-919b6ce97588"
+  },
+  {
+   "name": "Hitoshi Ōne",
+   "category": "인물",
+   "disambig": "일본의 영화 · 드라마 감독",
+   "url": "https://thealibrary.org/p/ed3ac19e-5a83-45aa-ac93-2f8ca58cdf00"
+  },
+  {
+   "name": "Hiyori Sakurada",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/70e5f692-5306-4eb8-a5f3-6a317b1d6ad9"
+  },
+  {
+   "name": "Hollywood Burbank Airport",
+   "category": "장소",
+   "disambig": "버뱅크의 공항",
+   "url": "https://thealibrary.org/p/bc0875d7-1084-494e-ab69-7c412b5bb905"
+  },
+  {
+   "name": "Humm",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 허드슨 스퀘어의 음식점",
+   "url": "https://thealibrary.org/p/54d16bfa-1851-4e86-9c3f-30b72bbad9cd"
+  },
+  {
+   "name": "Hyundai Neira",
+   "category": "제품",
+   "disambig": "현대자동차 7인승 전기 SUV, 인도네시아 치카랑 공장 생산(2026)",
+   "url": "https://thealibrary.org/p/b3fe9da2-80e2-4e83-b81b-3e905b12b2f4"
+  },
+  {
+   "name": "ICE BSD",
+   "category": "장소",
+   "disambig": "탕에랑 파게당안의 전시·컨벤션센터",
+   "url": "https://thealibrary.org/p/9516328c-6fdd-4a8c-88be-50d3763c3cf6"
+  },
+  {
+   "name": "Indienne NYC",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 허드슨 야드의 음식점",
+   "url": "https://thealibrary.org/p/0f1a064e-c55f-420f-8053-d8838ff17a6b"
+  },
+  {
+   "name": "Invincible",
+   "category": "작품",
+   "disambig": "로버트 커크먼 만화가 원작인 프라임 비디오 성인 애니메이션(2021~)",
+   "url": "https://thealibrary.org/p/e242c682-0f57-4c39-830e-8b1fec0edaa7"
+  },
+  {
+   "name": "J.K. Simmons",
+   "category": "인물",
+   "disambig": "미국 배우, 「위플래시」로 아카데미 남우조연상",
+   "url": "https://thealibrary.org/p/3250528e-b4fc-490e-af31-e28e1490949b"
+  },
+  {
+   "name": "JPMorgan Chase",
+   "category": "단체",
+   "disambig": "미국 최대 은행(투자은행 JP모건)",
+   "url": "https://thealibrary.org/p/9f150a9d-ccd5-46bb-b47d-b174a1acbc49"
+  },
+  {
+   "name": "JX",
+   "category": "단체",
+   "disambig": "김재중 · 김준수의 2인조 유닛(동방신기 · JYJ 출신)",
+   "url": "https://thealibrary.org/p/e33677e7-f4bc-4765-a69d-d06339d9543f"
+  },
+  {
+   "name": "James Taylor",
+   "category": "인물",
+   "disambig": "미국 싱어송라이터, 「Fire and Rain」",
+   "url": "https://thealibrary.org/p/8ce670fe-3949-40a3-9edb-a3a5624e84f8"
+  },
+  {
+   "name": "Jenna Johnson",
+   "category": "인물",
+   "disambig": "미국 댄서, 「댄싱 위드 더 스타」 프로 댄서",
+   "url": "https://thealibrary.org/p/738db1aa-6342-4e82-baf7-6a28eb81a57c"
+  },
+  {
+   "name": "Jesse Plemons",
+   "category": "인물",
+   "disambig": "미국의 배우",
+   "url": "https://thealibrary.org/p/70eab222-9e62-4a95-8250-6e52d3c70bfe"
+  },
+  {
+   "name": "Joseph Zada",
+   "category": "인물",
+   "disambig": "오스트레일리아의 배우",
+   "url": "https://thealibrary.org/p/71be8d8f-d5bb-40ae-b51d-37e12bf87a8f"
+  },
+  {
+   "name": "KB금융지주",
+   "category": "단체",
+   "disambig": "KB국민은행 등을 거느린 한국 금융지주회사, 본사 서울 여의도",
+   "url": "https://thealibrary.org/p/fc4a80c9-7aea-40c0-be82-843c0d956660"
+  },
+  {
+   "name": "Kalshi",
+   "category": "단체",
+   "disambig": "미국 뉴욕의 예측시장 거래소(Kalshi Inc.)",
+   "url": "https://thealibrary.org/p/898dce9e-0635-4def-9bd0-e5a6ea72265f"
+  },
+  {
+   "name": "Kappo Sono",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 미드타운의 음식점",
+   "url": "https://thealibrary.org/p/ec6655a6-411d-4778-996f-92ccd790270b"
+  },
+  {
+   "name": "Keigo Higashino",
+   "category": "인물",
+   "disambig": "일본의 추리 소설가",
+   "url": "https://thealibrary.org/p/2a69af61-a36d-4df3-9ab7-e0214a88ae60"
+  },
+  {
+   "name": "Kelly Fu",
+   "category": "인물",
+   "disambig": "홍콩 TVB 배우, 「玫瑰戰爭」 출연",
+   "url": "https://thealibrary.org/p/92c305de-9a88-4d78-8e65-f8ec8bf10733"
+  },
+  {
+   "name": "Kennedy Center Honors",
+   "category": "작품",
+   "disambig": "미국 케네디센터 공연예술 공로상 시상식(1978~, CBS 중계)",
+   "url": "https://thealibrary.org/p/b66f8baf-f5f5-46ef-8ad0-f4865d4790b4"
+  },
+  {
+   "name": "Kento Yamazaki",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/8b56ab10-0107-4387-9347-5bb78b6ced98"
+  },
+  {
+   "name": "Komeito",
+   "category": "단체",
+   "disambig": "일본 정당 공명당(公明党), 창가학회가 지지 기반",
+   "url": "https://thealibrary.org/p/97c60da3-0798-4ab8-9026-3fad915744a1"
+  },
+  {
+   "name": "Kota Nomura",
+   "category": "인물",
+   "disambig": "일본의 배우",
+   "url": "https://thealibrary.org/p/514aed3c-e64a-4a9e-93cf-ed939c8d8238"
+  },
+  {
+   "name": "LG헬로비전",
+   "category": "단체",
+   "disambig": "대한민국의 케이블TV·알뜰폰 회사(LG유플러스 자회사)",
+   "url": "https://thealibrary.org/p/0bfbe9bc-c7ad-4109-83cc-d33a31788c38"
+  },
+  {
+   "name": "LL Cool J",
+   "category": "인물",
+   "disambig": "미국 래퍼 · 배우, 「NCIS: LA」 샘 해나",
+   "url": "https://thealibrary.org/p/7997c5bf-0a75-4fb1-9dbf-54c603df1bf1"
+  },
+  {
+   "name": "Lana Del Rey",
+   "category": "인물",
+   "disambig": "미국의 싱어송라이터",
+   "url": "https://thealibrary.org/p/c38c0f80-3f5a-4633-a571-fff284fe773f"
+  },
+  {
+   "name": "Lee & Man Paper",
+   "category": "단체",
+   "disambig": "홍콩 증시 상장 중국 제지사(理文造紙), 베트남 껀터에 공장",
+   "url": "https://thealibrary.org/p/08d6cc2c-0945-4997-8770-322fee9960b4"
+  },
+  {
+   "name": "Levant",
+   "category": "장소",
+   "disambig": "뉴욕 퀸스 애스토리아의 음식점",
+   "url": "https://thealibrary.org/p/d59eedbe-8127-476d-b89c-733ad83b4b67"
+  },
+  {
+   "name": "Little Banchan Shop",
+   "category": "장소",
+   "disambig": "뉴욕 퀸스 롱아일랜드시티의 음식점",
+   "url": "https://thealibrary.org/p/14b53e8a-72cc-475c-80cd-09fa47ce0f8e"
+  },
+  {
+   "name": "Llerena Finsbury Park",
+   "category": "장소",
+   "disambig": "런던 이즐링턴의 음식점",
+   "url": "https://thealibrary.org/p/c5ec47f6-4728-4ba6-bfe4-2c643fdf0c4f"
+  },
+  {
+   "name": "Los Angeles FC",
+   "category": "단체",
+   "disambig": "미국 MLS 축구 구단(LAFC), 손흥민 소속",
+   "url": "https://thealibrary.org/p/b23fe7f3-f1cc-4466-b5f1-56026cb08bd2"
+  },
+  {
+   "name": "Lufthansa",
+   "category": "단체",
+   "disambig": "독일 국적 항공사(루프트한자 그룹 중심 항공사)",
+   "url": "https://thealibrary.org/p/2232885f-c325-40d1-a0b4-b323999b5a16"
+  },
+  {
+   "name": "Mamoru Oshii",
+   "category": "인물",
+   "disambig": "일본의 애니메이션 · 영화감독",
+   "url": "https://thealibrary.org/p/e27e399b-b895-46b1-ad96-18233c504725"
+  },
+  {
+   "name": "Marlon Jackson",
+   "category": "인물",
+   "disambig": "미국 가수, 잭슨 파이브 멤버(마이클 잭슨의 형)",
+   "url": "https://thealibrary.org/p/e71e885c-367c-4a38-b6de-cb113c8f6092"
+  },
+  {
+   "name": "Matthew Rhys",
+   "category": "인물",
+   "disambig": "영국 웨일스의 배우",
+   "url": "https://thealibrary.org/p/fbb110cf-49f2-4c2c-8f03-c2c51626e759"
+  },
+  {
+   "name": "Maura Higgins",
+   "category": "인물",
+   "disambig": "아일랜드 방송인 · 모델, 「러브 아일랜드」 출신",
+   "url": "https://thealibrary.org/p/0a07baae-92d0-4783-a801-b1e2f468aba2"
+  },
+  {
+   "name": "Michael Socha",
+   "category": "인물",
+   "disambig": "영국 배우, 「This Is England」 · 「Being Human」",
+   "url": "https://thealibrary.org/p/7cb5caf6-6959-470c-831a-e8d6ee44fd03"
+  },
+  {
+   "name": "Michelin Guide",
+   "category": "단체",
+   "disambig": "프랑스 타이어 회사 미쉐린이 1900년부터 내는 식당 · 호텔 평가서",
+   "url": "https://thealibrary.org/p/3404aaf7-0a45-4a4e-8039-cf5648673601"
+  },
+  {
+   "name": "Miyuki Sawashiro",
+   "category": "인물",
+   "disambig": "일본의 성우",
+   "url": "https://thealibrary.org/p/7769b6a9-2b62-45ec-b340-176f6f72f7cf"
+  },
+  {
+   "name": "Monia Café",
+   "category": "장소",
+   "disambig": "하노이 하이바쯩의 카페",
+   "url": "https://thealibrary.org/p/6a06b844-a38f-40e6-924a-967f67eb8639"
+  },
+  {
+   "name": "Mūje",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 첼시의 음식점",
+   "url": "https://thealibrary.org/p/9744f670-9b62-4888-8e24-f05c96ab0d5c"
+  },
+  {
+   "name": "New Orleans Jazz & Heritage Festival",
+   "category": "단체",
+   "disambig": "미국 뉴올리언스에서 해마다 4~5월 열리는 음악 축제(Jazz Fest)와 그 비영리 재단",
+   "url": "https://thealibrary.org/p/d3e726bc-481b-4af3-927a-5021c54ecfc3"
+  },
+  {
+   "name": "Nikki Glaser",
+   "category": "인물",
+   "disambig": "미국의 코미디언",
+   "url": "https://thealibrary.org/p/2c78db76-c9f8-4852-a310-41f43b6be04a"
+  },
+  {
+   "name": "Noury",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 소호의 술집",
+   "url": "https://thealibrary.org/p/f786208d-e283-45b3-9717-bcc677996e11"
+  },
+  {
+   "name": "Or'esh",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 소호의 음식점",
+   "url": "https://thealibrary.org/p/58bf51b8-2eec-435e-aa9e-683e54ad8d2d"
+  },
+  {
+   "name": "Oriana",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 놀리타의 음식점",
+   "url": "https://thealibrary.org/p/372a1112-6d46-4de0-84a2-4f2d882868f4"
+  },
+  {
+   "name": "Original Pantry Cafe",
+   "category": "장소",
+   "disambig": "로스앤젤레스의 음식점",
+   "url": "https://thealibrary.org/p/8d6fc73a-8b3a-4548-b567-bb0d7b578430"
+  },
+  {
+   "name": "Osteria Centrale",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 그랜드 센트럴의 음식점",
+   "url": "https://thealibrary.org/p/cba6f15e-4743-43e4-9083-ec5b4653323b"
+  },
+  {
+   "name": "Owen Cooper",
+   "category": "인물",
+   "disambig": "영국의 배우",
+   "url": "https://thealibrary.org/p/7559233c-03a1-4f6d-a20e-d8029b569128"
+  },
+  {
+   "name": "PUPPET SUNSUN STORE",
+   "category": "장소",
+   "disambig": "시부야구의 상점",
+   "url": "https://thealibrary.org/p/1706fe49-a46a-482a-a30c-66eb5c3a50d1"
+  },
+  {
+   "name": "Paul Anka",
+   "category": "인물",
+   "disambig": "캐나다의 가수 · 작곡가",
+   "url": "https://thealibrary.org/p/b5b09b09-f0cf-4a79-9d66-4e058b4c1e9c"
+  },
+  {
+   "name": "Playboi Carti",
+   "category": "인물",
+   "disambig": "미국의 래퍼",
+   "url": "https://thealibrary.org/p/b9886aff-24f6-4a7c-9c61-4a717579bfab"
+  },
+  {
+   "name": "Presumed Innocent",
+   "category": "작품",
+   "disambig": "애플 TV 법정 스릴러 앤솔러지 시리즈(2024~, 데이비드 E. 켈리) — 1990년 영화 아님",
+   "url": "https://thealibrary.org/p/9b340e01-fa93-4b4c-bf8d-2ab6d1182c35"
+  },
+  {
+   "name": "Proximity Media",
+   "category": "단체",
+   "disambig": "라이언 쿠글러 · 진지 쿠글러 · 세브 오하니안이 세운 미국 영화 · TV 제작사",
+   "url": "https://thealibrary.org/p/ace7a29a-bee6-4187-bd8f-f1adf1fdac7a"
+  },
+  {
+   "name": "Rachel Brosnahan",
+   "category": "인물",
+   "disambig": "미국의 배우",
+   "url": "https://thealibrary.org/p/c1b2b4e0-c020-4c68-adba-4c0d1c3cc74e"
+  },
+  {
+   "name": "Raising Cane's",
+   "category": "단체",
+   "disambig": "미국 루이지애나주 배턴루지의 치킨 핑거 체인",
+   "url": "https://thealibrary.org/p/f0674a03-4982-4199-857a-87b479e77bce"
+  },
+  {
+   "name": "Robert Kirkman",
+   "category": "인물",
+   "disambig": "미국 만화 작가, 「워킹 데드」 · 「인빈서블」 공동 창작",
+   "url": "https://thealibrary.org/p/002e6428-4c2f-4511-a9fd-437af226be64"
+  },
+  {
+   "name": "Rosario Dawson",
+   "category": "인물",
+   "disambig": "미국의 배우",
+   "url": "https://thealibrary.org/p/f5d91179-6e6e-4e4b-bc53-d1ba7306848a"
+  },
+  {
+   "name": "Roscioli",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 소호의 음식점",
+   "url": "https://thealibrary.org/p/fa347545-59e1-4c88-8eb5-f8f994c56ac0"
+  },
+  {
+   "name": "Ryan Coogler",
+   "category": "인물",
+   "disambig": "미국의 영화감독 · 각본가",
+   "url": "https://thealibrary.org/p/78752443-0c2d-4588-a059-821534659cac"
+  },
+  {
+   "name": "Sandra Oh",
+   "category": "인물",
+   "disambig": "캐나다 · 미국 배우, 「그레이 아나토미」 크리스티나 양",
+   "url": "https://thealibrary.org/p/985e4caf-2a4f-43eb-9869-0f7ca5ff8baf"
+  },
+  {
+   "name": "Semaf",
+   "category": "단체",
+   "disambig": "스페인 철도 기관사 노동조합",
+   "url": "https://thealibrary.org/p/cbf870fe-33fb-41fb-a7d9-4be751cd7b94"
+  },
+  {
+   "name": "Shunchangyuan Wine & Spirits",
+   "category": "단체",
+   "disambig": "중국 광저우 충화구의 과일주 회사(리치주 · 매실주)",
+   "url": "https://thealibrary.org/p/8f76dc5c-1ee5-4326-898b-eb3b12cacdf1"
+  },
+  {
+   "name": "Shunta Sono",
+   "category": "인물",
+   "disambig": "일본의 배우 · 가수, M!LK 멤버",
+   "url": "https://thealibrary.org/p/7936141a-8eaa-4f61-908b-00eb156b5a8d"
+  },
+  {
+   "name": "Shōhei Manabe",
+   "category": "인물",
+   "disambig": "일본 만화가, 「闇金ウシジマくん」 「九条の大罪」",
+   "url": "https://thealibrary.org/p/46055759-d00b-4379-a6f3-a0c6cba2627d"
+  },
+  {
+   "name": "Skybound Entertainment",
+   "category": "단체",
+   "disambig": "로버트 커크먼이 세운 미국 엔터테인먼트 회사(「워킹 데드」 「인빈서블」)",
+   "url": "https://thealibrary.org/p/ee66ffd9-ac45-4ae5-8e22-473dcf24dabd"
+  },
+  {
+   "name": "Steven Yeun",
+   "category": "인물",
+   "disambig": "한국계 미국 배우, 「인빈서블」 마크 그레이슨 목소리",
+   "url": "https://thealibrary.org/p/8558a6d6-16fe-4b4c-9091-b7c4d05bbbf4"
+  },
+  {
+   "name": "TNAGR",
+   "category": "단체",
+   "disambig": "위엔터테인먼트의 7인조 다국적 보이그룹(티네이저), 데뷔 준비 중",
+   "url": "https://thealibrary.org/p/7664ce73-077c-4130-bd60-6e948503f9dc"
+  },
+  {
+   "name": "Tatyana Ali",
+   "category": "인물",
+   "disambig": "미국 배우 · 가수, 「벨에어의 프레시 프린스」 애슐리 뱅크스",
+   "url": "https://thealibrary.org/p/f594641e-2a5d-457e-8e0d-fa31e140c938"
+  },
+  {
+   "name": "The Beatles",
+   "category": "단체",
+   "disambig": "영국 리버풀 출신 록 밴드(1960~1970)",
+   "url": "https://thealibrary.org/p/f393c005-27f8-4b9c-acd6-ef2d90ee102b"
+  },
+  {
+   "name": "The Prisoner",
+   "category": "작품",
+   "disambig": "1967년 영국 ITV 드라마(패트릭 맥구핸 제작 · 주연)",
+   "url": "https://thealibrary.org/p/3ca0917a-8c2d-4cd1-ba31-f4f2453d9182"
+  },
+  {
+   "name": "The Rolling Stones",
+   "category": "단체",
+   "disambig": "영국 런던에서 결성한 록 밴드(1962~)",
+   "url": "https://thealibrary.org/p/b4678093-4330-45d0-b114-f700a378e7ce"
+  },
+  {
+   "name": "The Tonic Bar by Erewhon",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼 소호의 카페",
+   "url": "https://thealibrary.org/p/4359e6e0-77eb-4927-bfe7-71c447142f7b"
+  },
+  {
+   "name": "The Traitors: New Blood",
+   "category": "작품",
+   "disambig": "미국 NBC 리얼리티 예능, 「The Traitors」 일반인판(2026~, 진행 앨런 커밍)",
+   "url": "https://thealibrary.org/p/01caba08-fa38-455e-bc7b-03c775ba0c81"
+  },
+  {
+   "name": "The Who",
+   "category": "단체",
+   "disambig": "1964년 런던에서 결성한 영국 록 밴드(로저 돌트리 · 피트 타운센드)",
+   "url": "https://thealibrary.org/p/fe6c2b16-e80e-4e54-974b-0662065305b0"
+  },
+  {
+   "name": "The Witch Farm",
+   "category": "작품",
+   "disambig": "대니 로빈스 팟캐스트를 옮긴 BBC One 4부작 초자연 드라마(2026)",
+   "url": "https://thealibrary.org/p/93571dd4-6175-467e-b7c6-f8de246cb19f"
+  },
+  {
+   "name": "Tiernan & Sons",
+   "category": "장소",
+   "disambig": "런던 이즐링턴의 음식점",
+   "url": "https://thealibrary.org/p/5f4fefe4-3457-49ac-b85b-07929d7fdd6a"
+  },
+  {
+   "name": "Travis Scott",
+   "category": "인물",
+   "disambig": "미국의 래퍼 · 프로듀서",
+   "url": "https://thealibrary.org/p/d2c2ecff-7141-49ba-babb-70c7ab8979a7"
+  },
+  {
+   "name": "Tōru Hotohara",
+   "category": "인물",
+   "disambig": "일본 개그맨 · MC, 「アメトーーク!」 진행",
+   "url": "https://thealibrary.org/p/07bd6919-6dee-4b21-830f-dfe0ec6c51fc"
+  },
+  {
+   "name": "Ujung Kulon National Park",
+   "category": "장소",
+   "disambig": "반튼주 판데글랑의 국립공원",
+   "url": "https://thealibrary.org/p/dca47597-50d5-4da5-907d-ccb42261647c"
+  },
+  {
+   "name": "Yoyo Chen",
+   "category": "인물",
+   "disambig": "홍콩 TVB 배우, 「玫瑰戰爭」 출연",
+   "url": "https://thealibrary.org/p/e8297422-bc9e-41af-811c-a775b01817e4"
+  },
+  {
+   "name": "Yōichi Okano",
+   "category": "인물",
+   "disambig": "일본 개그맨(피ン 예능인), 전 「巨匠」",
+   "url": "https://thealibrary.org/p/3729801a-603c-4d50-a3fc-e7abe9515945"
+  },
+  {
+   "name": "この世は戦う価値がある",
+   "category": "작품",
+   "disambig": "2027년 1월기 후지TV 목요극장 드라마, 사쿠라다 히요리 주연 · 고다마 하쓰미 만화 원작",
+   "url": "https://thealibrary.org/p/f12f6add-b8db-4f99-87c0-39058610cbcf"
+  },
+  {
+   "name": "さらばの合法オークション",
+   "category": "작품",
+   "disambig": "ABEMA 예능(2026-11-11~, MC 森田哲矢), 인맥으로 모은 물건을 경매하는 대결",
+   "url": "https://thealibrary.org/p/a9616aae-a488-443f-b779-68a20b789e44"
+  },
+  {
+   "name": "さらば青春の光",
+   "category": "단체",
+   "disambig": "일본 개그 콤비(森田哲矢 · 東ブクロ), 2008년 결성",
+   "url": "https://thealibrary.org/p/09565720-da3a-4af9-a867-59bdcf107f6f"
+  },
+  {
+   "name": "アメトーーク!",
+   "category": "작품",
+   "disambig": "TV아사히 토크 예능(2003~, MC 蛍原徹)",
+   "url": "https://thealibrary.org/p/a0d537ff-a824-42a5-b665-d9d44903f851"
+  },
+  {
+   "name": "ジャングルポケット",
+   "category": "단체",
+   "disambig": "요시모토흥업 소속 일본 개그 그룹(太田博久 · おたけ), 2024년 10월부터 콤비",
+   "url": "https://thealibrary.org/p/73a546f1-8717-42c7-bd63-7721b59e7ce1"
+  },
+  {
+   "name": "不可抗力のI LOVE YOU",
+   "category": "작품",
+   "disambig": "2027-03-05 개봉 일본 연애 영화(쇼치쿠 배급), 호시노 미즈키 만화 원작 · 노무라 고타 · 가미사카 주리 주연",
+   "url": "https://thealibrary.org/p/9a9e3a5f-d45e-47c9-b804-91aba9e1e990"
+  },
+  {
+   "name": "善光寺表参道 たき澤 新橋",
+   "category": "장소",
+   "disambig": "도쿄 미나토구의 음식점",
+   "url": "https://thealibrary.org/p/5f91f1a1-62af-4831-bf7a-a1726f71f892"
+  },
+  {
+   "name": "地面師たち",
+   "category": "작품",
+   "disambig": "넷플릭스 일본 드라마(2024, 영어 Tokyo Swindlers), 오네 히토시 감독 · 신조 고 소설 원작",
+   "url": "https://thealibrary.org/p/b3283b68-cb7c-4083-849f-10fa9170f413"
+  },
+  {
+   "name": "殺人の門",
+   "category": "작품",
+   "disambig": "2027-02-19 개봉 일본 영화(도호 · KADOKAWA 배급), 히가시노 게이고 소설 원작 · 야마자키 겐토 · 마쓰시타 고헤이 주연",
+   "url": "https://thealibrary.org/p/59f03dc3-a4a0-466f-bc09-8308bc6cc51c"
+  },
+  {
+   "name": "装甲騎兵ボトムズ 灰色の魔女",
+   "category": "작품",
+   "disambig": "2026-11-20 개봉 일본 극장 애니 2부작(오시이 마모루 감독, 선라이즈 50주년)",
+   "url": "https://thealibrary.org/p/991abd1c-cacc-45b5-9981-b0cd2391822e"
+  },
+  {
+   "name": "青山あら井",
+   "category": "장소",
+   "disambig": "도쿄 미나토구의 음식점",
+   "url": "https://thealibrary.org/p/79c401f9-c302-4b12-8ac7-5283426e1144"
+  },
+  {
+   "name": "가로세로연구소",
+   "category": "단체",
+   "disambig": "김세의가 대표인 대한민국 유튜브 채널(가세연)",
+   "url": "https://thealibrary.org/p/1c0153fd-6333-4226-ac2c-8d020543f526"
+  },
+  {
+   "name": "가호",
+   "category": "작품",
+   "disambig": "무라카미 하루키 장편소설(2026, 신초샤, 한국어판 2026년 10월 문학동네)",
+   "url": "https://thealibrary.org/p/6925f6e0-1c13-4461-9b91-3b49acf2176a"
+  },
+  {
+   "name": "강원대학교",
+   "category": "단체",
+   "disambig": "강원특별자치도 춘천시에 본교를 둔 국립대학교(거점국립대)",
+   "url": "https://thealibrary.org/p/904901c2-fb8a-45eb-9548-0815339f199d"
+  },
+  {
+   "name": "강지우",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/7d689dcf-a113-4cc2-9b6f-8a6748a2a2b8"
+  },
+  {
+   "name": "고아성",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/ce07e6ab-89d9-4ca5-a4d0-443c1822cba0"
+  },
+  {
+   "name": "골든디스크어워즈",
+   "category": "작품",
+   "disambig": "1986년 시작한 대한민국 음악 시상식(JTBC 중계)",
+   "url": "https://thealibrary.org/p/b51eee59-f7ad-4c9e-998d-dc0b0bb12fb0"
+  },
+  {
+   "name": "국제신문",
+   "category": "단체",
+   "disambig": "부산의 지역 일간지(1947년 창간)",
+   "url": "https://thealibrary.org/p/f489c78e-c836-407f-84f8-187858538e3e"
+  },
+  {
+   "name": "김무열",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/86e9150d-da36-47d3-a05e-813cc2b8b0af"
+  },
+  {
+   "name": "넥슨",
+   "category": "단체",
+   "disambig": "한국 게임 기업 넥슨코리아(프랑스 코뮌 Nexon 과 다름)",
+   "url": "https://thealibrary.org/p/aa29bd50-6ed3-4188-84e6-e66f708a8eda"
+  },
+  {
+   "name": "넷마블",
+   "category": "단체",
+   "disambig": "한국 게임 기업",
+   "url": "https://thealibrary.org/p/d9ca44a3-8d59-4839-9377-db22056aa512"
+  },
+  {
+   "name": "대전신세계 아트앤사이언스",
+   "category": "장소",
+   "disambig": "대전 유성구의 백화점",
+   "url": "https://thealibrary.org/p/497ea75b-2bd0-46ec-86ad-9e1b459b9bf0"
+  },
+  {
+   "name": "뤼튼",
+   "category": "단체",
+   "disambig": "한국 AI 기업 뤼튼테크놀로지스(대표 이세영), 지스타 2026 주 후원사",
+   "url": "https://thealibrary.org/p/9ac13ff0-d75a-4df8-9572-b1a840b58c3c"
+  },
+  {
+   "name": "모나용평",
+   "category": "장소",
+   "disambig": "평창군의 스키장·리조트",
+   "url": "https://thealibrary.org/p/97e1067a-85a2-4421-b562-bc28c5939c69"
+  },
+  {
+   "name": "박성광",
+   "category": "인물",
+   "disambig": "대한민국의 코미디언",
+   "url": "https://thealibrary.org/p/642df281-3a09-4312-a54e-d84c1a8d2af9"
+  },
+  {
+   "name": "샘 킴",
+   "category": "인물",
+   "disambig": "대한민국의 셰프",
+   "url": "https://thealibrary.org/p/3bf5a9c6-3f51-43d6-880a-deb474be5908"
+  },
+  {
+   "name": "송상현광장",
+   "category": "장소",
+   "disambig": "부산진구의 광장",
+   "url": "https://thealibrary.org/p/99d9baab-ee41-4786-a32c-14e961ae3afe"
+  },
+  {
+   "name": "수원 KT 소닉붐",
+   "category": "단체",
+   "disambig": "KBL 프로농구 구단(수원 kt)",
+   "url": "https://thealibrary.org/p/e6fd6516-d8d6-49f1-8133-c867d4ca323e"
+  },
+  {
+   "name": "스토리제이컴퍼니",
+   "category": "단체",
+   "disambig": "대한민국의 배우 매니지먼트사(오연서·김태희·서인국 소속)",
+   "url": "https://thealibrary.org/p/5fc4e8ed-d954-42d2-bd95-77aa62ae56e6"
+  },
+  {
+   "name": "스튜디오앤뉴",
+   "category": "단체",
+   "disambig": "대한민국의 드라마 제작사, NEW 계열",
+   "url": "https://thealibrary.org/p/e3b71d45-51ac-4619-8d28-09c7933c6c2b"
+  },
+  {
+   "name": "시리우스항공",
+   "category": "단체",
+   "disambig": "2020년 부산에서 설립된 항공화물 운송사, 미취항",
+   "url": "https://thealibrary.org/p/ac3ccfa2-122c-4ab5-8dd8-9c4d4e109516"
+  },
+  {
+   "name": "에이아이스페라",
+   "category": "단체",
+   "disambig": "AI로 사이버 위협을 탐지·분석하는 대한민국 보안 업체(크리미널IP 개발)",
+   "url": "https://thealibrary.org/p/aefb628f-b7d0-4aaf-ac19-e00f686b7fea"
+  },
+  {
+   "name": "오연서",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/acc03528-0e3d-4b6a-8277-6fec128421a6"
+  },
+  {
+   "name": "오유진",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/0db7f90d-645f-45dc-9203-79a1506b57e0"
+  },
+  {
+   "name": "오호항",
+   "category": "장소",
+   "disambig": "고성군의 어항",
+   "url": "https://thealibrary.org/p/1600acff-c61f-4b12-ba80-8da20d420170"
+  },
+  {
+   "name": "온앤오프",
+   "category": "단체",
+   "disambig": "대한민국의 6인조 보이그룹(ONF), 케이아이엔터테인먼트 소속",
+   "url": "https://thealibrary.org/p/d61a7336-88de-4fdb-a58f-3e41c3fae2d5"
+  },
+  {
+   "name": "울산공항",
+   "category": "장소",
+   "disambig": "울산 북구의 공항",
+   "url": "https://thealibrary.org/p/3c14d1b7-374f-4c81-b1e3-d939b2919cc6"
+  },
+  {
+   "name": "이사배",
+   "category": "인물",
+   "disambig": "대한민국의 메이크업 아티스트, 유튜버",
+   "url": "https://thealibrary.org/p/03a5ec0d-025b-4db4-9072-1d27ef929aa1"
+  },
+  {
+   "name": "이우제",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/587355ff-6f9b-4781-9089-2b82626029e8"
+  },
+  {
+   "name": "인천 흥국생명 핑크스파이더스",
+   "category": "단체",
+   "disambig": "대한민국의 배구 구단",
+   "url": "https://thealibrary.org/p/5f50350a-ce7c-4d41-b71e-b92eed8f9837"
+  },
+  {
+   "name": "임정식",
+   "category": "인물",
+   "disambig": "대한민국 셰프, 정식당(서울 · 뉴욕) 오너 셰프",
+   "url": "https://thealibrary.org/p/27c64f20-1786-4671-905a-14dd08408949"
+  },
+  {
+   "name": "장호항",
+   "category": "장소",
+   "disambig": "삼척시의 어항",
+   "url": "https://thealibrary.org/p/4bbc750a-f63e-475b-a540-e088dfea971b"
+  },
+  {
+   "name": "전국교직원노동조합",
+   "category": "단체",
+   "disambig": "대한민국 교원 노동조합(전교조)",
+   "url": "https://thealibrary.org/p/ddc7a4b6-76a9-4d89-b4a7-7949d4863bca"
+  },
+  {
+   "name": "전주대학교",
+   "category": "단체",
+   "disambig": "전북 전주시 완산구의 사립 종합대학",
+   "url": "https://thealibrary.org/p/1f7a5210-7803-4a97-988f-f4f6056811ed"
+  },
+  {
+   "name": "정샘물",
+   "category": "인물",
+   "disambig": "대한민국의 메이크업 아티스트",
+   "url": "https://thealibrary.org/p/997cdf99-eeca-4cae-b61d-a6fefd8b1b96"
+  },
+  {
+   "name": "정의당",
+   "category": "단체",
+   "disambig": "대한민국의 진보 정당(2012년 창당)",
+   "url": "https://thealibrary.org/p/2619d203-ed2a-45f6-999b-ff64009dff7b"
+  },
+  {
+   "name": "종묘",
+   "category": "장소",
+   "disambig": "종로구의 조선 왕실 사당",
+   "url": "https://thealibrary.org/p/4d617ccd-a478-4bc9-870d-22fa3dbf6b56"
+  },
+  {
+   "name": "컬리",
+   "category": "단체",
+   "disambig": "온라인 장보기 「마켓컬리」 운영사, 대표 김슬아",
+   "url": "https://thealibrary.org/p/37704919-fe9d-4b0d-a342-4069b73b40fd"
+  },
+  {
+   "name": "키옥시아",
+   "category": "단체",
+   "disambig": "일본 낸드플래시 메모리 기업(옛 도시바 메모리)",
+   "url": "https://thealibrary.org/p/01afaf94-3ab2-4e62-9007-b94bcc9bc84b"
+  },
+  {
+   "name": "태양",
+   "category": "인물",
+   "disambig": "대한민국의 가수, 빅뱅 멤버",
+   "url": "https://thealibrary.org/p/d10a3371-5acc-4f03-909f-a67af9dc8c7f"
+  },
+  {
+   "name": "티파니앤코",
+   "category": "단체",
+   "disambig": "미국 주얼리 브랜드 Tiffany & Co.(LVMH 소유)",
+   "url": "https://thealibrary.org/p/93fa6889-8691-499c-96a3-95f2e766da8c"
+  },
+  {
+   "name": "펀치",
+   "category": "인물",
+   "disambig": "대한민국의 가수",
+   "url": "https://thealibrary.org/p/60252259-f489-435a-b654-7d18dd747bb9"
+  },
+  {
+   "name": "한국교원단체총연합회",
+   "category": "단체",
+   "disambig": "대한민국 최대 교원단체(교총)",
+   "url": "https://thealibrary.org/p/a307cbc3-8d4b-427d-b8b2-208240973fe4"
+  },
+  {
+   "name": "한솔테크닉스",
+   "category": "단체",
+   "disambig": "한솔그룹 계열 전자부품·태양광 모듈 기업",
+   "url": "https://thealibrary.org/p/f3e10865-bb75-4c22-9981-567b339c1b54"
+  },
+  {
+   "name": "한화솔루션",
+   "category": "단체",
+   "disambig": "한화그룹의 화학·태양광(큐셀) 기업, 본사 서울 중구",
+   "url": "https://thealibrary.org/p/ef48f9eb-e690-4c98-b1bf-842540de4404"
+  },
+  {
+   "name": "한화호텔앤드리조트",
+   "category": "단체",
+   "disambig": "한화 계열 호텔·리조트 회사(대표 최석진)",
+   "url": "https://thealibrary.org/p/fe48f926-a83f-4586-be0f-5923a65d9d6a"
+  },
+  {
+   "name": "현대자동차 자동차",
+   "category": "허브",
+   "disambig": "현대자동차의 자동차",
+   "url": "https://thealibrary.org/p/91368866-bced-423c-a650-335835d87d73"
+  },
+  {
+   "name": "황인엽",
+   "category": "인물",
+   "disambig": "대한민국의 배우",
+   "url": "https://thealibrary.org/p/a68ec231-1b08-4f4b-856c-829801648169"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-11-22T01:42:33+00:00"
+}

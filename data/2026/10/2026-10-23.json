@@ -1,0 +1,552 @@
+{
+ "date": "2026-10-23",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 48,
+  "new_planets": 17,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "2026 고양동물교감 치유문화제",
+   "type": "행사",
+   "date": "2026-10-24",
+   "about": [
+    "고양시"
+   ],
+   "url": "https://thealibrary.org/p/3216e3c7-879d-4d9e-97c5-3a4f933687ee"
+  },
+  {
+   "title": "2026 남산둘레길 가을소풍",
+   "type": "행사",
+   "date": "2026-11-01",
+   "about": [
+    "중구"
+   ],
+   "url": "https://thealibrary.org/p/a780e5ca-d6a2-457f-ad72-041b2c29b9bb"
+  },
+  {
+   "title": "2026 사천에어쇼",
+   "type": "축제",
+   "date": "2026-10-22",
+   "about": [
+    "사천시"
+   ],
+   "url": "https://thealibrary.org/p/42538a24-a228-472a-b6a6-2835f8c4cd00"
+  },
+  {
+   "title": "2026 사하로프상 수상",
+   "type": "수상",
+   "date": "2026-10-22",
+   "about": [
+    "International Criminal Court"
+   ],
+   "url": "https://thealibrary.org/p/bdeca202-d20c-42c2-80be-c472e09cfb5d"
+  },
+  {
+   "title": "2026 성남동 커피 페스티벌",
+   "type": "축제",
+   "date": "2026-10-30",
+   "about": [
+    "성남동"
+   ],
+   "url": "https://thealibrary.org/p/eb371b7d-95db-4460-b5ad-d57d24d21313"
+  },
+  {
+   "title": "2026 세대 통합 트레킹 대회",
+   "type": "행사",
+   "date": "2026-11-14",
+   "about": [
+    "원주시"
+   ],
+   "url": "https://thealibrary.org/p/b38ea8b3-354f-460e-8aec-0c5230a7bb67"
+  },
+  {
+   "title": "2026 아리랑 기공 축제",
+   "type": "행사",
+   "date": "2026-10-25",
+   "about": [
+    "종로구"
+   ],
+   "url": "https://thealibrary.org/p/db77727c-a084-40db-8025-c6d0021ddd40"
+  },
+  {
+   "title": "2026 양구 인문학 축제",
+   "type": "축제",
+   "date": "2026-10-24",
+   "about": [
+    "양구군"
+   ],
+   "url": "https://thealibrary.org/p/1842b093-e5cc-4e40-aa55-2ed558ee4846"
+  },
+  {
+   "title": "2026 이사부와 독도왔섬",
+   "type": "행사",
+   "date": "2026-10-24",
+   "about": [
+    "삼척시"
+   ],
+   "url": "https://thealibrary.org/p/0601eb00-9cde-44fe-bf12-c2e3dbf98018"
+  },
+  {
+   "title": "2026 제주마축제",
+   "type": "축제",
+   "date": "2026-10-24",
+   "about": [
+    "애월읍"
+   ],
+   "url": "https://thealibrary.org/p/f52967d8-0b37-433d-bca0-a1d136fa0731"
+  },
+  {
+   "title": "2026 충북직업교육종합축제",
+   "type": "축제",
+   "date": "2026-10-22",
+   "about": [
+    "동부창고"
+   ],
+   "url": "https://thealibrary.org/p/659dd7b7-1c98-4dce-b713-c434d53253d8"
+  },
+  {
+   "title": "2026 탄소중립 흙 살리기 박람회",
+   "type": "행사",
+   "date": "2026-10-23",
+   "about": [
+    "구례군"
+   ],
+   "url": "https://thealibrary.org/p/6696e861-2f68-4eb1-b7a5-c37aac7a5d4d"
+  },
+  {
+   "title": "2026 하노이 한국 돌담길 문화축제",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "Vietnam"
+   ],
+   "url": "https://thealibrary.org/p/35b1b5d2-89a9-4503-9062-05fce95d5ff7"
+  },
+  {
+   "title": "2026 하노이 한국 돌담길 문화축제 출연",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "QWER"
+   ],
+   "url": "https://thealibrary.org/p/a3feeb37-e721-4ea9-b277-8e0834db1f26"
+  },
+  {
+   "title": "2026 하노이 한국 돌담길 문화축제 출연",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "실리카겔"
+   ],
+   "url": "https://thealibrary.org/p/0e78e08a-c118-47e1-b7f8-d51737d730ff"
+  },
+  {
+   "title": "2026 하반기 IFS 프랜차이즈 창업 · 산업 박람회",
+   "type": "행사",
+   "date": "2026-10-22",
+   "about": [
+    "코엑스"
+   ],
+   "url": "https://thealibrary.org/p/edb47b65-adaa-4468-8225-59d47c685a35"
+  },
+  {
+   "title": "2028 FIFA 여자 클럽 월드컵 개최국 선정",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/ab964eb1-42c9-44ad-ad90-412fd817baaf"
+  },
+  {
+   "title": "8년 만의 전국투어",
+   "type": "투어",
+   "date": "2026-12-05",
+   "about": [
+    "플라이투더스카이"
+   ],
+   "url": "https://thealibrary.org/p/c7fb6e72-9aa0-4e92-bd4a-32a25d316532"
+  },
+  {
+   "title": "SUPERSTAR",
+   "type": "앨범",
+   "date": "2026-11-09",
+   "about": [
+    "A2O SOUL"
+   ],
+   "url": "https://thealibrary.org/p/2ec33382-5eaa-4896-8d7d-82f642dc0c48"
+  },
+  {
+   "title": "TV조선 「자랑할 개」 MC",
+   "type": "출연 확정",
+   "date": "2026-10-22",
+   "about": [
+    "한혜진"
+   ],
+   "url": "https://thealibrary.org/p/c2750ed6-1c3e-4739-a8fd-d3938fcd9d5a"
+  },
+  {
+   "title": "TV조선 「자랑할 개」 MC",
+   "type": "출연 확정",
+   "date": "2026-10-22",
+   "about": [
+    "허경환"
+   ],
+   "url": "https://thealibrary.org/p/de4e04aa-26d3-4a4e-bf91-1a967f1d8c7f"
+  },
+  {
+   "title": "YG플러스와 음원 · 음반 유통 계약",
+   "type": "협업",
+   "date": "2026-10-22",
+   "about": [
+    "FNC엔터테인먼트"
+   ],
+   "url": "https://thealibrary.org/p/ff25b1f7-58c2-49b9-baa9-bcd37e6fab5a"
+  },
+  {
+   "title": "tvN 「언내추럴」 주연 확정",
+   "type": "출연 확정",
+   "date": "2026-10-22",
+   "about": [
+    "윤아"
+   ],
+   "url": "https://thealibrary.org/p/fcd40619-c24c-4036-a00e-6ab6361cd012"
+  },
+  {
+   "title": "tvN 「언내추럴」 주연 확정",
+   "type": "출연 확정",
+   "date": "2026-10-22",
+   "about": [
+    "이진욱"
+   ],
+   "url": "https://thealibrary.org/p/a8498fdc-7c7e-442c-9c38-f9abc0e7ffbe"
+  },
+  {
+   "title": "가정법",
+   "type": "싱글",
+   "date": "2026-10-22",
+   "about": [
+    "버벌진트"
+   ],
+   "url": "https://thealibrary.org/p/41893e4b-fb44-4a79-a3da-679f5a2db4c5"
+  },
+  {
+   "title": "경남수목원 단풍축제",
+   "type": "축제",
+   "date": "2026-10-31",
+   "about": [
+    "진주시"
+   ],
+   "url": "https://thealibrary.org/p/b43314db-fec3-48dc-96bc-f6e95cf51b3e"
+  },
+  {
+   "title": "국립김해숲체원 운영 시작",
+   "type": "뉴스",
+   "date": "2026-11-01",
+   "about": [
+    "김해시"
+   ],
+   "url": "https://thealibrary.org/p/e4a38b64-27b2-4990-bff7-e135123f53cb"
+  },
+  {
+   "title": "넷플릭스 「천천히 강렬하게」 12월 11일 공개",
+   "type": "출연 확정",
+   "date": "2026-12-11",
+   "about": [
+    "송혜교"
+   ],
+   "url": "https://thealibrary.org/p/ef79476e-7906-47e7-8303-0178ba1a3bed"
+  },
+  {
+   "title": "넷플릭스 「천천히 강렬하게」 12월 11일 공개",
+   "type": "출연 확정",
+   "date": "2026-12-11",
+   "about": [
+    "공유"
+   ],
+   "url": "https://thealibrary.org/p/5f91c621-2025-4465-a446-6ab26df0e232"
+  },
+  {
+   "title": "넷플릭스 「천천히 강렬하게」 12월 11일 공개",
+   "type": "뉴스",
+   "date": "2026-12-11",
+   "about": [
+    "노희경"
+   ],
+   "url": "https://thealibrary.org/p/9f64ee65-919b-4534-af2f-1362a30251ce"
+  },
+  {
+   "title": "데뷔 6주년 팬미팅 「마이 보고 싶다 아이가」",
+   "type": "팬미팅",
+   "date": "2026-11-28",
+   "about": [
+    "aespa"
+   ],
+   "url": "https://thealibrary.org/p/bc5642b4-72ed-47e8-9c50-0cb57cb9e43d"
+  },
+  {
+   "title": "라나 누세이베 유엔 사무총장 출마",
+   "type": "뉴스",
+   "date": "2026-10-21",
+   "about": [
+    "United Arab Emirates"
+   ],
+   "url": "https://thealibrary.org/p/ae73d7f9-806a-47bd-911c-75f95a856eb3"
+  },
+  {
+   "title": "모두가 아는 이야기",
+   "type": "앨범",
+   "date": "2026-10-23",
+   "about": [
+    "허클베리핀"
+   ],
+   "url": "https://thealibrary.org/p/bc25ad42-7dcf-471b-82b5-4408cc5300c1"
+  },
+  {
+   "title": "비 에이비 오",
+   "type": "앨범",
+   "date": "2026-10-22",
+   "about": [
+    "바보"
+   ],
+   "url": "https://thealibrary.org/p/0d96ba50-43c5-43c3-89fb-b9501b9e0981"
+  },
+  {
+   "title": "샤몬다 바이러스 첫 사람 감염 보고",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/1ff6c1e2-4060-4d7d-831f-ba474895136c"
+  },
+  {
+   "title": "서초책있는거리 10월 북캠핑",
+   "type": "행사",
+   "date": "2026-10-24",
+   "about": [
+    "서초구"
+   ],
+   "url": "https://thealibrary.org/p/a7536c53-0392-4bef-a5a8-a3e1a3a8f128"
+  },
+  {
+   "title": "시네마",
+   "type": "싱글",
+   "date": "2026-11-09",
+   "about": [
+    "위댐보이즈"
+   ],
+   "url": "https://thealibrary.org/p/ff63b5b8-d9b5-427b-ada8-62504d9db555"
+  },
+  {
+   "title": "시짱(티베트) 나취 규모 7.0 지진",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "China"
+   ],
+   "url": "https://thealibrary.org/p/64ced4ce-d67c-4091-800d-ff8c379a9eb2"
+  },
+  {
+   "title": "영화 「구름이 구르미」 주연 확정",
+   "type": "출연 확정",
+   "date": "2026-10-22",
+   "about": [
+    "다현"
+   ],
+   "url": "https://thealibrary.org/p/d9a60931-177b-47b5-a1a5-889d27405bf1"
+  },
+  {
+   "title": "영화 「구름이 구르미」 주연 확정",
+   "type": "출연 확정",
+   "date": "2026-10-22",
+   "about": [
+    "차우민"
+   ],
+   "url": "https://thealibrary.org/p/e18ebf61-f5c2-4036-a53c-fda90f5c0a27"
+  },
+  {
+   "title": "전국 법원 전산망 장애",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/384b629a-d89d-45d6-acaf-6255ff1edf57"
+  },
+  {
+   "title": "제11회 강서구 다문화 축제",
+   "type": "축제",
+   "date": "2026-10-24",
+   "about": [
+    "강서구"
+   ],
+   "url": "https://thealibrary.org/p/a1def9c8-b8ca-422a-a180-a2f049eff5b8"
+  },
+  {
+   "title": "제5회 연천율무축제",
+   "type": "축제",
+   "date": "2026-10-23",
+   "about": [
+    "연천군"
+   ],
+   "url": "https://thealibrary.org/p/a331b5d5-0e64-48b8-8402-f0448525f5de"
+  },
+  {
+   "title": "죽변해안스카이레일 차례로 재개장",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "울진군"
+   ],
+   "url": "https://thealibrary.org/p/038d0285-dd6d-496d-a66e-76442bd2d91f"
+  },
+  {
+   "title": "차티스가르 버스 사고",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "India"
+   ],
+   "url": "https://thealibrary.org/p/8aede8da-87ec-4213-aad2-8cf2f5ee49b5"
+  },
+  {
+   "title": "캐나다와 자유무역협정 협상 시작",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "Turkey"
+   ],
+   "url": "https://thealibrary.org/p/c527fb93-cc96-427c-a93c-eb73d6ebccc0"
+  },
+  {
+   "title": "튀르키예와 자유무역협정 협상 시작",
+   "type": "뉴스",
+   "date": "2026-10-22",
+   "about": [
+    "Canada"
+   ],
+   "url": "https://thealibrary.org/p/3615722c-0196-4527-92fd-df9353fe3695"
+  },
+  {
+   "title": "한탄강 물윗길 은하수교~송대소 임시 개방",
+   "type": "뉴스",
+   "date": "2026-10-31",
+   "about": [
+    "철원군"
+   ],
+   "url": "https://thealibrary.org/p/f373b88a-c39f-4895-8507-687131c1bc06"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "버벌진트",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/8c43d601-b7e9-4662-bf53-60d01c47a4ec"
+  },
+  {
+   "name": "한혜진",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/35316486-9ff5-4f42-b730-1ba3f0dde517"
+  },
+  {
+   "name": "허경환",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/8597191f-66b9-4a37-b3b7-80658ee566b8"
+  },
+  {
+   "name": "차우민",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/9381e971-de35-43b3-98f7-08078e863bdf"
+  },
+  {
+   "name": "QWER",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/5504ee2e-1b09-4291-b5a5-aa7eb5086685"
+  },
+  {
+   "name": "실리카겔",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/20f9e4bc-5789-45d8-8716-45cab3aae8ae"
+  },
+  {
+   "name": "International Criminal Court",
+   "category": "단체",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/76c76a24-d3d5-49b3-b83b-5346a186e258"
+  },
+  {
+   "name": "A2O SOUL",
+   "category": "단체",
+   "disambig": "한국의 보이그룹",
+   "url": "https://thealibrary.org/p/2a5b8f75-33fc-4022-af95-96dbb2442f41"
+  },
+  {
+   "name": "FNC엔터테인먼트",
+   "category": "단체",
+   "disambig": "한국의 연예기획사",
+   "url": "https://thealibrary.org/p/9448ae0c-9508-4484-be10-38a6f868e297"
+  },
+  {
+   "name": "공유",
+   "category": "인물",
+   "disambig": "한국의 배우",
+   "url": "https://thealibrary.org/p/50e7baeb-01a5-4dbf-8b71-3771332b3e82"
+  },
+  {
+   "name": "노희경",
+   "category": "인물",
+   "disambig": "한국의 드라마 작가",
+   "url": "https://thealibrary.org/p/5f8026c3-ab43-4c21-bedb-df6e0436692c"
+  },
+  {
+   "name": "바보",
+   "category": "단체",
+   "disambig": "한국의 가면 밴드",
+   "url": "https://thealibrary.org/p/543a82f1-8824-4b6a-bce0-1da716b0d5dc"
+  },
+  {
+   "name": "송혜교",
+   "category": "인물",
+   "disambig": "한국의 배우",
+   "url": "https://thealibrary.org/p/39fbe6ee-511e-45b1-be77-62774586aa7c"
+  },
+  {
+   "name": "위댐보이즈",
+   "category": "단체",
+   "disambig": "한국의 퍼포먼스 크루",
+   "url": "https://thealibrary.org/p/8dbb9edf-2eb5-467c-93ec-a62737d8c4a9"
+  },
+  {
+   "name": "이진욱",
+   "category": "인물",
+   "disambig": "한국의 배우",
+   "url": "https://thealibrary.org/p/9a910480-9c4a-4ebe-8858-36b198aa9f94"
+  },
+  {
+   "name": "플라이투더스카이",
+   "category": "단체",
+   "disambig": "한국의 R&B 듀오",
+   "url": "https://thealibrary.org/p/7661417a-3b7b-4517-8904-d9ebbf546955"
+  },
+  {
+   "name": "허클베리핀",
+   "category": "단체",
+   "disambig": "한국의 록 밴드",
+   "url": "https://thealibrary.org/p/1053a92c-80e6-4cbc-881f-f2a997c19fe3"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-11-03T23:50:28+00:00"
+}

@@ -1,0 +1,492 @@
+{
+ "date": "2026-10-25",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 48,
+  "new_planets": 7,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "10·29 이태원참사 4주기 시민추모대회",
+   "type": "행사",
+   "date": "2026-10-24",
+   "about": [
+    "중구"
+   ],
+   "url": "https://thealibrary.org/p/0fb1a853-f36c-48f8-8123-a4c24d33ebc4"
+  },
+  {
+   "title": "2026 설악단풍축제",
+   "type": "축제",
+   "date": "2026-10-24",
+   "about": [
+    "설악동"
+   ],
+   "url": "https://thealibrary.org/p/328bd3c3-3994-4341-8aba-516728da1e2a"
+  },
+  {
+   "title": "Go Get Em (Remix)",
+   "type": "싱글",
+   "date": "2026-10-24",
+   "about": [
+    "체리보이17"
+   ],
+   "url": "https://thealibrary.org/p/2212dae6-ffd5-4f10-84e9-f113fd4cb82f"
+  },
+  {
+   "title": "K리그1 우승 — 10년 만 통산 7번째",
+   "type": "우승",
+   "date": "2026-10-24",
+   "about": [
+    "FC 서울"
+   ],
+   "url": "https://thealibrary.org/p/26e45722-5297-489b-a065-aea09873c1cd"
+  },
+  {
+   "title": "「SWIM」 스포티파이 10억 스트리밍",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "방탄소년단"
+   ],
+   "url": "https://thealibrary.org/p/ab650924-ce1d-4935-a262-fdee3804a097"
+  },
+  {
+   "title": "「슈퍼 마리오」 미야모토 시게루 문화훈장",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Japan"
+   ],
+   "url": "https://thealibrary.org/p/90b06c83-2ce3-4c8f-a0fc-4ae3d2f992c9"
+  },
+  {
+   "title": "「푸에블로호」 4억 달러 배상 판결문 북한에 전달",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/2542d3e8-0636-4789-9cbb-cd4f589044fb"
+  },
+  {
+   "title": "국민연합 오를레앙 전당대회 · 반대 행진",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/f7033aed-9812-4c81-8941-d6baf1e9a132"
+  },
+  {
+   "title": "기업 22% 「AI 효율화로 3년 뒤 채용 축소 검토」",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "Japan"
+   ],
+   "url": "https://thealibrary.org/p/6781036b-a1b9-4a4e-a1c5-a6e4c122f61a"
+  },
+  {
+   "title": "김정은 단둥 방문 · 왕후닝 회담",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "China"
+   ],
+   "url": "https://thealibrary.org/p/148cdf81-1c19-4da1-bfda-763782d452da"
+  },
+  {
+   "title": "노란조끼 2차 전국 시위 약 41만 명 · 1천여 명 체포",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/4feba944-5d5c-44d2-9713-dacd09ca60e2"
+  },
+  {
+   "title": "노조 11-02 무기한 파업 예고",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "포스코"
+   ],
+   "url": "https://thealibrary.org/p/8c0d329b-ac94-4788-8e50-58ae352320d0"
+  },
+  {
+   "title": "롯데월드 부산 핼러윈 밤 11시까지",
+   "type": "행사",
+   "date": "2026-10-31",
+   "about": [
+    "기장군"
+   ],
+   "url": "https://thealibrary.org/p/f6ea1e86-5af0-458e-83ff-9cd98406bea2"
+  },
+  {
+   "title": "마드리드 연금 보장 요구 시위 2만5천 명",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "Spain"
+   ],
+   "url": "https://thealibrary.org/p/778bcb59-3383-4981-b9a6-21502a27f760"
+  },
+  {
+   "title": "무디스, 신용등급 Aa3 유지",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/acb0263f-48c6-46fe-8bef-4fc2fc5e4a55"
+  },
+  {
+   "title": "바르셀로나 학생 시위가 폭동 · 약탈로",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "Spain"
+   ],
+   "url": "https://thealibrary.org/p/b1c489c9-cc6f-416f-9208-6b93b21486b8"
+  },
+  {
+   "title": "반려견 광견병 무료 예방접종",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "청주시"
+   ],
+   "url": "https://thealibrary.org/p/0f006add-9b9c-4f8d-a44f-d8199465786a"
+  },
+  {
+   "title": "방위비에 인프라 · AI 예산 산입 검토",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "Japan"
+   ],
+   "url": "https://thealibrary.org/p/574cbc39-ba2f-4361-82c8-00f7522e5cce"
+  },
+  {
+   "title": "별세",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "최형우"
+   ],
+   "url": "https://thealibrary.org/p/b857dbbe-1fb4-4a8c-8d05-45307318a5ce"
+  },
+  {
+   "title": "산불 대응 항의 Z세대 시위 확산",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "Indonesia"
+   ],
+   "url": "https://thealibrary.org/p/7be178cf-5b02-4e94-ad06-372f93daea54"
+  },
+  {
+   "title": "상어 「부캉이」 부산항에서 다시 확인",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "동구"
+   ],
+   "url": "https://thealibrary.org/p/978a7844-23cc-4b24-aba4-2e7b3152512a"
+  },
+  {
+   "title": "생곡소각장 반대 주민 1천500명 궐기대회",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "강서구"
+   ],
+   "url": "https://thealibrary.org/p/8c8ce250-7121-4283-a7ee-fd8bff4b8caa"
+  },
+  {
+   "title": "시위 제한령 속 전국 고물가 항의 시위",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/3817f91f-8dd6-4e4c-baec-db8e3f31a218"
+  },
+  {
+   "title": "아부다비 미 중재 러 · 우 3자 종전협상 예정",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "United Arab Emirates"
+   ],
+   "url": "https://thealibrary.org/p/ded79a80-6758-460d-a1ae-afbee9c701e8"
+  },
+  {
+   "title": "아이치 · 나고야 아시안패러게임 메달 100개",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/233e34c1-2c51-422c-8054-f696b8e5521c"
+  },
+  {
+   "title": "요르단 · 레바논 · 카타르 · UAE 대사관 인력 감축",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/f4682d0c-2e64-44f7-b478-9c26e72b9eb8"
+  },
+  {
+   "title": "원주한지테마파크 기획전 「종이여행 4 얽힘: 펼침-한지로부터」",
+   "type": "행사",
+   "date": "2026-10-21",
+   "about": [
+    "원주시"
+   ],
+   "url": "https://thealibrary.org/p/282f8acd-f506-48bd-8c5a-07b05ab5161b"
+  },
+  {
+   "title": "유대인자치주 열차 · 미니버스 충돌 6명 사망",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "Russia"
+   ],
+   "url": "https://thealibrary.org/p/f47def7d-58c0-49e2-b8f5-bcc9bd1575cb"
+  },
+  {
+   "title": "이집트 미라전 「미라, 봉인된 신비」",
+   "type": "행사",
+   "date": "2026-12-11",
+   "about": [
+    "서초구"
+   ],
+   "url": "https://thealibrary.org/p/56690aa1-c70a-47cc-8041-2ff9fc9f03d6"
+  },
+  {
+   "title": "전국 새 물가 시위 · 볼로냐 · 토리노 충돌",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "Italy"
+   ],
+   "url": "https://thealibrary.org/p/53cb9634-5a4a-4360-a492-9d5b3fdb8dbb"
+  },
+  {
+   "title": "제14회 독일마을 맥주축제 7만7천 명",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "남해군"
+   ],
+   "url": "https://thealibrary.org/p/d4990a7c-9423-4d1f-bad9-9deac09c00ba"
+  },
+  {
+   "title": "제14회 충북교육도서관 북 페스티벌",
+   "type": "축제",
+   "date": "2026-10-24",
+   "about": [
+    "서원구"
+   ],
+   "url": "https://thealibrary.org/p/8deecc02-b0fc-45b0-8254-5966fe59bdd6"
+  },
+  {
+   "title": "제5회 광주퀴어문화축제",
+   "type": "축제",
+   "date": "2026-10-24",
+   "about": [
+    "동구"
+   ],
+   "url": "https://thealibrary.org/p/e86b7cb2-2a34-4e47-8fc5-c685c0fa33d0"
+  },
+  {
+   "title": "제9회 서울아프리카페스티벌",
+   "type": "축제",
+   "date": "2026-10-24",
+   "about": [
+    "반포동"
+   ],
+   "url": "https://thealibrary.org/p/63258362-ae6b-4d37-a379-12d39a878f68"
+  },
+  {
+   "title": "중소기업 직장인 점심값 20% 지원 300명으로",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "춘천시"
+   ],
+   "url": "https://thealibrary.org/p/f6f2d1e2-663d-46bc-8a7d-7b82de2933ee"
+  },
+  {
+   "title": "진관사 국행수륙재",
+   "type": "행사",
+   "date": "2026-10-24",
+   "about": [
+    "진관동"
+   ],
+   "url": "https://thealibrary.org/p/b968f316-5236-470d-bcfc-40d1300b6828"
+  },
+  {
+   "title": "캐나다산 일부 제품 50% 관세 철회",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/5008219c-856a-4599-b62f-ef5d027af5cd"
+  },
+  {
+   "title": "트럼프 행정부, 알래스카 상원 선거 결과 확정 보류 소송",
+   "type": "뉴스",
+   "date": "2026-10-23",
+   "about": [
+    "United States"
+   ],
+   "url": "https://thealibrary.org/p/8f0997fa-62e4-4c82-b118-05ee77eaa86e"
+  },
+  {
+   "title": "한국 관객 200만 돌파",
+   "type": "흥행 기록",
+   "date": "2026-10-24",
+   "about": [
+    "Chiikawa the Movie: The Secret of the Mermaid Island"
+   ],
+   "url": "https://thealibrary.org/p/9b291194-adf0-44c2-ab34-84f231cbd1d0"
+  },
+  {
+   "title": "한라산 최고 209mm 폭우 · 피해 4건",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "제주특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/658ec0e3-d18c-4091-9e50-ce4750b6da35"
+  },
+  {
+   "title": "Re:idol",
+   "type": "미니앨범",
+   "date": "2026-09-23",
+   "about": [
+    "라잇썸"
+   ],
+   "url": "https://thealibrary.org/p/7e17f389-5ec8-4a43-a83e-6b524cc90137"
+  },
+  {
+   "title": "도쿄 Spotify O-EAST 쇼케이스",
+   "type": "콘서트",
+   "date": "2026-12-28",
+   "about": [
+    "라잇썸"
+   ],
+   "url": "https://thealibrary.org/p/1ff305cf-efcc-4565-ab3b-542ec82ae906"
+  },
+  {
+   "title": "어떡해 (Doshite KR ver.)",
+   "type": "싱글",
+   "date": "2026-10-22",
+   "about": [
+    "라잇썸"
+   ],
+   "url": "https://thealibrary.org/p/69743262-ba94-4473-bf18-06cb1ba97828"
+  },
+  {
+   "title": "9월 신규 앱 설치 81만 · 스트리밍 앱 1위",
+   "type": "실적 발표",
+   "date": "2026-10-25",
+   "about": [
+    "티빙"
+   ],
+   "url": "https://thealibrary.org/p/af9fc771-beec-4135-bcdf-ece7f85bb91a"
+  },
+  {
+   "title": "Insomnia",
+   "type": "싱글",
+   "date": "2026-10-26",
+   "about": [
+    "RIIZE"
+   ],
+   "url": "https://thealibrary.org/p/7d8471ea-894b-4cea-b84b-867c24cfff92"
+  },
+  {
+   "title": "김건우, 웨이크원 상대 지위 확인 소송",
+   "type": "논란",
+   "date": "2026-10-25",
+   "about": [
+    "알파드라이브원"
+   ],
+   "url": "https://thealibrary.org/p/467a96ea-20a5-4625-a10b-1b2dacbb5199"
+  },
+  {
+   "title": "단독 콘서트 「물음표」",
+   "type": "콘서트",
+   "date": "2027-01-02",
+   "about": [
+    "한로로"
+   ],
+   "url": "https://thealibrary.org/p/69450f98-a8e9-4886-8f5b-4131bdcd1029"
+  },
+  {
+   "title": "첫 회 시청률 1.9%",
+   "type": "개봉·방영",
+   "date": "2026-10-24",
+   "about": [
+    "파이널 테이블"
+   ],
+   "url": "https://thealibrary.org/p/cc7b7256-4391-42f7-b7a9-668756f49e15"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "체리보이17",
+   "category": "인물",
+   "disambig": "한국의 래퍼",
+   "url": "https://thealibrary.org/p/a622ae6f-0673-47a5-bc28-5bb66f09f672"
+  },
+  {
+   "name": "최형우",
+   "category": "인물",
+   "disambig": "한국의 정치인, 전 내무부 장관(1935~2026)",
+   "url": "https://thealibrary.org/p/ef83b7e7-2400-4cc7-883c-db8abba2e1fb"
+  },
+  {
+   "name": "라잇썸",
+   "category": "단체",
+   "disambig": "한국의 걸그룹",
+   "url": "https://thealibrary.org/p/6f76e4e9-f0c1-4336-b677-51adb789ea84"
+  },
+  {
+   "name": "초원",
+   "category": "인물",
+   "disambig": "라잇썸의 멤버",
+   "url": "https://thealibrary.org/p/7accdc5b-bf28-4141-9914-f8b6167bb4db"
+  },
+  {
+   "name": "알파드라이브원",
+   "category": "단체",
+   "disambig": "한국의 보이그룹",
+   "url": "https://thealibrary.org/p/0f08bc66-fab0-41a3-8581-2b896c99a5e9"
+  },
+  {
+   "name": "티빙",
+   "category": "단체",
+   "disambig": "한국의 OTT",
+   "url": "https://thealibrary.org/p/a052d21c-bdec-42bb-8c9b-388a1f29e4cb"
+  },
+  {
+   "name": "한로로",
+   "category": "인물",
+   "disambig": "한국의 싱어송라이터",
+   "url": "https://thealibrary.org/p/a8982075-3e10-482e-829a-a19d51074f4e"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-11-03T23:50:30+00:00"
+}

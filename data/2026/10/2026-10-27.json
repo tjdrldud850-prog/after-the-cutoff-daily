@@ -1,0 +1,231 @@
+{
+ "date": "2026-10-27",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 19,
+  "new_planets": 7,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "2026 대한민국 지방시대 엑스포",
+   "type": "행사",
+   "date": "2026-12-10",
+   "about": [
+    "청주시"
+   ],
+   "url": "https://thealibrary.org/p/bb14ee12-46df-4bfb-8e69-6ac0e3543866"
+  },
+  {
+   "title": "2026 마한 왕관 기념 문화제",
+   "type": "축제",
+   "date": "2026-10-31",
+   "about": [
+    "나주시"
+   ],
+   "url": "https://thealibrary.org/p/8d5de071-7587-40c1-baed-7db703c8ffe6"
+  },
+  {
+   "title": "2026 보부상장터",
+   "type": "행사",
+   "date": "2026-10-30",
+   "about": [
+    "군산시"
+   ],
+   "url": "https://thealibrary.org/p/61440f9e-8083-46e9-8870-59a3092ee9a4"
+  },
+  {
+   "title": "2027 영동 곶감 축제",
+   "type": "축제",
+   "date": "2027-01-22",
+   "about": [
+    "영동군"
+   ],
+   "url": "https://thealibrary.org/p/7fb05fb0-16b6-4112-b2d8-06ce3968e81a"
+  },
+  {
+   "title": "22대 감독 이동욱 · 단장 이택근 선임",
+   "type": "뉴스",
+   "date": "2026-10-26",
+   "about": [
+    "롯데 자이언츠"
+   ],
+   "url": "https://thealibrary.org/p/6b8a9ad5-8a37-4e3f-a500-e6bea989b5d5"
+  },
+  {
+   "title": "AI 인프라 재원 최대 950억 달러 자본 조달 발표",
+   "type": "뉴스",
+   "date": "2026-10-26",
+   "about": [
+    "Meta Platforms"
+   ],
+   "url": "https://thealibrary.org/p/69c38193-df27-4ff2-b531-53606af99ebf"
+  },
+  {
+   "title": "IPO 신청 — SEC 상장신고서 제출",
+   "type": "뉴스",
+   "date": "2026-10-26",
+   "about": [
+    "Anthropic"
+   ],
+   "url": "https://thealibrary.org/p/8cb5d408-761d-49ab-a508-5b0cdeb2b3d7"
+  },
+  {
+   "title": "「2026 왔니껴 안동장터」 서울광장",
+   "type": "행사",
+   "date": "2026-10-26",
+   "about": [
+    "안동시"
+   ],
+   "url": "https://thealibrary.org/p/8068846b-4f97-413f-82e5-0a256350b624"
+  },
+  {
+   "title": "「가능한 사랑」으로 오스카 여우주연상 후보 거론",
+   "type": "뉴스",
+   "date": "2026-10-25",
+   "about": [
+    "전도연"
+   ],
+   "url": "https://thealibrary.org/p/9ce55475-e388-4d28-9ee3-c9b67aac25a1"
+  },
+  {
+   "title": "국립공원 야경 탐방 시범 운영(경주 · 팔공산)",
+   "type": "행사",
+   "date": "2026-10-26",
+   "about": [
+    "경주시"
+   ],
+   "url": "https://thealibrary.org/p/8e7f8a7c-5702-403c-a1d1-8c5dce9ca08b"
+  },
+  {
+   "title": "국민훈장 동백장 수훈",
+   "type": "수상",
+   "date": "2026-10-26",
+   "about": [
+    "홍라희"
+   ],
+   "url": "https://thealibrary.org/p/3417e3b8-0aa8-4112-85b8-ef372b22cf4f"
+  },
+  {
+   "title": "금관문화훈장 추서",
+   "type": "수상",
+   "date": "2026-10-26",
+   "about": [
+    "윤동주"
+   ],
+   "url": "https://thealibrary.org/p/235bd290-affa-4a05-93dc-5143b7338c13"
+  },
+  {
+   "title": "문막읍 반계리 은행나무 축제",
+   "type": "축제",
+   "date": "2026-10-26",
+   "about": [
+    "원주시"
+   ],
+   "url": "https://thealibrary.org/p/1bd014ce-96c8-453b-b9f5-778ea2499367"
+  },
+  {
+   "title": "전천 경관 인도교 12월 개통 예정",
+   "type": "뉴스",
+   "date": "2026-12",
+   "about": [
+    "동해시"
+   ],
+   "url": "https://thealibrary.org/p/2e015938-e7fc-4f89-a4f8-0f2fe0cf23f0"
+  },
+  {
+   "title": "제19회 대구국제아트페어",
+   "type": "행사",
+   "date": "2026-10-29",
+   "about": [
+    "북구"
+   ],
+   "url": "https://thealibrary.org/p/8b0fe0c4-077a-4869-b8fe-6a39abe945dc"
+  },
+  {
+   "title": "제2회 갑 · 맥 파티",
+   "type": "축제",
+   "date": "2026-10-30",
+   "about": [
+    "군산시"
+   ],
+   "url": "https://thealibrary.org/p/3010f267-df1a-4384-a5f3-9252d799fd3e"
+  },
+  {
+   "title": "제4회 미래 특장차산업 박람회",
+   "type": "행사",
+   "date": "2026-10-30",
+   "about": [
+    "김제시"
+   ],
+   "url": "https://thealibrary.org/p/8d3c0d99-80ca-4186-ae30-c3560f7326f2"
+  },
+  {
+   "title": "창원사랑상품권 「누비전」 950억 원 판매",
+   "type": "뉴스",
+   "date": "2026-11-02",
+   "about": [
+    "창원시"
+   ],
+   "url": "https://thealibrary.org/p/0cdd1c5a-ce9c-4a72-90cd-0093ebf07f40"
+  },
+  {
+   "title": "한국 · 미국 출시 — 애플 첫 폴더블 아이폰",
+   "type": "출시",
+   "date": "2026-10-23",
+   "about": [
+    "iPhone Duo"
+   ],
+   "url": "https://thealibrary.org/p/6cd89295-910d-459f-a56d-6cce48a8f197"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "Anthropic",
+   "category": "단체",
+   "disambig": "미국의 AI 기업",
+   "url": "https://thealibrary.org/p/d1028b0c-a81d-4140-8f46-d27b67ebc7c3"
+  },
+  {
+   "name": "Apple",
+   "category": "단체",
+   "disambig": "미국의 기술 기업",
+   "url": "https://thealibrary.org/p/a99fdc75-b250-4d63-b983-9d593b990b0d"
+  },
+  {
+   "name": "iPhone Duo",
+   "category": "제품",
+   "disambig": "애플의 첫 폴더블 아이폰(2026)",
+   "url": "https://thealibrary.org/p/eb25150b-c4b9-4eb3-9976-396da2d0f7af"
+  },
+  {
+   "name": "가능한 사랑",
+   "category": "작품",
+   "disambig": "2026년 한국 영화, 이창동 감독",
+   "url": "https://thealibrary.org/p/f1fd1098-d8f8-419f-a716-48375e326fae"
+  },
+  {
+   "name": "윤동주",
+   "category": "인물",
+   "disambig": "한국의 시인(1917~1945)",
+   "url": "https://thealibrary.org/p/4419e2e3-bbf6-43f6-ac71-e2d96f1b02cd"
+  },
+  {
+   "name": "전도연",
+   "category": "인물",
+   "disambig": "한국의 배우",
+   "url": "https://thealibrary.org/p/e45c3a08-680b-4781-9e80-dc9518df9abb"
+  },
+  {
+   "name": "홍라희",
+   "category": "인물",
+   "disambig": "리움미술관 명예관장",
+   "url": "https://thealibrary.org/p/415b8777-baba-4a56-915a-1f2417a8333c"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-11-03T23:50:32+00:00"
+}

@@ -1,0 +1,1074 @@
+{
+ "date": "2026-10-26",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 102,
+  "new_planets": 23,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "2026 서울문화원 엑스포",
+   "type": "행사",
+   "date": "2026-10-28",
+   "about": [
+    "서울특별시"
+   ],
+   "url": "https://thealibrary.org/p/e5e2d859-1523-400a-ae2f-9be6c187444b"
+  },
+  {
+   "title": "2026 오송화장품뷰티엑스포 폐막",
+   "type": "행사",
+   "date": "2026-10-22",
+   "about": [
+    "청주시"
+   ],
+   "url": "https://thealibrary.org/p/58bee5b8-aaff-407e-a433-aa6b15dd44d5"
+  },
+  {
+   "title": "KT 「2026 보야지 페스티벌」",
+   "type": "축제",
+   "date": "2026-10-25",
+   "about": [
+    "성남시"
+   ],
+   "url": "https://thealibrary.org/p/87041a6c-b4d4-47c9-9c1e-cf75db747050"
+  },
+  {
+   "title": "「김창수 위스키 마리골드 52.2도」 268병 한정 출시",
+   "type": "뉴스",
+   "date": "2026-10-29",
+   "about": [
+    "김창수위스키"
+   ],
+   "url": "https://thealibrary.org/p/c616b86e-71a9-4713-84a2-333b16a0c2f3"
+  },
+  {
+   "title": "감귤박물관 「2026 감귤따기체험」",
+   "type": "행사",
+   "date": "2026-10-27",
+   "about": [
+    "서귀포시"
+   ],
+   "url": "https://thealibrary.org/p/c784be01-ba5c-4727-b808-806ad096df47"
+  },
+  {
+   "title": "격렬비열도 특별 콘서트",
+   "type": "콘서트",
+   "date": "2026-10-26",
+   "about": [
+    "김장훈"
+   ],
+   "url": "https://thealibrary.org/p/68180196-bb17-40b7-b9fb-f6d6b40b35f6"
+  },
+  {
+   "title": "고물가 · 투자 부족 항의 시위 41만 명",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/d95d7a2a-6c6c-4d06-b883-134b5672f0e7"
+  },
+  {
+   "title": "고물가 항의 시위 확산 — 일부 콜로세움 진입",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "Italy"
+   ],
+   "url": "https://thealibrary.org/p/4e97eeb0-2911-4b57-a308-387c4f602a90"
+  },
+  {
+   "title": "국립남도국악원 「해설이 있는 풍류음악회」",
+   "type": "행사",
+   "date": "2026-10-28",
+   "about": [
+    "진도군"
+   ],
+   "url": "https://thealibrary.org/p/7d4df697-4ef3-4f65-84d2-788c48a47731"
+  },
+  {
+   "title": "국민연합 바르델라 대표 재선 · 르펜 대선 출마 선언",
+   "type": "뉴스",
+   "date": "2026-10-24",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/e995140b-37f7-4528-a993-8290e60b6cb8"
+  },
+  {
+   "title": "남부시장 야외 방탈출 「누나를 찾아주세요」",
+   "type": "행사",
+   "date": "2026-11-13",
+   "about": [
+    "전주시"
+   ],
+   "url": "https://thealibrary.org/p/51d703da-48b4-46fc-88f2-20a338322c7f"
+  },
+  {
+   "title": "대통령 결선투표 — 룰라 4선",
+   "type": "뉴스",
+   "date": "2026-10-25",
+   "about": [
+    "Brazil"
+   ],
+   "url": "https://thealibrary.org/p/351f5e7c-bf23-4ef3-971b-a067719cdb8c"
+  },
+  {
+   "title": "롯데월드몰 「라이엇 게임즈 뮤직 앤 월즈 2026」 팝업",
+   "type": "행사",
+   "date": "2026-10-25",
+   "about": [
+    "송파구"
+   ],
+   "url": "https://thealibrary.org/p/5c531f3f-98b5-40d4-8dc8-31ffb0abb64f"
+  },
+  {
+   "title": "빈 필하모닉 협연 — 베토벤 피아노 협주곡 4번",
+   "type": "콘서트",
+   "date": "2026-10-25",
+   "about": [
+    "조성진"
+   ],
+   "url": "https://thealibrary.org/p/75b0e359-ecba-42d0-9153-6aef870f0b3c"
+  },
+  {
+   "title": "상어 「부캉이」 카카오톡 이모티콘 무료 배포",
+   "type": "뉴스",
+   "date": "2026-10-26",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/ccab5f7d-ba77-4ca0-b538-3dfa44b4f2e6"
+  },
+  {
+   "title": "오가사와라 서쪽 해역 규모 7.0 지진",
+   "type": "뉴스",
+   "date": "2026-10-25",
+   "about": [
+    "Japan"
+   ],
+   "url": "https://thealibrary.org/p/e45b538f-da44-4b94-b53f-9d90ee125912"
+  },
+  {
+   "title": "워크아웃 졸업 · 대선조선에서 사명 변경",
+   "type": "뉴스",
+   "date": "2026-10-25",
+   "about": [
+    "SB대선"
+   ],
+   "url": "https://thealibrary.org/p/b11bcdef-7a63-4352-929e-310cdba298dd"
+  },
+  {
+   "title": "잠수교 차량 통행 전면 통제 — 보행전용교로",
+   "type": "뉴스",
+   "date": "2026-10-26",
+   "about": [
+    "서울특별시"
+   ],
+   "url": "https://thealibrary.org/p/a2be8746-fd1c-480d-aaf2-cbb8353adf77"
+  },
+  {
+   "title": "제3회 전통혼례문화축제",
+   "type": "축제",
+   "date": "2026-10-31",
+   "about": [
+    "홍천군"
+   ],
+   "url": "https://thealibrary.org/p/a03ed518-b8ee-4a15-84e3-1d50b22f7c07"
+  },
+  {
+   "title": "태풍 「참피」 비바람 피해",
+   "type": "뉴스",
+   "date": "2026-10-25",
+   "about": [
+    "제주특별자치도"
+   ],
+   "url": "https://thealibrary.org/p/82af36bd-bfe5-4d64-87f2-13ccd7d4eaab"
+  },
+  {
+   "title": "한강 드론라이트쇼 「마블 스페셜」",
+   "type": "행사",
+   "date": "2026-10-31",
+   "about": [
+    "뚝섬한강공원"
+   ],
+   "url": "https://thealibrary.org/p/32949a99-09bd-4527-a597-eeef01f62404"
+  },
+  {
+   "title": "한국 개봉",
+   "type": "개봉·방영",
+   "date": "2026-10-28",
+   "about": [
+    "Sense and Sensibility (2026 film)"
+   ],
+   "url": "https://thealibrary.org/p/f8aec77b-8396-44e2-b1e5-d04d88cfa797"
+  },
+  {
+   "title": "격렬비열도 공연 불발 — 11월 재도전",
+   "type": "뉴스",
+   "date": "2026-10-26",
+   "about": [
+    "김장훈"
+   ],
+   "url": "https://thealibrary.org/p/096451ba-30b6-4631-a8e7-92d3826269ce"
+  },
+  {
+   "title": "풍자의 또간집 EP.1 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-04-22",
+   "about": [
+    "뉴오더클럽 NewOrderClub"
+   ],
+   "url": "https://thealibrary.org/p/18a236c1-9a70-4790-be60-967839d9eda8"
+  },
+  {
+   "title": "풍자의 또간집 EP.100 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-05-08",
+   "about": [
+    "천성삼거리장어구이"
+   ],
+   "url": "https://thealibrary.org/p/25072a53-ff1e-4b46-b83c-2d588b000a1c"
+  },
+  {
+   "title": "풍자의 또간집 EP.102 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-06-05",
+   "about": [
+    "북경탕수육"
+   ],
+   "url": "https://thealibrary.org/p/c0a0f277-b840-48b8-9d16-100d1a632d6d"
+  },
+  {
+   "title": "풍자의 또간집 EP.103 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-06-19",
+   "about": [
+    "다락가든"
+   ],
+   "url": "https://thealibrary.org/p/df857e65-563f-4ebf-ab61-e12cd79b3d10"
+  },
+  {
+   "title": "풍자의 또간집 EP.104 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-07-10",
+   "about": [
+    "경림 수산 조개구이"
+   ],
+   "url": "https://thealibrary.org/p/a8c1739f-1a26-4889-978d-f6283455289f"
+  },
+  {
+   "title": "풍자의 또간집 EP.105 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-07-24",
+   "about": [
+    "영월맛집 박가네"
+   ],
+   "url": "https://thealibrary.org/p/dcfe4199-310b-481e-a1ea-4fe667af8c75"
+  },
+  {
+   "title": "풍자의 또간집 EP.107 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-08-21",
+   "about": [
+    "주문진 막국수"
+   ],
+   "url": "https://thealibrary.org/p/f3da21ea-be71-4a6e-93a5-e5a80ab78942"
+  },
+  {
+   "title": "풍자의 또간집 EP.11 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-09-09",
+   "about": [
+    "토리카미"
+   ],
+   "url": "https://thealibrary.org/p/c9200025-15e9-4aa9-a5a9-323eb8cab428"
+  },
+  {
+   "title": "풍자의 또간집 EP.111 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-10-23",
+   "about": [
+    "용수촌"
+   ],
+   "url": "https://thealibrary.org/p/fc43f226-2738-4d49-be92-cb18dc8c409a"
+  },
+  {
+   "title": "풍자의 또간집 EP.13 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-10-07",
+   "about": [
+    "카미야"
+   ],
+   "url": "https://thealibrary.org/p/bb626bd0-d480-4930-ac5f-18756b063ec2"
+  },
+  {
+   "title": "풍자의 또간집 EP.14 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-10-21",
+   "about": [
+    "섬집"
+   ],
+   "url": "https://thealibrary.org/p/42496eda-10d1-4e3d-8909-2a5fde62a4ae"
+  },
+  {
+   "title": "풍자의 또간집 EP.15 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-11-11",
+   "about": [
+    "정철 황소곱창"
+   ],
+   "url": "https://thealibrary.org/p/c5461d28-8973-4282-b1cb-1d8a20cd9c1b"
+  },
+  {
+   "title": "풍자의 또간집 EP.16 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-11-25",
+   "about": [
+    "더 빛 남"
+   ],
+   "url": "https://thealibrary.org/p/610c336e-d5b1-410d-a1bc-5fa6b43c551e"
+  },
+  {
+   "title": "풍자의 또간집 EP.19 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-01-06",
+   "about": [
+    "25시참숯구이"
+   ],
+   "url": "https://thealibrary.org/p/f08ef63a-5391-4baa-93e2-698dde077043"
+  },
+  {
+   "title": "풍자의 또간집 EP.2 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-05-06",
+   "about": [
+    "라도집"
+   ],
+   "url": "https://thealibrary.org/p/f547b1fc-2ef8-40fe-b1f0-96039dbb3a11"
+  },
+  {
+   "title": "풍자의 또간집 EP.22 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-02-17",
+   "about": [
+    "남동어시장"
+   ],
+   "url": "https://thealibrary.org/p/7b8a6481-78b2-415a-b270-8c297578547b"
+  },
+  {
+   "title": "풍자의 또간집 EP.23 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-03-03",
+   "about": [
+    "송정희어머니순두부"
+   ],
+   "url": "https://thealibrary.org/p/694a3968-3a90-4e55-825b-703c349147b2"
+  },
+  {
+   "title": "풍자의 또간집 EP.30 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-06-09",
+   "about": [
+    "가양칼국수버섯매운탕"
+   ],
+   "url": "https://thealibrary.org/p/6f098411-270e-43e3-bf6e-f47acbcdae5c"
+  },
+  {
+   "title": "풍자의 또간집 EP.32 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-07-21",
+   "about": [
+    "길거리야"
+   ],
+   "url": "https://thealibrary.org/p/3d8e5091-62da-44b7-af9a-46cefe60243c"
+  },
+  {
+   "title": "풍자의 또간집 EP.33 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-08-04",
+   "about": [
+    "빼돌린 뒷고기"
+   ],
+   "url": "https://thealibrary.org/p/9277baad-69f2-407b-b782-a9a154b3367c"
+  },
+  {
+   "title": "풍자의 또간집 EP.35 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-09-01",
+   "about": [
+    "대흥양꼬치"
+   ],
+   "url": "https://thealibrary.org/p/0f723657-a430-47fc-aefe-6c6cc6a81409"
+  },
+  {
+   "title": "풍자의 또간집 EP.37 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-10-06",
+   "about": [
+    "담택"
+   ],
+   "url": "https://thealibrary.org/p/e1c2253a-83a1-412f-aeee-c27f3192773c"
+  },
+  {
+   "title": "풍자의 또간집 EP.39 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-11-03",
+   "about": [
+    "소라편의점식당"
+   ],
+   "url": "https://thealibrary.org/p/657e5d71-b8c3-49ed-bfce-897177f39649"
+  },
+  {
+   "title": "풍자의 또간집 EP.43 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-12-29",
+   "about": [
+    "대련집"
+   ],
+   "url": "https://thealibrary.org/p/5af00dae-7a6f-4265-bacd-c60abdceeeb0"
+  },
+  {
+   "title": "풍자의 또간집 EP.44 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-01-12",
+   "about": [
+    "인천식당"
+   ],
+   "url": "https://thealibrary.org/p/b3de9b10-485e-47ef-a4a4-f4528d886ff0"
+  },
+  {
+   "title": "풍자의 또간집 EP.45 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-01-26",
+   "about": [
+    "함경면옥"
+   ],
+   "url": "https://thealibrary.org/p/ce36895a-2c15-49bb-826e-a27ad9637c96"
+  },
+  {
+   "title": "풍자의 또간집 EP.47 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-03-01",
+   "about": [
+    "이씨식당(EC SIC-DDANG)"
+   ],
+   "url": "https://thealibrary.org/p/da06cb92-87e3-4ed9-aa5e-7362d99c7315"
+  },
+  {
+   "title": "풍자의 또간집 EP.48 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-03-15",
+   "about": [
+    "돈까스갤러리"
+   ],
+   "url": "https://thealibrary.org/p/9ffd0292-3265-40f0-a411-7687d75a56e1"
+  },
+  {
+   "title": "풍자의 또간집 EP.5 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-06-17",
+   "about": [
+    "유야케"
+   ],
+   "url": "https://thealibrary.org/p/1d2ff96e-8926-490d-b1a6-5eae8bb31925"
+  },
+  {
+   "title": "풍자의 또간집 EP.51 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-04-26",
+   "about": [
+    "밀양집"
+   ],
+   "url": "https://thealibrary.org/p/9a96d563-6940-4a6e-a196-4d293e37e0dc"
+  },
+  {
+   "title": "풍자의 또간집 EP.54 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-06-07",
+   "about": [
+    "학곡리막국수닭갈비"
+   ],
+   "url": "https://thealibrary.org/p/6d7c577c-48bf-4bdf-a8bb-ec887a51ad7d"
+  },
+  {
+   "title": "풍자의 또간집 EP.56 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-07-05",
+   "about": [
+    "상운메밀촌"
+   ],
+   "url": "https://thealibrary.org/p/d46c2347-ede9-4a5d-9a33-51cdbbd69b42"
+  },
+  {
+   "title": "풍자의 또간집 EP.57 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-07-19",
+   "about": [
+    "장안횟집"
+   ],
+   "url": "https://thealibrary.org/p/3368fe2f-111e-4bea-85c5-5d5ed0bbd474"
+  },
+  {
+   "title": "풍자의 또간집 EP.58 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-08-02",
+   "about": [
+    "돌판하나"
+   ],
+   "url": "https://thealibrary.org/p/37178941-b560-45b0-b193-fff39cb87560"
+  },
+  {
+   "title": "풍자의 또간집 EP.59 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-08-16",
+   "about": [
+    "논고을"
+   ],
+   "url": "https://thealibrary.org/p/6dba31e4-f4f9-458a-a013-696a22dacadb"
+  },
+  {
+   "title": "풍자의 또간집 EP.6 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-07-01",
+   "about": [
+    "오복순대국"
+   ],
+   "url": "https://thealibrary.org/p/8d2b3f44-dde7-4b6f-84a9-431e3d5a2a28"
+  },
+  {
+   "title": "풍자의 또간집 EP.60 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-08-30",
+   "about": [
+    "충남집순대"
+   ],
+   "url": "https://thealibrary.org/p/745ff185-a10c-4a5e-b073-d361c2635841"
+  },
+  {
+   "title": "풍자의 또간집 EP.65 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-11-15",
+   "about": [
+    "면마루"
+   ],
+   "url": "https://thealibrary.org/p/e25e8327-a604-491d-90e4-0bfe81ba2d26"
+  },
+  {
+   "title": "풍자의 또간집 EP.67 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-12-13",
+   "about": [
+    "대명관"
+   ],
+   "url": "https://thealibrary.org/p/95b14a0d-0f8b-44c4-b603-a149c1182e57"
+  },
+  {
+   "title": "풍자의 또간집 EP.68 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-01-10",
+   "about": [
+    "데메골"
+   ],
+   "url": "https://thealibrary.org/p/42dca24c-a440-4f1d-b742-e06c9e55c74d"
+  },
+  {
+   "title": "풍자의 또간집 EP.72 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-03-14",
+   "about": [
+    "부산이화양곱창"
+   ],
+   "url": "https://thealibrary.org/p/6d09b664-91a9-44bf-bc52-629216a82085"
+  },
+  {
+   "title": "풍자의 또간집 EP.73 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-03-28",
+   "about": [
+    "아구훈감"
+   ],
+   "url": "https://thealibrary.org/p/52dff6eb-97a3-4ffa-912c-62c791217081"
+  },
+  {
+   "title": "풍자의 또간집 EP.76 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-05-09",
+   "about": [
+    "성원농장"
+   ],
+   "url": "https://thealibrary.org/p/f0d3c2d5-e37c-4736-ac54-800245e85e24"
+  },
+  {
+   "title": "풍자의 또간집 EP.81 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-07-25",
+   "about": [
+    "푸차이로오"
+   ],
+   "url": "https://thealibrary.org/p/2d4c9523-ad21-4e09-9bd4-0a8da23d6819"
+  },
+  {
+   "title": "풍자의 또간집 EP.83 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-08-22",
+   "about": [
+    "풀뿌리 흑두부"
+   ],
+   "url": "https://thealibrary.org/p/8ef33e60-b5b5-4664-83d9-15cf4e6bd203"
+  },
+  {
+   "title": "풍자의 또간집 EP.84 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-09-05",
+   "about": [
+    "명문제과"
+   ],
+   "url": "https://thealibrary.org/p/3eb86ea3-c912-4ee4-90e7-614e1ecdffa3"
+  },
+  {
+   "title": "풍자의 또간집 EP.86 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-10-10",
+   "about": [
+    "막내네회집"
+   ],
+   "url": "https://thealibrary.org/p/f6dea7cb-8aab-4b28-9d04-21d5de4cf717"
+  },
+  {
+   "title": "풍자의 또간집 EP.88 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-11-07",
+   "about": [
+    "오리촌"
+   ],
+   "url": "https://thealibrary.org/p/7ccfdd1e-36fe-4e6b-b724-7803024f2bc6"
+  },
+  {
+   "title": "풍자의 또간집 EP.89 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-11-21",
+   "about": [
+    "뚱이네식당(포차)"
+   ],
+   "url": "https://thealibrary.org/p/7a68a2a5-10e6-48d1-8ce0-aeda8fe6c79a"
+  },
+  {
+   "title": "풍자의 또간집 EP.91 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-12-19",
+   "about": [
+    "정각"
+   ],
+   "url": "https://thealibrary.org/p/2561aef4-ef99-480d-b12a-22e2bfc196ec"
+  },
+  {
+   "title": "풍자의 또간집 EP.95 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-02-27",
+   "about": [
+    "동송칡냉면"
+   ],
+   "url": "https://thealibrary.org/p/548379d3-1fc4-494f-84a7-c97995f8e233"
+  },
+  {
+   "title": "풍자의 또간집 EP.99 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-04-24",
+   "about": [
+    "갓포이찌"
+   ],
+   "url": "https://thealibrary.org/p/a6ed4c1b-f292-4d34-94f0-8191a449648c"
+  },
+  {
+   "title": "풍자의 또간집 EP.109 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-09-18",
+   "about": [
+    "밀향기"
+   ],
+   "url": "https://thealibrary.org/p/347f5c96-f3b6-4e73-b16d-5d262db841df"
+  },
+  {
+   "title": "풍자의 또간집 EP.110 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-10-09",
+   "about": [
+    "아들딸사랑한다"
+   ],
+   "url": "https://thealibrary.org/p/018f0208-06ae-408d-8268-1237d985a01f"
+  },
+  {
+   "title": "풍자의 또간집 EP.12 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-09-23",
+   "about": [
+    "자코비버거"
+   ],
+   "url": "https://thealibrary.org/p/7e88f747-6d38-413d-8e94-d7ac6606deec"
+  },
+  {
+   "title": "풍자의 또간집 EP.18 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-12-23",
+   "about": [
+    "선경 준치횟집"
+   ],
+   "url": "https://thealibrary.org/p/99b059f2-a044-4877-bcd5-9cd4b4b54cf2"
+  },
+  {
+   "title": "풍자의 또간집 EP.24 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-03-17",
+   "about": [
+    "광평 평양냉면"
+   ],
+   "url": "https://thealibrary.org/p/67e1f02b-16ae-48b3-99d6-d8ba15259264"
+  },
+  {
+   "title": "풍자의 또간집 EP.28 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-05-12",
+   "about": [
+    "희신이네"
+   ],
+   "url": "https://thealibrary.org/p/e14c7f6a-e575-4ac6-9212-8476bf53d81f"
+  },
+  {
+   "title": "풍자의 또간집 EP.34 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-08-18",
+   "about": [
+    "세정"
+   ],
+   "url": "https://thealibrary.org/p/9eef0399-81b0-4048-8a06-81b12634aade"
+  },
+  {
+   "title": "풍자의 또간집 EP.38 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-10-20",
+   "about": [
+    "백금식당"
+   ],
+   "url": "https://thealibrary.org/p/cd6dccd5-5094-4a15-aea9-69fd189f765e"
+  },
+  {
+   "title": "풍자의 또간집 EP.49 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-03-29",
+   "about": [
+    "란주칼면"
+   ],
+   "url": "https://thealibrary.org/p/a56cf453-d6e9-4fee-9216-d9b6d07d9b5f"
+  },
+  {
+   "title": "풍자의 또간집 EP.61 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-09-20",
+   "about": [
+    "하레하레"
+   ],
+   "url": "https://thealibrary.org/p/7a07da85-4fd4-4a2c-bb6d-c4a82629b94f"
+  },
+  {
+   "title": "풍자의 또간집 EP.71 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-02-28",
+   "about": [
+    "농가의하루"
+   ],
+   "url": "https://thealibrary.org/p/2c032dec-13c0-4d40-8279-60b1b6947108"
+  },
+  {
+   "title": "풍자의 또간집 EP.74 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-04-11",
+   "about": [
+    "목포수산"
+   ],
+   "url": "https://thealibrary.org/p/0a84d177-26ca-432a-91d1-3b4ae3adef1e"
+  },
+  {
+   "title": "풍자의 또간집 EP.79 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-06-27",
+   "about": [
+    "동해오징어보쌈"
+   ],
+   "url": "https://thealibrary.org/p/f9d5aea4-0ac1-4208-9ee6-7f8baf0de09c"
+  },
+  {
+   "title": "풍자의 또간집 EP.8 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-07-29",
+   "about": [
+    "왕거미식당"
+   ],
+   "url": "https://thealibrary.org/p/0c7f4274-9d38-4b02-8071-076c0c42b8b5"
+  },
+  {
+   "title": "풍자의 또간집 EP.87 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-10-24",
+   "about": [
+    "사직로 서울"
+   ],
+   "url": "https://thealibrary.org/p/73c903a5-c2d5-42c1-8cb6-16ba73e48d0c"
+  },
+  {
+   "title": "풍자의 또간집 EP.93 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-01-23",
+   "about": [
+    "진수식당"
+   ],
+   "url": "https://thealibrary.org/p/e2998991-cbb9-4377-82eb-2e33e3c136b0"
+  },
+  {
+   "title": "풍자의 또간집 EP.96 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-03-13",
+   "about": [
+    "원조이모네연탄불곱창"
+   ],
+   "url": "https://thealibrary.org/p/39cf6c7b-6cb8-493a-821c-aba48b4d4e50"
+  },
+  {
+   "title": "풍자의 또간집 EP.10 또갈집 선정",
+   "type": "방송출연",
+   "date": "2022-08-26",
+   "about": [
+    "떡도리탕"
+   ],
+   "url": "https://thealibrary.org/p/7158077f-7252-4dc7-b2bb-8d6fa2efedcd"
+  },
+  {
+   "title": "풍자의 또간집 EP.21 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-02-03",
+   "about": [
+    "와타요업"
+   ],
+   "url": "https://thealibrary.org/p/c68d5a62-1473-4b46-b795-c1b074747622"
+  },
+  {
+   "title": "풍자의 또간집 EP.27 또갈집 선정",
+   "type": "방송출연",
+   "date": "2023-04-28",
+   "about": [
+    "해바라기본점"
+   ],
+   "url": "https://thealibrary.org/p/8540f4c1-a827-47de-af84-f445f536932d"
+  },
+  {
+   "title": "풍자의 또간집 EP.52 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-05-10",
+   "about": [
+    "버섯집"
+   ],
+   "url": "https://thealibrary.org/p/6e6d6e99-4226-44ae-b651-a4650aa3b707"
+  },
+  {
+   "title": "풍자의 또간집 EP.53 또갈집 선정",
+   "type": "방송출연",
+   "date": "2024-05-24",
+   "about": [
+    "봉용불고기"
+   ],
+   "url": "https://thealibrary.org/p/8be86626-a9e1-44a2-8cd7-a2800df46ae7"
+  },
+  {
+   "title": "풍자의 또간집 EP.82 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-08-08",
+   "about": [
+    "신간짬뽕"
+   ],
+   "url": "https://thealibrary.org/p/ed4be76e-b898-47cc-a9a5-63f54d53cc47"
+  },
+  {
+   "title": "풍자의 또간집 EP.85 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-09-19",
+   "about": [
+    "만호호성식당"
+   ],
+   "url": "https://thealibrary.org/p/8d72f1d5-7c56-45ba-bb74-cd9e7efa4bb8"
+  },
+  {
+   "title": "풍자의 또간집 EP.90 또갈집 선정",
+   "type": "방송출연",
+   "date": "2025-12-05",
+   "about": [
+    "미락식당"
+   ],
+   "url": "https://thealibrary.org/p/8eace024-3d73-47fd-8c87-ad2f962cc348"
+  },
+  {
+   "title": "풍자의 또간집 EP.97 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-03-27",
+   "about": [
+    "예돈돈까스"
+   ],
+   "url": "https://thealibrary.org/p/780ac865-a4c6-464e-b56a-a0d0e13d4576"
+  },
+  {
+   "title": "풍자의 또간집 EP.98 또갈집 선정",
+   "type": "방송출연",
+   "date": "2026-04-10",
+   "about": [
+    "부엌"
+   ],
+   "url": "https://thealibrary.org/p/a8230364-bed0-44e8-92c8-9842f2089815"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "SB대선",
+   "category": "단체",
+   "disambig": "부산의 조선사",
+   "url": "https://thealibrary.org/p/95cde15f-9426-4322-803b-5de49d8bc39f"
+  },
+  {
+   "name": "Sense and Sensibility (2026 film)",
+   "category": "작품",
+   "disambig": "2026년 영국 영화, 조지아 오클리 감독",
+   "url": "https://thealibrary.org/p/a4bc171c-dbfa-42d2-b110-02b96acaac0a"
+  },
+  {
+   "name": "김장훈",
+   "category": "인물",
+   "disambig": "한국의 가수",
+   "url": "https://thealibrary.org/p/3707f6cc-83b7-4e2c-8f55-2510a7c3717b"
+  },
+  {
+   "name": "김창수위스키",
+   "category": "단체",
+   "disambig": "김포의 위스키 증류소",
+   "url": "https://thealibrary.org/p/bcb1c11e-9cfe-4d77-be12-34e14a015c4e"
+  },
+  {
+   "name": "운명전쟁49",
+   "category": "작품",
+   "disambig": "2026년 디즈니+ 한국 예능",
+   "url": "https://thealibrary.org/p/f3e9c1da-811e-442a-b628-e732b3e4c970"
+  },
+  {
+   "name": "조성진",
+   "category": "인물",
+   "disambig": "한국의 피아니스트",
+   "url": "https://thealibrary.org/p/8e4c8754-29e1-4269-9875-db40854b974a"
+  },
+  {
+   "name": "광평 평양냉면",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/f04b3554-b737-4d76-a978-4a7888c6af81"
+  },
+  {
+   "name": "농가의하루",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/db6a2b6d-8027-40a5-9010-50f618e92f8d"
+  },
+  {
+   "name": "동해오징어보쌈",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/0c2dba13-8cb6-4b65-b02b-b2647b675d64"
+  },
+  {
+   "name": "란주칼면",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/82b7362a-33b8-4151-95a8-18435216289d"
+  },
+  {
+   "name": "목포수산",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/ce75bf70-aae4-4026-ab6f-6ee088d64464"
+  },
+  {
+   "name": "밀향기",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/1a81403a-2da2-4726-bb67-67e4328a345f"
+  },
+  {
+   "name": "백금식당",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/26fad471-34fd-4077-abf8-647156649db2"
+  },
+  {
+   "name": "사직로 서울",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/56e447a0-9d1f-4316-b454-f58f8648486a"
+  },
+  {
+   "name": "선경 준치횟집",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/dacd7788-91eb-41e9-889f-cfb8177a3e40"
+  },
+  {
+   "name": "세정",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/0d6d8441-3e0d-4184-9dc2-3335909c060a"
+  },
+  {
+   "name": "아들딸사랑한다",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/07286470-e1e4-43c5-b2c7-e78e9ead9cb0"
+  },
+  {
+   "name": "왕거미식당",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/f5277fba-0f44-49c8-b6d2-63004292dafd"
+  },
+  {
+   "name": "원조이모네연탄불곱창",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/a1f85a8f-30a3-4ad1-8d4d-0f9c064f83af"
+  },
+  {
+   "name": "자코비버거",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/60f405ba-e282-49a2-85ae-dea74cc70ead"
+  },
+  {
+   "name": "진수식당",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/30ac1f55-6592-4834-811c-71b33b4481e6"
+  },
+  {
+   "name": "하레하레",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/da10eff0-cfd4-4e80-9dee-0d3dd4c87d6b"
+  },
+  {
+   "name": "희신이네",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/83545cd9-4a0b-4f38-aea1-b2250aac3d7d"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-11-03T23:50:31+00:00"
+}

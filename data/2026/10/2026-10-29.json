@@ -1,0 +1,501 @@
+{
+ "date": "2026-10-29",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 39,
+  "new_planets": 22,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "블랙핑크 로제, 스카치위스키 ‘조니워커’ 글로벌 브랜드 파트너 발탁",
+   "type": "뉴스",
+   "date": "2026-10-26",
+   "about": [
+    "로제"
+   ],
+   "url": "https://thealibrary.org/p/e2263f6c-d76c-4947-b95c-854b58413455"
+  },
+  {
+   "title": "100조 규모 주주환원 발표",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "SK하이닉스"
+   ],
+   "url": "https://thealibrary.org/p/e7435a82-a497-41e8-986d-c95caaeeb9eb"
+  },
+  {
+   "title": "23화에 엔도 겐이치 · 이우라 아라타 등장",
+   "type": "방송출연",
+   "date": "2026-10-28",
+   "about": [
+    "Blossom"
+   ],
+   "url": "https://thealibrary.org/p/9646d4d5-f586-4523-b228-7e124d4d6aa1"
+  },
+  {
+   "title": "8월 출생아 7년 만에 최대",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/2368cb5b-c5af-44d1-b34d-cfebe52e67ff"
+  },
+  {
+   "title": "ACE 에디 어워즈 올해의 영화인상",
+   "type": "수상",
+   "date": "2026-10-28",
+   "about": [
+    "John Carpenter"
+   ],
+   "url": "https://thealibrary.org/p/397209be-4426-440f-82ef-d51143839635"
+  },
+  {
+   "title": "LA28 올림픽 개·폐회식·콘텐츠 총괄 맡아",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "Kathleen Kennedy"
+   ],
+   "url": "https://thealibrary.org/p/352785cf-15b4-4929-8cfe-ed9c851326e2"
+  },
+  {
+   "title": "「交信（P4C Version）」 디지털 발매",
+   "type": "싱글",
+   "date": "2026-10-28",
+   "about": [
+    "P4C"
+   ],
+   "url": "https://thealibrary.org/p/b8cb87a9-8197-41c8-998c-bb71e241cd85"
+  },
+  {
+   "title": "강원 11월 추천 여행지 선정",
+   "type": "행사",
+   "date": "2026-10-28",
+   "about": [
+    "평창군"
+   ],
+   "url": "https://thealibrary.org/p/d68116a4-75e5-4ba2-bfe2-a832e57ed36b"
+  },
+  {
+   "title": "고담 어워즈 3개 부문 후보",
+   "type": "수상",
+   "date": "2026-10-27",
+   "about": [
+    "가능한 사랑"
+   ],
+   "url": "https://thealibrary.org/p/37f9b218-eede-4e97-a76c-f37427158098"
+  },
+  {
+   "title": "고별 공연 NBC 12월 8일 방영",
+   "type": "방송출연",
+   "date": "2026-10-28",
+   "about": [
+    "Alan Jackson"
+   ],
+   "url": "https://thealibrary.org/p/e15c647b-715d-49eb-b83c-b3a89d2dcb22"
+  },
+  {
+   "title": "국내 외국인 주민 266만 명 역대 최대",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/5b3290b8-c66a-4d4a-acfa-2d6c8f2b0ee4"
+  },
+  {
+   "title": "내년 1월 결혼 발표",
+   "type": "결혼",
+   "date": "2026-09-07",
+   "about": [
+    "백진희"
+   ],
+   "url": "https://thealibrary.org/p/c692de6d-9def-4cdf-ba17-4da41fc1013b"
+  },
+  {
+   "title": "두산 3,992억 원 추가 투자 협약",
+   "type": "뉴스",
+   "date": "2026-10-27",
+   "about": [
+    "김제시"
+   ],
+   "url": "https://thealibrary.org/p/780e9d48-3cee-4c1f-9d6e-fab92d0959fa"
+  },
+  {
+   "title": "디즈니 스토어 공개 35주년 컬렉션 발매",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "Beauty and the Beast"
+   ],
+   "url": "https://thealibrary.org/p/77439603-8df9-480c-9c37-a24d44e2042f"
+  },
+  {
+   "title": "멜라니 린스키, 에린 패터슨 역 주연 확정",
+   "type": "뉴스",
+   "date": "2026-10-27",
+   "about": [
+    "Mushroom Murders"
+   ],
+   "url": "https://thealibrary.org/p/f2c11557-cb61-4c1c-ba42-4b6c5d9edbd4"
+  },
+  {
+   "title": "보우소나루 의원, 여권 제출 명령 어기고 미국행",
+   "type": "뉴스",
+   "date": "2026-10-27",
+   "about": [
+    "Brazil"
+   ],
+   "url": "https://thealibrary.org/p/e374f6dc-2bba-44bb-ab4a-65f458d8cb20"
+  },
+  {
+   "title": "본 예고편 공개, 12월 3일 공개",
+   "type": "새 영상",
+   "date": "2026-10-28",
+   "about": [
+    "Pride and Prejudice"
+   ],
+   "url": "https://thealibrary.org/p/36b3204d-4d9a-4658-a29d-832e133bba22"
+  },
+  {
+   "title": "북항 돔 아레나 유치 의향서 제출",
+   "type": "뉴스",
+   "date": "2026-10-27",
+   "about": [
+    "부산광역시"
+   ],
+   "url": "https://thealibrary.org/p/c4f37fb0-0f8a-45ca-9b79-ffd4fd7d773b"
+  },
+  {
+   "title": "사내 모바일 시스템 해킹으로 개인정보 유출",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "빗썸"
+   ],
+   "url": "https://thealibrary.org/p/5f229058-75a4-408c-be8d-9966b3e0f841"
+  },
+  {
+   "title": "새 시즌 '대탈출: 도시괴담' 첫 공개",
+   "type": "시즌 공개",
+   "date": "2026-12-02",
+   "about": [
+    "대탈출"
+   ],
+   "url": "https://thealibrary.org/p/bbf4f559-993e-4a81-87b3-39f0836d831d"
+  },
+  {
+   "title": "소아응급 전문의 7명 사직 의사",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "아주대학교병원"
+   ],
+   "url": "https://thealibrary.org/p/9313dbdb-6a1f-4366-a25c-1e041450b562"
+  },
+  {
+   "title": "원피스 콜라보 예고",
+   "type": "새 영상",
+   "date": "2026-10-27",
+   "about": [
+    "Fortnite"
+   ],
+   "url": "https://thealibrary.org/p/76c7fcca-6b24-4864-ae88-e8b6be1a1567"
+  },
+  {
+   "title": "인앱결제 강제로 과징금 429억 원",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "Google"
+   ],
+   "url": "https://thealibrary.org/p/2b6eec49-8141-4bc6-8fb9-a84bf74dc108"
+  },
+  {
+   "title": "일본 개봉 2027년 1월 8일 확정",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "The Death of Robin Hood"
+   ],
+   "url": "https://thealibrary.org/p/9b70c494-3826-4c05-97b8-bf3b65b37876"
+  },
+  {
+   "title": "일본판 성우에 이쿠타 토마 · 하타 메이",
+   "type": "행사",
+   "date": "2026-10-28",
+   "about": [
+    "Hexed"
+   ],
+   "url": "https://thealibrary.org/p/f5c12b93-aca4-4588-985b-6da5cde58803"
+  },
+  {
+   "title": "전 직원 산재 녹취 공개·재반박",
+   "type": "논란",
+   "date": "2026-10-28",
+   "about": [
+    "헤이지니"
+   ],
+   "url": "https://thealibrary.org/p/20133e7e-8a56-4dee-83bd-d1f608e9dcc0"
+  },
+  {
+   "title": "정부, 시위 막으려 SNS 차단 검토",
+   "type": "뉴스",
+   "date": "2026-10-27",
+   "about": [
+    "France"
+   ],
+   "url": "https://thealibrary.org/p/ba3bf06b-919e-4845-8818-8052f351dd46"
+  },
+  {
+   "title": "제니퍼 로런스, 캣니스 복귀 직접 확인",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "The Hunger Games: Sunrise on the Reaping"
+   ],
+   "url": "https://thealibrary.org/p/720ea206-9cd4-44ba-97db-28efdd76518a"
+  },
+  {
+   "title": "제작발표회",
+   "type": "행사",
+   "date": "2026-10-28",
+   "about": [
+    "라이어"
+   ],
+   "url": "https://thealibrary.org/p/8f6b1eed-c48a-46d0-9164-c18b9e00c003"
+  },
+  {
+   "title": "직접 작사한 신곡 'Perfect World' 발매",
+   "type": "싱글",
+   "date": "2026-10-28",
+   "about": [
+    "거미"
+   ],
+   "url": "https://thealibrary.org/p/714499d0-6bc3-4a85-b912-5993a48affc3"
+  },
+  {
+   "title": "첫 터치스크린 맥북 프로 발표",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "Apple"
+   ],
+   "url": "https://thealibrary.org/p/759e4c0f-05c0-4f61-893a-ba96d40c14f7"
+  },
+  {
+   "title": "춘천역세권 개발 용역 발주",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "춘천시"
+   ],
+   "url": "https://thealibrary.org/p/d8291944-017f-4f49-9477-3dc4f3b44e44"
+  },
+  {
+   "title": "톨레도 인근 고속열차 추돌 사고",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "Spain"
+   ],
+   "url": "https://thealibrary.org/p/ae65390c-a2db-4dd6-8dd4-202915d0bb7c"
+  },
+  {
+   "title": "팜스프링스 국제영화상 뱅가드상",
+   "type": "수상",
+   "date": "2026-10-28",
+   "about": [
+    "The Invite"
+   ],
+   "url": "https://thealibrary.org/p/9b3c3606-e481-4707-a1e0-cca940e55f02"
+  },
+  {
+   "title": "한미 국방장관 12월 워싱턴 회담·SCM 내년 초 합의",
+   "type": "뉴스",
+   "date": "2026-10-28",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/446e77f7-c0a3-4915-a058-0ce68f0ac7b4"
+  },
+  {
+   "title": "혼인신고 사실 인정",
+   "type": "결혼",
+   "date": "2026-10-28",
+   "about": [
+    "승리"
+   ],
+   "url": "https://thealibrary.org/p/2290aeeb-6ac6-4c45-abb7-740474639993"
+  },
+  {
+   "title": "수요미식회 144회 — 국밥 · 모둠 수육",
+   "type": "방송출연",
+   "date": null,
+   "about": [
+    "농민백암"
+   ],
+   "url": "https://thealibrary.org/p/470496c2-e95e-4dd5-b3d0-e540de1b880d"
+  },
+  {
+   "title": "전현무계획 3회 — 순대 · 수육",
+   "type": "방송출연",
+   "date": null,
+   "about": [
+    "농민백암"
+   ],
+   "url": "https://thealibrary.org/p/a0bd6d3c-3e5e-4325-9e22-7053315afcdb"
+  },
+  {
+   "title": "찾아라 맛있는 TV 570회 — 순댓국",
+   "type": "방송출연",
+   "date": null,
+   "about": [
+    "농민백암"
+   ],
+   "url": "https://thealibrary.org/p/bcaf5c47-905c-4901-bc8f-128c01f8f35d"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "Alan Jackson",
+   "category": "인물",
+   "disambig": "미국의 컨트리 가수",
+   "url": "https://thealibrary.org/p/b1c2c23c-d85b-440f-83cd-0ee5bce07289"
+  },
+  {
+   "name": "Beauty and the Beast",
+   "category": "작품",
+   "disambig": "1991년 미국 디즈니 애니메이션 영화",
+   "url": "https://thealibrary.org/p/0d5b0119-1911-4a9c-992b-68cfb79f2555"
+  },
+  {
+   "name": "Blossom",
+   "category": "작품",
+   "disambig": "2026년 일본 NHK 아침 드라마",
+   "url": "https://thealibrary.org/p/5faea39b-0a39-4e05-86ac-868b40d1648d"
+  },
+  {
+   "name": "Fortnite",
+   "category": "게임",
+   "disambig": "미국 에픽게임즈의 온라인 게임",
+   "url": "https://thealibrary.org/p/4190f527-4189-44c5-bd6a-63b37427cbc9"
+  },
+  {
+   "name": "Grand Theft Auto VI",
+   "category": "게임",
+   "disambig": "2026년 미국 록스타게임스 게임",
+   "url": "https://thealibrary.org/p/b6d5ce83-226b-427a-83b5-1c39bc82e467"
+  },
+  {
+   "name": "Hexed",
+   "category": "작품",
+   "disambig": "2026년 디즈니 애니메이션 영화",
+   "url": "https://thealibrary.org/p/730f84ab-d5f8-414e-b6bf-fd7af9792c2c"
+  },
+  {
+   "name": "John Carpenter",
+   "category": "인물",
+   "disambig": "미국의 영화감독",
+   "url": "https://thealibrary.org/p/b2482f7b-08d6-44f5-a760-e2c90578bfdc"
+  },
+  {
+   "name": "Kathleen Kennedy",
+   "category": "인물",
+   "disambig": "미국의 영화 제작자",
+   "url": "https://thealibrary.org/p/65061b39-9651-47fd-87e6-c81c02e16657"
+  },
+  {
+   "name": "Mushroom Murders",
+   "category": "작품",
+   "disambig": "파라마운트+ 호주 한정 시리즈",
+   "url": "https://thealibrary.org/p/a674a742-bd6b-4420-812c-d401a226cb29"
+  },
+  {
+   "name": "P4C",
+   "category": "단체",
+   "disambig": "일본의 음악 유닛",
+   "url": "https://thealibrary.org/p/a489f167-83be-4a43-a2af-c99efa2fd3ca"
+  },
+  {
+   "name": "Pride and Prejudice",
+   "category": "작품",
+   "disambig": "2026년 영국 넷플릭스 드라마",
+   "url": "https://thealibrary.org/p/8d74a06f-424c-45a0-be9d-eadb4a157aaf"
+  },
+  {
+   "name": "The Death of Robin Hood",
+   "category": "작품",
+   "disambig": "2026년 미국 영화",
+   "url": "https://thealibrary.org/p/b059b1a4-4d53-4d3c-88e3-ee1f43710df3"
+  },
+  {
+   "name": "The Hunger Games: Sunrise on the Reaping",
+   "category": "작품",
+   "disambig": "2026년 미국 영화",
+   "url": "https://thealibrary.org/p/3de26a28-8764-4606-a247-d10f70076b83"
+  },
+  {
+   "name": "The Invite",
+   "category": "작품",
+   "disambig": "2026년 미국 영화",
+   "url": "https://thealibrary.org/p/c316e7c4-9125-40c5-9b08-81ea2c60b566"
+  },
+  {
+   "name": "대탈출",
+   "category": "작품",
+   "disambig": "한국의 방 탈출 예능 프로그램",
+   "url": "https://thealibrary.org/p/72d2b79c-0a75-430e-81fe-32be57aa98ae"
+  },
+  {
+   "name": "백진희",
+   "category": "인물",
+   "disambig": "한국의 배우",
+   "url": "https://thealibrary.org/p/2a5a90b2-b1a2-42e5-8901-65b83dc83e18"
+  },
+  {
+   "name": "빗썸",
+   "category": "단체",
+   "disambig": "한국의 가상자산 거래소",
+   "url": "https://thealibrary.org/p/d8074be7-855c-4525-859f-432e584abaa8"
+  },
+  {
+   "name": "피오",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/d48d63db-80e8-4a6e-a1ed-9303f6b0f998"
+  },
+  {
+   "name": "오아",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/ee9ac397-2f90-4e5c-b4bd-d52f205d8b9d"
+  },
+  {
+   "name": "아이찡",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/72d039ed-66b0-4b6f-89d4-3364236f4543"
+  },
+  {
+   "name": "퇴촌갈비밥",
+   "category": "장소",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/c3bcd621-78bd-449e-97bc-c44c8cd536c0"
+  },
+  {
+   "name": "영",
+   "category": "인물",
+   "disambig": "",
+   "url": "https://thealibrary.org/p/e79cad36-afd4-4368-a6a1-8dd44182b707"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-11-03T23:50:34+00:00"
+}
