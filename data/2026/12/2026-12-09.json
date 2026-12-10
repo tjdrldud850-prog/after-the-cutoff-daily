@@ -5,8 +5,8 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 417,
-  "new_planets": 325,
+  "updates": 418,
+  "new_planets": 326,
   "bulk_added": 0
  },
  "updates": [
@@ -690,7 +690,7 @@
    "type": "개봉·방영",
    "date": "2026-12-17",
    "about": [
-    "미스터트롯3"
+    "미스터트롯4"
    ],
    "url": "https://thealibrary.org/p/65af2189-ce1a-4d06-8118-826fdaf7e0bc"
   },
@@ -3762,6 +3762,15 @@
     "히밥"
    ],
    "url": "https://thealibrary.org/p/fc0c8832-de21-4303-8322-18a4d21a411c"
+  },
+  {
+   "title": "크리스 에반스 · 크리스 헴스워스 · 케빈 파이기, 장충체육관 그린카펫서 한국 팬과 첫 만남",
+   "type": "행사",
+   "date": "2026-12-08",
+   "about": [
+    "Avengers: Doomsday"
+   ],
+   "url": "https://thealibrary.org/p/58d15e30-dbf9-4940-a63a-7092fa52ae43"
   }
  ],
  "new_planets": [
@@ -5714,8 +5723,14 @@
    "category": "인물",
    "disambig": "대한민국의 배우·방송인",
    "url": "https://thealibrary.org/p/db66e513-65fa-449b-a07e-d868f894c5d1"
+  },
+  {
+   "name": "미스터트롯4",
+   "category": "작품",
+   "disambig": "TV조선 트로트 경연 예능 네 번째 시즌",
+   "url": "https://thealibrary.org/p/050d1109-145b-4628-b745-080deffc59a7"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-09T01:20:21+00:00"
+ "exported_at": "2026-12-10T02:35:13+00:00"
 }
