@@ -6,7 +6,7 @@
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
   "updates": 563,
-  "new_planets": 362,
+  "new_planets": 361,
   "bulk_added": 0
  },
  "updates": [
@@ -1230,7 +1230,7 @@
    "type": "행사",
    "date": "2027-01-09",
    "about": [
-    "골든디스크어워즈"
+    "Korea"
    ],
    "url": "https://thealibrary.org/p/03e2b5c5-5def-475b-8005-5a4c3cc40070"
   },
@@ -2181,7 +2181,7 @@
   },
   {
    "title": "박시우 아시아 팬미팅 투어 홍콩 공연 전석 매진",
-   "type": "경과",
+   "type": "뉴스",
    "date": "2026-12-08",
    "about": [
     "박시우"
@@ -2634,7 +2634,7 @@
    "type": "뉴스",
    "date": "2026-12-09",
    "about": [
-    "Festival di Sanremo"
+    "Sanremo"
    ],
    "url": "https://thealibrary.org/p/51daab22-dcb0-4c78-96aa-34a31ddce6c2"
   },
@@ -2769,7 +2769,7 @@
    "type": "뉴스",
    "date": "2026-12-09",
    "about": [
-    "Sundance Film Festival"
+    "United States"
    ],
    "url": "https://thealibrary.org/p/1b44a8b3-80d0-44ad-b35a-40d1dba54b61"
   },
@@ -3017,11 +3017,11 @@
    "url": "https://thealibrary.org/p/ec1bffd2-15e0-40d1-a385-25c7448df402"
   },
   {
-   "title": "시에나 스파이로, 2027 BRIT Awards 첫 공연자로 발표",
+   "title": "시에나 스피로, 2027 BRIT Awards 첫 공연자로 발표",
    "type": "출연 확정",
    "date": "2026-12-09",
    "about": [
-    "BRIT Awards"
+    "London"
    ],
    "url": "https://thealibrary.org/p/692a1541-1635-43c0-8def-8d264f93cd76"
   },
@@ -3225,7 +3225,7 @@
   },
   {
    "title": "엔비디아 주주, 젠슨 황 복귀시킨 이사회 상대 주주대표소송",
-   "type": "경과",
+   "type": "뉴스",
    "date": "2026-12-04",
    "about": [
     "Nvidia"
@@ -3267,15 +3267,6 @@
     "Bắt cá ba tay"
    ],
    "url": "https://thealibrary.org/p/c22f9ab6-65ef-4a1c-9572-2fe90219467e"
-  },
-  {
-   "title": "영화 「平民股王」 촬영 마침 — 정런숴 · 쩡완팅 첫 부부 연기",
-   "type": "기타",
-   "date": "2026-12-08",
-   "about": [
-    "平民股王"
-   ],
-   "url": "https://thealibrary.org/p/219e6544-4e10-4261-a971-84a839b8f6c9"
   },
   {
    "title": "예비 시어머니 청산염 살해 혐의 30대, 1심 무죄 뒤 항소심서 무기징역 구형",
@@ -3981,7 +3972,7 @@
   },
   {
    "title": "제8회 담양 산타축제 출연진 · 프로그램 발표",
-   "type": "경과",
+   "type": "뉴스",
    "date": "2026-12-09",
    "about": [
     "담양군"
@@ -5076,6 +5067,15 @@
     "TLT"
    ],
    "url": "https://thealibrary.org/p/677ec483-0a3b-4270-9ea0-b05a281c21ab"
+  },
+  {
+   "title": "할인 15,490원 (12/07~12/27)",
+   "type": "할인",
+   "date": "2026-12-07",
+   "about": [
+    "KIRKLAND SIGNATURE 아이스크림 바"
+   ],
+   "url": "https://thealibrary.org/p/1e14267a-173e-4d27-9f18-7480ef9d5ddf"
   }
  ],
  "new_planets": [
@@ -5462,12 +5462,6 @@
    "category": "장소",
    "disambig": "토론토의 숙박·호텔",
    "url": "https://thealibrary.org/p/c4859536-a337-45ff-96da-98934bc028d5"
-  },
-  {
-   "name": "Festival di Sanremo",
-   "category": "작품",
-   "disambig": "이탈리아 산레모 가요제(1951~, Rai 주최 · 아리스톤 극장), 2027년 77회 2월 16~20일",
-   "url": "https://thealibrary.org/p/38e07169-445a-4419-8205-0bcb4ea0a7f1"
   },
   {
    "name": "Fiera di Cagliari",
@@ -6068,12 +6062,6 @@
    "category": "인물",
    "disambig": "이탈리아의 TV 진행자 · 전 댄서(1989년생), 2027 산레모 가요제 예술감독",
    "url": "https://thealibrary.org/p/30e0b6c9-e0fb-41d4-afce-a4fb702e2659"
-  },
-  {
-   "name": "Sundance Film Festival",
-   "category": "작품",
-   "disambig": "미국 최대 독립영화제(1978~, 선댄스 인스티튜트 주최), 2027년부터 콜로라도 볼더 개최",
-   "url": "https://thealibrary.org/p/706c6fad-0fea-4015-b17c-997c28a1bcea"
   },
   {
    "name": "Sunday in Brooklyn",
@@ -7250,8 +7238,14 @@
    "category": "단체",
    "disambig": "부산 부산진구 당감동의 KAIST 부설 과학영재학교(1991년 부산과학고로 개교, 2003년 영재학교 전환)",
    "url": "https://thealibrary.org/p/f7f883b7-cfb1-4d99-9fdb-db887c421faa"
+  },
+  {
+   "name": "KIRKLAND SIGNATURE 아이스크림 바",
+   "category": "제품",
+   "disambig": "코스트코 코리아 냉동·간편식",
+   "url": "https://thealibrary.org/p/d80de7dd-1622-4b85-b42d-dca2771a078f"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-10T02:35:14+00:00"
+ "exported_at": "2026-12-11T03:49:08+00:00"
 }
