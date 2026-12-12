@@ -5,7 +5,7 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 566,
+  "updates": 563,
   "new_planets": 355,
   "bulk_added": 0
  },
@@ -191,15 +191,6 @@
    "url": "https://thealibrary.org/p/637e6e8e-3a6c-497b-be62-b5c7872b1c09"
   },
   {
-   "title": "AEN 시즌 그리팅 팝업스토어 참여",
-   "type": "행사",
-   "date": "2026-12-17",
-   "about": [
-    "AEN"
-   ],
-   "url": "https://thealibrary.org/p/1ec5f84a-b6c5-497a-b5b4-d4e675ca7dd0"
-  },
-  {
    "title": "AMRO, 한국 내년 성장률 4.0% 전망",
    "type": "뉴스",
    "date": "2026-12-10",
@@ -333,15 +324,6 @@
     "DL이앤씨"
    ],
    "url": "https://thealibrary.org/p/f198e09b-4a66-4ab1-bdda-afcf399bff26"
-  },
-  {
-   "title": "Dior 홀리데이 팝업 「Dior Sweet Atelier of Dreams」",
-   "type": "행사",
-   "date": "2026-12-11",
-   "about": [
-    "Dior"
-   ],
-   "url": "https://thealibrary.org/p/c9ab3184-4b89-40ee-b9db-1614dfd95636"
   },
   {
    "title": "Dorint, 만하임 옛 병영에 Essential by Dorint 7번째 호텔 개장",
@@ -4223,15 +4205,6 @@
    "url": "https://thealibrary.org/p/981763b0-72e9-467f-8784-c5160c2201bc"
   },
   {
-   "title": "조 말론 런던 「Tartan Tales」 팝업, 하라카도",
-   "type": "행사",
-   "date": "2026-12-10",
-   "about": [
-    "Jo Malone London"
-   ],
-   "url": "https://thealibrary.org/p/bb8ff12c-f0a5-4b3b-ac46-77400b848ef1"
-  },
-  {
    "title": "조국혁신당, 탄핵 가결에 「사법정의 세우라는 국민 요구」",
    "type": "뉴스",
    "date": "2026-12-10",
@@ -7238,5 +7211,5 @@
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-11T03:49:09+00:00"
+ "exported_at": "2026-12-12T02:05:44+00:00"
 }
