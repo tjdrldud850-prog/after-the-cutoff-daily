@@ -6,7 +6,7 @@
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
   "updates": 448,
-  "new_planets": 396,
+  "new_planets": 411,
   "bulk_added": 0
  },
  "updates": [
@@ -31,7 +31,7 @@
   {
    "title": "2026 뮤직뱅크 글로벌 페스티벌 인 재팬",
    "type": "행사",
-   "date": "2026-12-13",
+   "date": "2026-12-12",
    "about": [
     "뮤직뱅크"
    ],
@@ -6419,8 +6419,98 @@
    "category": "인물",
    "disambig": "대한민국의 래퍼 · 가수(2000년생), 더보이즈 멤버",
    "url": "https://thealibrary.org/p/1a6a51a0-0afd-4818-a5ac-b55ed414af7c"
+  },
+  {
+   "name": "김진우",
+   "category": "인물",
+   "disambig": "WINNER 멤버 · 가수(1991년생)",
+   "url": "https://thealibrary.org/p/7bdbbe15-9b22-4441-b86e-17d8e3eee4b5"
+  },
+  {
+   "name": "원빈",
+   "category": "인물",
+   "disambig": "RIIZE 멤버 · 가수(2002년생)",
+   "url": "https://thealibrary.org/p/11903d87-a12a-4ed6-9d72-cb5bca1bbbbf"
+  },
+  {
+   "name": "윤재혁",
+   "category": "인물",
+   "disambig": "트레저 멤버 · 가수(2001년생)",
+   "url": "https://thealibrary.org/p/3355d4cd-f1d8-4920-8adb-822bbf048bf2"
+  },
+  {
+   "name": "준규",
+   "category": "인물",
+   "disambig": "트레저 멤버 · 가수(2000년생)",
+   "url": "https://thealibrary.org/p/5637083f-d190-4458-aaa2-5fb7a2a429d0"
+  },
+  {
+   "name": "박정우",
+   "category": "인물",
+   "disambig": "트레저 멤버 · 가수(2004년생)",
+   "url": "https://thealibrary.org/p/c802bf78-8926-4d5b-bac7-f8a8f79799bb"
+  },
+  {
+   "name": "소정환",
+   "category": "인물",
+   "disambig": "트레저 멤버 · 가수(2005년생)",
+   "url": "https://thealibrary.org/p/a27ad9fd-56c1-4ad7-b835-66aeb2fea2cf"
+  },
+  {
+   "name": "소희",
+   "category": "인물",
+   "disambig": "RIIZE 멤버 · 가수(2003년생)",
+   "url": "https://thealibrary.org/p/e6bdead4-8b39-492e-9583-f771d0c33eea"
+  },
+  {
+   "name": "아사히",
+   "category": "인물",
+   "disambig": "트레저 멤버 · 가수(2001년생, 일본 출신)",
+   "url": "https://thealibrary.org/p/0f2de52d-6c66-4198-9b43-b6a20505296f"
+  },
+  {
+   "name": "유사랑",
+   "category": "인물",
+   "disambig": "이즈나 멤버 · 가수(2007년생)",
+   "url": "https://thealibrary.org/p/fb994ba2-9ae4-45db-833f-8f9c75d80f2c"
+  },
+  {
+   "name": "이승훈",
+   "category": "인물",
+   "disambig": "WINNER 멤버 · 래퍼 · 댄서(1992년생)",
+   "url": "https://thealibrary.org/p/27a07618-f9ab-4d1e-bce7-2bef0fcf4cd2"
+  },
+  {
+   "name": "하루토",
+   "category": "인물",
+   "disambig": "트레저 멤버 · 래퍼(2004년생, 일본 출신)",
+   "url": "https://thealibrary.org/p/67dd16c0-edae-48eb-95e4-e31cc66f1c1e"
+  },
+  {
+   "name": "마이",
+   "category": "인물",
+   "disambig": "이즈나 멤버 · 가수(2004년생, 일본 출신)",
+   "url": "https://thealibrary.org/p/0daa7a16-2f7c-4c8f-abd2-4729c8a9cbc4"
+  },
+  {
+   "name": "정세비",
+   "category": "인물",
+   "disambig": "이즈나 멤버 · 가수(2008년생)",
+   "url": "https://thealibrary.org/p/042f9b01-db51-4d2b-bf0f-1c5c66f93e62"
+  },
+  {
+   "name": "최정은",
+   "category": "인물",
+   "disambig": "이즈나 멤버 · 가수(2007년생)",
+   "url": "https://thealibrary.org/p/c8199088-1e80-4418-83da-b3981fadd4e3"
+  },
+  {
+   "name": "코코",
+   "category": "인물",
+   "disambig": "이즈나 멤버 · 가수 · 댄서(2006년생, 일본 출신)",
+   "url": "https://thealibrary.org/p/82a9f4e4-de35-4d8b-a2bf-727896896252"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-12T02:05:46+00:00"
+ "exported_at": "2026-12-13T01:32:04+00:00"
 }
