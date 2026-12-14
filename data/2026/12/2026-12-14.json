@@ -5,7 +5,7 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 234,
+  "updates": 240,
   "new_planets": 239,
   "bulk_added": 0
  },
@@ -2115,6 +2115,60 @@
     "Hussain Jamilul"
    ],
    "url": "https://thealibrary.org/p/57101dbf-8703-4ea6-a0a0-017d4cc5db69"
+  },
+  {
+   "title": "「2026 올리브영 어워즈」 수상 상품 팝업, 올리브영N 성수",
+   "type": "행사",
+   "date": "2026-12-06",
+   "about": [
+    "CJ올리브영"
+   ],
+   "url": "https://thealibrary.org/p/2ae1b78e-6814-46c1-a2d4-a91505967496"
+  },
+  {
+   "title": "온그리디언츠 딸기 하우스 팝업, 성수",
+   "type": "행사",
+   "date": "2026-11-13",
+   "about": [
+    "성수동2가"
+   ],
+   "url": "https://thealibrary.org/p/a4b4f442-7493-49c5-8794-1f34ad6ae9af"
+  },
+  {
+   "title": "쿠에른 홀리데이 팝업, 성수",
+   "type": "행사",
+   "date": "2026-12-01",
+   "about": [
+    "성수동2가"
+   ],
+   "url": "https://thealibrary.org/p/7c1d1057-2422-4856-b27b-a084417d8a9a"
+  },
+  {
+   "title": "하정우 · 차정원 열애 인정, 「7월 결혼은 사실 아냐」",
+   "type": "뉴스",
+   "date": "2026-02-04",
+   "about": [
+    "하정우"
+   ],
+   "url": "https://thealibrary.org/p/7d794831-ecff-47c2-b566-4dafca18853d"
+  },
+  {
+   "title": "하정우 · 차정원, 12월 13일 비공개 결혼 발표",
+   "type": "결혼",
+   "date": "2026-10-14",
+   "about": [
+    "하정우"
+   ],
+   "url": "https://thealibrary.org/p/2c274dd9-433f-436a-bc0c-a7a553c2d15e"
+  },
+  {
+   "title": "하정우 · 차정원, 연예계 동료로 만나 교제 시작",
+   "type": "뉴스",
+   "date": "2020",
+   "about": [
+    "하정우"
+   ],
+   "url": "https://thealibrary.org/p/9e9c154a-62a1-4e6b-a26f-957cbb88fbb4"
   }
  ],
  "new_planets": [
@@ -3554,5 +3608,5 @@
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-14T01:13:44+00:00"
+ "exported_at": "2026-12-14T01:37:30+00:00"
 }
