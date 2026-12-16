@@ -5,7 +5,7 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 528,
+  "updates": 529,
   "new_planets": 309,
   "bulk_added": 0
  },
@@ -4761,6 +4761,15 @@
     "藤井風"
    ],
    "url": "https://thealibrary.org/p/d4def4a1-1f95-4daf-ad3f-d49b4dc7ca3f"
+  },
+  {
+   "title": "샤넬 홀리데이 팝업, 성수",
+   "type": "행사",
+   "date": "2026-11-21",
+   "about": [
+    "CHANEL"
+   ],
+   "url": "https://thealibrary.org/p/fa8a4b98-4150-4f9b-9895-c14645688d51"
   }
  ],
  "new_planets": [
@@ -6620,5 +6629,5 @@
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-15T03:00:46+00:00"
+ "exported_at": "2026-12-16T01:36:00+00:00"
 }
