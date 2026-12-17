@@ -5,7 +5,7 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 688,
+  "updates": 689,
   "new_planets": 248,
   "bulk_added": 0
  },
@@ -6201,6 +6201,15 @@
     "Changsha"
    ],
    "url": "https://thealibrary.org/p/19713a2f-88b6-4909-a3e6-699760a7b6d9"
+  },
+  {
+   "title": "「가능한 사랑」, 아카데미 국제장편영화상 예비후보 15편 선정",
+   "type": "뉴스",
+   "date": "2026-12-15",
+   "about": [
+    "가능한 사랑"
+   ],
+   "url": "https://thealibrary.org/p/6c3647e7-4480-4ee8-aed7-e6afe6c5f739"
   }
  ],
  "new_planets": [
@@ -7694,5 +7703,5 @@
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-16T01:36:01+00:00"
+ "exported_at": "2026-12-17T03:32:20+00:00"
 }
