@@ -6,7 +6,7 @@
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
   "updates": 1239,
-  "new_planets": 794,
+  "new_planets": 808,
   "bulk_added": 0
  },
  "updates": [
@@ -15926,8 +15926,92 @@
    "category": "장소",
    "disambig": "캐나다 리치먼드 랜즈다운 센터의 24시간 홍콩식 식당",
    "url": "https://thealibrary.org/p/abd666f4-ee7c-4f13-ad52-69a387d7307b"
+  },
+  {
+   "name": "Anurag Kashyap",
+   "category": "인물",
+   "disambig": "인도 힌디 영화감독 · 제작자 · 각본가 · 배우(1972년생, 고라크푸르) — 「Black Friday」 · 「Dev.D」 · 「Gangs of Wasseypur」",
+   "url": "https://thealibrary.org/p/c3af47ea-f404-4677-8a55-cd36e342b379"
+  },
+  {
+   "name": "Bạn và Bè",
+   "category": "작품",
+   "disambig": "2019년 무렵 제작된 베트남 뮤직 필름(노래 「Bạn và Bè」 · 「Đời là thế thôi」 홍보), 흐어 민 닷 · 꽉 응옥 뚜옌 · 히에우 히엔 · 레 남 출연 — 2026년 폭력 조장 혐의 수사",
+   "url": "https://thealibrary.org/p/3f751785-5aa4-497d-b979-ca6343523ba4"
+  },
+  {
+   "name": "Josefine Preuß",
+   "category": "인물",
+   "disambig": "독일 배우 · 성우(1986년생, 체데니크) — 「Schloss Einstein」 · 「Türkisch für Anfänger」 · 「Die Hebamme」",
+   "url": "https://thealibrary.org/p/e024ef9e-47bc-448c-b5fa-619b888788c0"
+  },
+  {
+   "name": "Kunal Khemu",
+   "category": "인물",
+   "disambig": "인도 힌디 영화 배우 · 감독(1983년생, 스리나가르) — 「Kalyug」 · 「Golmaal 3」 · 「Madgaon Express」 감독",
+   "url": "https://thealibrary.org/p/156233cb-8fa0-49ad-9aaf-ac4e2f5e77d1"
+  },
+  {
+   "name": "Puri Jagannadh",
+   "category": "인물",
+   "disambig": "인도 텔루구 영화감독 · 각본가 · 제작자(1966년생) — 「Badri」 · 「Pokiri」 · 「iSmart Shankar」 · 「Liger」",
+   "url": "https://thealibrary.org/p/e80e7cc2-bbc6-41dc-b1e3-636f72eaebf7"
+  },
+  {
+   "name": "Rohit Shetty",
+   "category": "인물",
+   "disambig": "인도 힌디 영화감독(1974년생) — 「Golmaal」 시리즈 · 「Singham」",
+   "url": "https://thealibrary.org/p/6061f679-e4c6-4c8a-bdff-65c482e48cc0"
+  },
+  {
+   "name": "Samyuktha",
+   "category": "인물",
+   "disambig": "인도 텔루구 · 말라얄람 영화 배우(1995년생, 팔라카드) — 「Bheemla Nayak」 · 「Virupaksha」 · 「Slum Dog: 33 Temple Road」",
+   "url": "https://thealibrary.org/p/94ab3959-0f8e-442d-976c-0442a342a2a8"
+  },
+  {
+   "name": "Sharman Joshi",
+   "category": "인물",
+   "disambig": "인도 힌디 영화 배우(1979년생) — 「Rang De Basanti」 · 「Golmaal」 · 「3 Idiots」",
+   "url": "https://thealibrary.org/p/575c6708-df50-4de8-a859-31d45cf70ef4"
+  },
+  {
+   "name": "Shreyas Talpade",
+   "category": "인물",
+   "disambig": "인도 힌디 · 마라티 영화 배우(1976년생, 뭄바이) — 「Om Shanti Om」 · 「Golmaal Returns」 · 「Pushpa」 힌디 더빙",
+   "url": "https://thealibrary.org/p/3fef62eb-b489-4f2a-aa51-2a244c36e724"
+  },
+  {
+   "name": "Tusshar Kapoor",
+   "category": "인물",
+   "disambig": "인도 힌디 영화 배우 · 제작자(1976년생, 뭄바이) — 「Golmaal」 시리즈",
+   "url": "https://thealibrary.org/p/f6449dc7-621c-4cd6-857b-cecaebf1b5db"
+  },
+  {
+   "name": "Uwe Ochsenknecht",
+   "category": "인물",
+   "disambig": "독일 배우 · 가수(1956년생, 비블리스) — 「Das Boot」 · 「Männer」 · 「Schtonk!」 · 「Der Bulle und das Landei」",
+   "url": "https://thealibrary.org/p/f17259ee-a814-45a0-84fe-480e6a0c24ca"
+  },
+  {
+   "name": "段奕宏",
+   "category": "인물",
+   "disambig": "중국 배우(1973년생, 신장 이닝), 중국국가화극원 소속 — 「士兵突击」 · 「我的团长我的团」 · 「白鹿原」",
+   "url": "https://thealibrary.org/p/5b325414-74f2-47f8-a7ea-2767d266bf81"
+  },
+  {
+   "name": "陶虹",
+   "category": "인물",
+   "disambig": "중국 배우(1972년생, 장쑤 우시), 전 싱크로나이즈드 스위밍 선수 — 「Colors of the Blind」 · 「Sunny Piggy」",
+   "url": "https://thealibrary.org/p/46276bd5-f3d4-4c64-8017-6dc5a4e45275"
+  },
+  {
+   "name": "커피빈코리아",
+   "category": "단체",
+   "disambig": "서울 강남구 삼성동의 커피 전문점 운영사 커피빈코리아(2000년 설립, 2026-12 매장 브랜드를 「커피서울」로 바꿈)",
+   "url": "https://thealibrary.org/p/ecf3c5d4-8df3-4cbf-886d-aa20eb37d185"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-19T10:05:36+00:00"
+ "exported_at": "2026-12-19T10:32:03+00:00"
 }
