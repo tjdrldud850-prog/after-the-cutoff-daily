@@ -5,8 +5,8 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 1236,
-  "new_planets": 791,
+  "updates": 1239,
+  "new_planets": 794,
   "bulk_added": 0
  },
  "updates": [
@@ -11133,6 +11133,33 @@
     "Hilary Duff"
    ],
    "url": "https://thealibrary.org/p/d89fa80c-7107-4df4-92b7-a67430b0011e"
+  },
+  {
+   "title": "UBC 카페 Great Dane, 임대 갱신 안 돼 2027년 2월 문 닫음",
+   "type": "폐장",
+   "date": "2027-02",
+   "about": [
+    "Great Dane Coffee"
+   ],
+   "url": "https://thealibrary.org/p/cdbe01b4-7fa3-4c25-b5c1-ccad7daac060"
+  },
+  {
+   "title": "Wyndham, 고아 안주나에 34실 Kamah Resort & Spa 개장",
+   "type": "개장",
+   "date": "2026-12-18",
+   "about": [
+    "Kamah Resort & Spa Goa Anjuna"
+   ],
+   "url": "https://thealibrary.org/p/bcbacb25-4ed0-4921-b9f9-4a131067c2b2"
+  },
+  {
+   "title": "리치먼드 24시간 식당 No. 9 Restaurant, 12월 28일께 28년 만에 문 닫음",
+   "type": "폐장",
+   "date": "2026-12-28",
+   "about": [
+    "No. 9 Restaurant"
+   ],
+   "url": "https://thealibrary.org/p/f3adc082-62a6-4a77-9ef7-f17041899696"
   }
  ],
  "new_planets": [
@@ -15881,8 +15908,26 @@
    "category": "단체",
    "disambig": "Jflow · 짱유의 대한민국 일렉트로닉 힙합 듀오(2022년 결성)",
    "url": "https://thealibrary.org/p/d9b9080b-5154-4b5e-ba4e-5e6b1f6f97fb"
+  },
+  {
+   "name": "Great Dane Coffee",
+   "category": "장소",
+   "disambig": "캐나다 밴쿠버 UBC 캠퍼스의 카페",
+   "url": "https://thealibrary.org/p/c59d56ba-9001-4e9e-a825-b88e37550f68"
+  },
+  {
+   "name": "Kamah Resort & Spa Goa Anjuna",
+   "category": "장소",
+   "disambig": "인도 고아 안주나의 리조트(Trademark Collection by Wyndham)",
+   "url": "https://thealibrary.org/p/f6d84d2f-0b58-47e0-bc56-bbb238063901"
+  },
+  {
+   "name": "No. 9 Restaurant",
+   "category": "장소",
+   "disambig": "캐나다 리치먼드 랜즈다운 센터의 24시간 홍콩식 식당",
+   "url": "https://thealibrary.org/p/abd666f4-ee7c-4f13-ad52-69a387d7307b"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-19T07:07:00+00:00"
+ "exported_at": "2026-12-19T10:05:36+00:00"
 }
