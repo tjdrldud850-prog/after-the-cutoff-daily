@@ -5,8 +5,8 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 285,
-  "new_planets": 229,
+  "updates": 286,
+  "new_planets": 232,
   "bulk_added": 0
  },
  "updates": [
@@ -843,7 +843,7 @@
    "type": "뉴스",
    "date": "2026-12-19",
    "about": [
-    "Korea"
+    "대전광역시"
    ],
    "url": "https://thealibrary.org/p/c2b6501e-1777-4eb3-8192-b8dcf94a528a"
   },
@@ -1932,7 +1932,7 @@
    "type": "뉴스",
    "date": "2026-12-19",
    "about": [
-    "Korea"
+    "서울특별시"
    ],
    "url": "https://thealibrary.org/p/493dbea9-d395-460a-bba1-850d0d05089e"
   },
@@ -2574,6 +2574,15 @@
     "뮤직하이"
    ],
    "url": "https://thealibrary.org/p/4b753a5d-70a4-483c-a2e4-4286e6d9acbf"
+  },
+  {
+   "title": "「놀면 뭐하니?」 95 서울가요제 대상 로이킴 — 수상 결과",
+   "type": "회차",
+   "date": "2026-12-19",
+   "about": [
+    "놀면 뭐하니?"
+   ],
+   "url": "https://thealibrary.org/p/582b0f06-dca4-45c8-b6a8-84778f0fff5a"
   }
  ],
  "new_planets": [
@@ -3950,8 +3959,26 @@
    "category": "인물",
    "disambig": "대한민국의 모델(광고 · 뮤직비디오), 2026년 모델 게바라와 결혼",
    "url": "https://thealibrary.org/p/d9a577f7-6f10-48d6-8261-997d18ab2822"
+  },
+  {
+   "name": "선우정아",
+   "category": "인물",
+   "disambig": "대한민국의 싱어송라이터 · 음악 프로듀서 — 2006년 1집 《Masstige》로 데뷔, 2NE1 「아파 (Slow)」 작사 · 작곡",
+   "url": "https://thealibrary.org/p/5f4c0f88-04aa-420a-9776-6c8a61eee727"
+  },
+  {
+   "name": "정일영",
+   "category": "인물",
+   "disambig": "대한민국의 프랑스어 강사 · 인하대학교 초빙교수 — 30년 시간강사 끝에 2026년 초빙교수, 방송 · 유튜브로 알려짐",
+   "url": "https://thealibrary.org/p/99ab1c54-5b8b-44f5-a3d5-e16bce75c5b9"
+  },
+  {
+   "name": "한영애",
+   "category": "인물",
+   "disambig": "대한민국의 가수 · 싱어송라이터 · 연극 · 뮤지컬 배우 — 1976년 해바라기로 데뷔, 신촌블루스 결성 멤버",
+   "url": "https://thealibrary.org/p/a007c229-9bf1-4da7-90ee-a642cb9dda29"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-19T19:28:14+00:00"
+ "exported_at": "2026-12-20T01:28:50+00:00"
 }
