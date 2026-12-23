@@ -5,8 +5,8 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 545,
-  "new_planets": 289,
+  "updates": 552,
+  "new_planets": 292,
   "bulk_added": 0
  },
  "updates": [
@@ -4914,6 +4914,69 @@
     "Hillingdon"
    ],
    "url": "https://thealibrary.org/p/93ce8f54-f664-4b68-b9e5-d954785cdceb"
+  },
+  {
+   "title": "「어벤져스: 둠스데이」 누적 관객 311만 7351명, 개봉 뒤 7일 연속 1위",
+   "type": "흥행 기록",
+   "date": "2026-12-22",
+   "about": [
+    "Avengers: Doomsday"
+   ],
+   "url": "https://thealibrary.org/p/8d828938-6eb7-469a-ad24-1ba083cb2483"
+  },
+  {
+   "title": "더현대 서울 「크리스마스 빌리지」, 1985년 뉴욕 거리",
+   "type": "행사",
+   "date": "2026-11-10",
+   "about": [
+    "더현대 서울"
+   ],
+   "url": "https://thealibrary.org/p/b935f16e-6b95-44e5-a2aa-177434e3654d"
+  },
+  {
+   "title": "듀오링고 국내 첫 팝업 「듀오마트 서울」, 롯데월드몰",
+   "type": "행사",
+   "date": "2026-12-21",
+   "about": [
+    "Duolingo"
+   ],
+   "url": "https://thealibrary.org/p/1f46e66f-7d7c-4dd2-b15f-b0c35b8ff057"
+  },
+  {
+   "title": "롯데백화점 본점 크리스마스 베이커리 마켓",
+   "type": "행사",
+   "date": "2026-12-23",
+   "about": [
+    "롯데백화점"
+   ],
+   "url": "https://thealibrary.org/p/62caaab6-4f7f-4902-9276-a45df5c8ca3d"
+  },
+  {
+   "title": "루에브르 「홀리데이 메종」 팝업, 성수동",
+   "type": "행사",
+   "date": "2026-11-20",
+   "about": [
+    "루에브르"
+   ],
+   "url": "https://thealibrary.org/p/91e74f2b-5566-45e1-821d-94b36970989f"
+  },
+  {
+   "title": "모던하우스 「매지컬 크리스마스」 팝업, 여의도 지하보도",
+   "type": "행사",
+   "date": "2026-11-04",
+   "about": [
+    "모던하우스"
+   ],
+   "url": "https://thealibrary.org/p/509c263a-9ee1-47d5-ad72-9af0ea925527"
+  },
+  {
+   "title": "치이카와 팝업 「치이카와 클리닉」, 더현대 서울",
+   "type": "행사",
+   "date": "2026-11-27",
+   "about": [
+    "Chiikawa"
+   ],
+   "url": "https://thealibrary.org/p/65d81914-5508-4c11-afc3-6c3df6ecd118"
   }
  ],
  "new_planets": [
@@ -6650,8 +6713,26 @@
    "category": "인물",
    "disambig": "SBS 「우리들의 발라드2」 6위(TOP6) 가수(SM C&C)",
    "url": "https://thealibrary.org/p/8e410865-9d0d-458f-bba2-f8b482fbe391"
+  },
+  {
+   "name": "Duolingo",
+   "category": "단체",
+   "disambig": "미국 피츠버그의 외국어 학습 앱 기업",
+   "url": "https://thealibrary.org/p/a0412a4f-6c3c-49fd-b1c9-d65319841d3c"
+  },
+  {
+   "name": "루에브르",
+   "category": "단체",
+   "disambig": "2019년 론칭한 한국 핸드백 · 여성복 디자이너 브랜드(이터널그룹)",
+   "url": "https://thealibrary.org/p/bcdcfda1-e674-41c4-87db-723be296f312"
+  },
+  {
+   "name": "모던하우스",
+   "category": "단체",
+   "disambig": "한국 생활용품 · 가구 · 인테리어 소매 브랜드(운영 엠에이치앤코)",
+   "url": "https://thealibrary.org/p/da63d063-f7dd-4d25-84bd-f57b11e12515"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-23T02:58:29+00:00"
+ "exported_at": "2026-12-23T03:51:59+00:00"
 }
