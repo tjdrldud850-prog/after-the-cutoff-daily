@@ -5,8 +5,8 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 424,
-  "new_planets": 349,
+  "updates": 429,
+  "new_planets": 351,
   "bulk_added": 0
  },
  "updates": [
@@ -3825,6 +3825,51 @@
     "博多水炊き よし川"
    ],
    "url": "https://thealibrary.org/p/a1bcf150-9f9e-41de-9976-56e1db49950f"
+  },
+  {
+   "title": "XYZ 성수 12월 팝업 「걱정 마! 울어도 돼! 사실 산타는 없거든!」",
+   "type": "행사",
+   "date": "2026-12-01",
+   "about": [
+    "성수동2가"
+   ],
+   "url": "https://thealibrary.org/p/5b866f55-cbbc-4c8b-927f-92b076eb5706"
+  },
+  {
+   "title": "베리시 × 헬로키티 팝업, 성수 서연무장",
+   "type": "행사",
+   "date": "2026-12-01",
+   "about": [
+    "베리시"
+   ],
+   "url": "https://thealibrary.org/p/716203a9-dc6c-48a2-979d-c74e55950c29"
+  },
+  {
+   "title": "지수, 첫 정규 앨범 선공개 싱글 「CLICK」",
+   "type": "싱글",
+   "date": "2026-09-04",
+   "about": [
+    "지수"
+   ],
+   "url": "https://thealibrary.org/p/d798a61a-4a7c-4201-9be9-7caaf2892d16"
+  },
+  {
+   "title": "짱구는 못말려 전시 「놀자! 시공간 대모험」, 성수동",
+   "type": "행사",
+   "date": "2026-10-17",
+   "about": [
+    "クレヨンしんちゃん"
+   ],
+   "url": "https://thealibrary.org/p/e5b87652-498b-4c7d-af89-489ba5ed7172"
+  },
+  {
+   "title": "페이블 첫 팝업 「UNFINISHED FABLE」, LCDC SEOUL",
+   "type": "행사",
+   "date": "2026-12-01",
+   "about": [
+    "페이블"
+   ],
+   "url": "https://thealibrary.org/p/248660d8-3373-4c2f-9e5d-91203d323813"
   }
  ],
  "new_planets": [
@@ -5921,8 +5966,20 @@
    "category": "작품",
    "disambig": "JTBC 모창 음악 예능(2012~)",
    "url": "https://thealibrary.org/p/53135de0-9b1e-4d5b-be23-e39b409b677f"
+  },
+  {
+   "name": "베리시",
+   "category": "단체",
+   "disambig": "2021년 시작한 한국 언더웨어 · 의류 브랜드(운영 딥다이브)",
+   "url": "https://thealibrary.org/p/23c9abef-b17a-4c44-90d1-663543d80c64"
+  },
+  {
+   "name": "페이블",
+   "category": "단체",
+   "disambig": "2026년 앳네이처가 내놓은 한국 알코올 프리 향수 브랜드",
+   "url": "https://thealibrary.org/p/c11035e7-477e-4f7a-8366-22829071991a"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-25T00:30:06+00:00"
+ "exported_at": "2026-12-25T01:04:39+00:00"
 }
