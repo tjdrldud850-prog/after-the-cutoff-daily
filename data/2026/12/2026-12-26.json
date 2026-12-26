@@ -5,7 +5,7 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 203,
+  "updates": 213,
   "new_planets": 146,
   "bulk_added": 0
  },
@@ -1836,6 +1836,96 @@
     "Đất Phương Nam"
    ],
    "url": "https://thealibrary.org/p/4996f3cb-fd7c-4736-bc45-e013320592d6"
+  },
+  {
+   "title": "2026 MAMA AWARDS × PEANUTS 굿즈 팝업 부산 서면 삼정타워",
+   "type": "행사",
+   "date": "2026-12-18",
+   "about": [
+    "Peanuts"
+   ],
+   "url": "https://thealibrary.org/p/887ab221-d879-4a2c-bf5a-7385fd83ec6c"
+  },
+  {
+   "title": "MBC 가요대제전 사전 녹화 당첨 취소 하루 만에 되돌림",
+   "type": "뉴스",
+   "date": "2026-12-24",
+   "about": [
+    "리센느 RESCENE"
+   ],
+   "url": "https://thealibrary.org/p/5a7483dd-42a7-4904-aa26-60a7d3dcf864"
+  },
+  {
+   "title": "MBC 가요대제전 사전 녹화 팬 300명 당첨 취소",
+   "type": "뉴스",
+   "date": "2026-12-23",
+   "about": [
+    "리센느 RESCENE"
+   ],
+   "url": "https://thealibrary.org/p/328561cd-4267-47d4-8d6b-138c30a61f06"
+  },
+  {
+   "title": "「2026 SBS 가요대전 30th」 둘째 날, 이틀 연속 2049 시청률 동시간대 1위",
+   "type": "뉴스",
+   "date": "2026-12-25",
+   "about": [
+    "SBS"
+   ],
+   "url": "https://thealibrary.org/p/4b77fc9f-c6ca-4b82-b8d3-7808afef036c"
+  },
+  {
+   "title": "「너의 그라운드」 첫 회 시청률 1.6%, 올해 MBC 금토극 첫 회 중 최저",
+   "type": "흥행 기록",
+   "date": "2026-12-25",
+   "about": [
+    "너의 그라운드"
+   ],
+   "url": "https://thealibrary.org/p/faafc12c-2a46-448f-8996-f9bf09beabf4"
+  },
+  {
+   "title": "「천천히 강렬하게」 파트3 공개, 22회로 완결",
+   "type": "개봉·방영",
+   "date": "2026-12-25",
+   "about": [
+    "천천히 강렬하게"
+   ],
+   "url": "https://thealibrary.org/p/87e3db47-6596-462e-811a-b42ea4d45541"
+  },
+  {
+   "title": "미나미 · 규진 · 이서 SBS 가요대전 합동 무대, 화면 3초 암전 보도",
+   "type": "뉴스",
+   "date": "2026-12-24",
+   "about": [
+    "리센느 RESCENE"
+   ],
+   "url": "https://thealibrary.org/p/7c7a5e0a-e805-44b0-98e2-8e182f41f14a"
+  },
+  {
+   "title": "알레시(ALESSI) 홀리데이 팝업 신세계백화점 강남점",
+   "type": "행사",
+   "date": "2026-12-26",
+   "about": [
+    "신세계백화점 강남점"
+   ],
+   "url": "https://thealibrary.org/p/5e83427a-8f67-41a0-a14e-fbdf0902c8db"
+  },
+  {
+   "title": "원이 · 소속사 대표 · PD, 유튜브 휴재 직접 해명",
+   "type": "뉴스",
+   "date": "2026-12-21",
+   "about": [
+    "리센느 RESCENE"
+   ],
+   "url": "https://thealibrary.org/p/4db64139-ceb0-4512-9c12-cb170c273080"
+  },
+  {
+   "title": "원이 유튜브 「안녕하세요원이입니다잘부탁드립니다」 장기 휴재",
+   "type": "휴재",
+   "date": "2026-12-20",
+   "about": [
+    "리센느 RESCENE"
+   ],
+   "url": "https://thealibrary.org/p/2ffa2593-e975-479c-955d-c7457be87821"
   }
  ],
  "new_planets": [
@@ -2717,5 +2807,5 @@
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-26T01:06:38+00:00"
+ "exported_at": "2026-12-26T02:36:45+00:00"
 }
