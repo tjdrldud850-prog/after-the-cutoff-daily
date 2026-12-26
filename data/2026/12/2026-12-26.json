@@ -5,7 +5,7 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 204,
+  "updates": 203,
   "new_planets": 146,
   "bulk_added": 0
  },
@@ -999,15 +999,6 @@
     "Beşiktaş J.K."
    ],
    "url": "https://thealibrary.org/p/308c06de-9d7e-4e4d-a057-d5faefb0156c"
-  },
-  {
-   "title": "베이비 에체코파르, A24 일일 프로그램 「Basta Baby」 6년 만에 마침",
-   "type": "시즌 종영",
-   "date": "2026-12-24",
-   "about": [
-    "Baby Etchecopar"
-   ],
-   "url": "https://thealibrary.org/p/c744fa25-aba7-4fc4-bfe8-f2fb59be3e83"
   },
   {
    "title": "베이징 수도박물관, 원대도 750주년 특별전 「마르코 폴로의 눈에 비친 원대도」 개막",
@@ -2726,5 +2717,5 @@
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-26T01:04:20+00:00"
+ "exported_at": "2026-12-26T01:06:38+00:00"
 }
