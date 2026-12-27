@@ -6,7 +6,7 @@
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
   "updates": 185,
-  "new_planets": 427,
+  "new_planets": 477,
   "bulk_added": 0
  },
  "updates": [
@@ -4238,8 +4238,308 @@
    "category": "단체",
    "disambig": "퍼실 · 홈키파 · 컴배트를 파는 독일 헨켈의 한국 생활용품 법인(옛 헨켈홈케어코리아)",
    "url": "https://thealibrary.org/p/70aa1262-7eb2-4095-ad02-e5f45cb97bfc"
+  },
+  {
+   "name": "5·18민주광장",
+   "category": "장소",
+   "disambig": "광주 동구 옛 전남도청 앞 광장",
+   "url": "https://thealibrary.org/p/88b4e265-8cc0-4521-85e5-0117420255fb"
+  },
+  {
+   "name": "Arena di Verona",
+   "category": "장소",
+   "disambig": "베로나의 로마 원형경기장 · 야외 공연장",
+   "url": "https://thealibrary.org/p/461d7a8f-9760-44b1-8512-191e9fc5e4dc"
+  },
+  {
+   "name": "Battersea Power Station",
+   "category": "장소",
+   "disambig": "런던 배터시의 옛 화력발전소를 고친 쇼핑 · 문화 공간",
+   "url": "https://thealibrary.org/p/32045d48-6ce3-4fdf-ba8b-cb8384486966"
+  },
+  {
+   "name": "C Complejo Art Media",
+   "category": "장소",
+   "disambig": "부에노스아이레스 차카리타의 공연장 · 문화 복합시설",
+   "url": "https://thealibrary.org/p/3cea8483-6cc9-46d9-955c-415c88641597"
+  },
+  {
+   "name": "CGV 압구정",
+   "category": "장소",
+   "disambig": "서울 강남구의 영화관",
+   "url": "https://thealibrary.org/p/ccef3131-8f1d-4955-86b7-cfff531bbe7f"
+  },
+  {
+   "name": "Casa del Cinema",
+   "category": "장소",
+   "disambig": "로마 빌라 보르게세의 영화 문화시설",
+   "url": "https://thealibrary.org/p/e8c3d779-cb72-4fb6-bd74-0b726cd92b06"
+  },
+  {
+   "name": "Club Ciudad de Buenos Aires",
+   "category": "장소",
+   "disambig": "부에노스아이레스 누녜스의 스포츠 · 사교 클럽(야외 공연장)",
+   "url": "https://thealibrary.org/p/51fa5e38-6e92-4d4e-8b43-4154b54d6f50"
+  },
+  {
+   "name": "Estadio José Amalfitani",
+   "category": "장소",
+   "disambig": "부에노스아이레스 리니에르스의 벨레스 사르스필드 경기장",
+   "url": "https://thealibrary.org/p/4094a4be-f1d5-413e-a291-b266a0a5375e"
+  },
+  {
+   "name": "Las Vegas Convention Center",
+   "category": "장소",
+   "disambig": "네바다 클라크 카운티의 컨벤션센터",
+   "url": "https://thealibrary.org/p/6bbcee8a-2add-4a45-94af-44c996540422"
+  },
+  {
+   "name": "Madison Square Garden",
+   "category": "장소",
+   "disambig": "뉴욕 맨해튼의 실내 경기장 · 공연장",
+   "url": "https://thealibrary.org/p/4e541f43-cd03-49fe-a762-fb3e62794946"
+  },
+  {
+   "name": "Mar-a-Lago",
+   "category": "장소",
+   "disambig": "플로리다 팜비치의 리조트 · 사교 클럽(트럼프 소유)",
+   "url": "https://thealibrary.org/p/e6a31e2d-dce8-4c74-ba24-7386f23d2fb3"
+  },
+  {
+   "name": "O2 Academy Brixton",
+   "category": "장소",
+   "disambig": "런던 브릭스턴의 공연장",
+   "url": "https://thealibrary.org/p/07ea4682-40e1-443c-9b4b-c01110fb0d05"
+  },
+  {
+   "name": "TCL Chinese Theatre",
+   "category": "장소",
+   "disambig": "로스앤젤레스 할리우드의 영화관",
+   "url": "https://thealibrary.org/p/d83a0e0b-e335-489d-9dd1-8f1d164737bd"
+  },
+  {
+   "name": "Unipol Dome",
+   "category": "장소",
+   "disambig": "밀라노 산타줄리아의 실내 공연장",
+   "url": "https://thealibrary.org/p/86ffd410-8f9e-445e-8836-165a041ac7be"
+  },
+  {
+   "name": "Unipol Forum",
+   "category": "장소",
+   "disambig": "밀라노 근교 아사고의 실내 경기장 · 공연장",
+   "url": "https://thealibrary.org/p/561907f9-5de7-4171-a547-a75c1db40558"
+  },
+  {
+   "name": "Westfield Bondi Junction",
+   "category": "장소",
+   "disambig": "시드니 본다이 정션의 쇼핑몰",
+   "url": "https://thealibrary.org/p/4bcdbdb1-21db-454b-8700-a457d4d4e916"
+  },
+  {
+   "name": "フェスティバルホール",
+   "category": "장소",
+   "disambig": "오사카시 기타구 나카노시마의 콘서트홀",
+   "url": "https://thealibrary.org/p/c75985ab-1ddb-4146-8974-9b4eaa4f63bc"
+  },
+  {
+   "name": "台北大巨蛋",
+   "category": "장소",
+   "disambig": "타이베이 신이구의 돔 경기장 · 공연장",
+   "url": "https://thealibrary.org/p/e68bdf79-f2f6-4303-b0d7-c23a4087a6aa"
+  },
+  {
+   "name": "名古屋PARCO",
+   "category": "장소",
+   "disambig": "나고야시 나카구의 쇼핑몰",
+   "url": "https://thealibrary.org/p/ffdabc35-7cbc-4523-b85a-7ec43af15d59"
+  },
+  {
+   "name": "国立競技場",
+   "category": "장소",
+   "disambig": "도쿄 신주쿠구의 국립 경기장(명칭권 이름 MUFG 스타디움)",
+   "url": "https://thealibrary.org/p/0f286bd7-1e37-442d-803d-583a2504fc59"
+  },
+  {
+   "name": "渋谷PARCO",
+   "category": "장소",
+   "disambig": "도쿄 시부야구의 쇼핑몰",
+   "url": "https://thealibrary.org/p/17ab97c6-2303-4093-ab5e-caacf8f30428"
+  },
+  {
+   "name": "高雄國家體育場",
+   "category": "장소",
+   "disambig": "가오슝 쭤잉구의 국립 경기장",
+   "url": "https://thealibrary.org/p/93e22339-9bd4-4c64-982e-420bceb9f6eb"
+  },
+  {
+   "name": "高雄巨蛋",
+   "category": "장소",
+   "disambig": "가오슝 쭤잉구의 실내 공연장",
+   "url": "https://thealibrary.org/p/aab170a5-f2ca-4025-9201-ffb8548bd96f"
+  },
+  {
+   "name": "강릉컨벤션센터",
+   "category": "장소",
+   "disambig": "강릉 올림픽파크의 컨벤션센터",
+   "url": "https://thealibrary.org/p/464a1a15-8689-46e2-9117-a19c7f53dc02"
+  },
+  {
+   "name": "경희대학교 평화의전당",
+   "category": "장소",
+   "disambig": "서울 동대문구 경희대의 대형 공연장",
+   "url": "https://thealibrary.org/p/ef0ae70b-b1b6-43e2-935b-cd6608f218a6"
+  },
+  {
+   "name": "광안리해수욕장",
+   "category": "장소",
+   "disambig": "부산 수영구 광안동의 해수욕장",
+   "url": "https://thealibrary.org/p/47015da7-7afe-41d3-a9e9-94111e155cb7"
+  },
+  {
+   "name": "광운대학교 동해문화예술관",
+   "category": "장소",
+   "disambig": "서울 노원구 광운대의 문화예술 시설",
+   "url": "https://thealibrary.org/p/05c2e017-7343-4f20-b0d7-f8aff79a37c8"
+  },
+  {
+   "name": "광주공항",
+   "category": "장소",
+   "disambig": "광주 광산구의 공항",
+   "url": "https://thealibrary.org/p/8f70a2c8-ecfb-4a74-a0c4-60f71f7f7935"
+  },
+  {
+   "name": "광주송정역",
+   "category": "장소",
+   "disambig": "광주 광산구의 철도역",
+   "url": "https://thealibrary.org/p/895b9a16-99d7-4207-8058-d78f4f278f07"
+  },
+  {
+   "name": "남동체육관",
+   "category": "장소",
+   "disambig": "인천 남동구의 실내체육관",
+   "url": "https://thealibrary.org/p/dfdb5e58-6533-4746-b82b-2a58ff2003e1"
+  },
+  {
+   "name": "대전역",
+   "category": "장소",
+   "disambig": "대전 동구 정동의 철도역",
+   "url": "https://thealibrary.org/p/f7522496-cbed-4890-940d-732ba2d179eb"
+  },
+  {
+   "name": "대전컨벤션센터",
+   "category": "장소",
+   "disambig": "대전 유성구의 전시·컨벤션센터",
+   "url": "https://thealibrary.org/p/81c43bfa-2e0f-49e1-8f3b-8692ef221d1c"
+  },
+  {
+   "name": "마포아트센터",
+   "category": "장소",
+   "disambig": "서울 마포구의 공연장·복합문화시설",
+   "url": "https://thealibrary.org/p/79e9d2e7-05d5-499b-9d5a-93dc9f1c2cff"
+  },
+  {
+   "name": "무등산",
+   "category": "장소",
+   "disambig": "광주 · 화순 · 담양에 걸친 산",
+   "url": "https://thealibrary.org/p/cb46bfb9-9d8b-4d22-a372-d30eaefedd28"
+  },
+  {
+   "name": "무심천",
+   "category": "장소",
+   "disambig": "청주 시내를 지나는 금강 지류 하천",
+   "url": "https://thealibrary.org/p/a961b313-11f0-4df5-ac79-0192ba0d0ca5"
+  },
+  {
+   "name": "부산항",
+   "category": "장소",
+   "disambig": "부산에 있는 국내 최대 무역항",
+   "url": "https://thealibrary.org/p/72aba088-480f-41b8-b234-6df39e74d2f0"
+  },
+  {
+   "name": "서울공항",
+   "category": "장소",
+   "disambig": "경기 성남시 수정구의 공군 기지",
+   "url": "https://thealibrary.org/p/cc43cb3b-9d55-4d11-a389-a7eeba16d28c"
+  },
+  {
+   "name": "서울광장",
+   "category": "장소",
+   "disambig": "서울시청 앞 광장(중구)",
+   "url": "https://thealibrary.org/p/377b2775-53cd-484b-9cb8-bb4b09a0d432"
+  },
+  {
+   "name": "서울드래곤시티",
+   "category": "장소",
+   "disambig": "서울 용산구의 호텔 복합단지",
+   "url": "https://thealibrary.org/p/aed6d234-0586-49ae-a82a-a9a70d4a0220"
+  },
+  {
+   "name": "서울역",
+   "category": "장소",
+   "disambig": "서울 용산구 · 중구에 걸친 철도역",
+   "url": "https://thealibrary.org/p/4f229a70-991b-4f14-a358-ceaf25e0fd71"
+  },
+  {
+   "name": "송도컨벤시아",
+   "category": "장소",
+   "disambig": "인천 연수구 송도의 전시·컨벤션센터",
+   "url": "https://thealibrary.org/p/a0b9c46d-e12f-4a35-8720-0e5ee2271ad4"
+  },
+  {
+   "name": "유한클로락스",
+   "category": "단체",
+   "disambig": "유한락스를 만드는 유한양행 · 클로락스 합작 생활화학 회사",
+   "url": "https://thealibrary.org/p/3659b7c2-9efb-4352-bcf9-d4f8c52a88dd"
+  },
+  {
+   "name": "정부과천청사",
+   "category": "장소",
+   "disambig": "경기 과천시의 중앙정부 청사",
+   "url": "https://thealibrary.org/p/ffbb3e94-c573-4c57-9aaf-fe86f1f81f36"
+  },
+  {
+   "name": "정부서울청사",
+   "category": "장소",
+   "disambig": "서울 종로구 세종대로의 중앙정부 청사",
+   "url": "https://thealibrary.org/p/d2cc3ca0-3272-4597-bc79-8c0d9f3ca46d"
+  },
+  {
+   "name": "정부세종청사",
+   "category": "장소",
+   "disambig": "세종시 어진동의 중앙정부 청사",
+   "url": "https://thealibrary.org/p/fc27bc93-c8ae-4624-a914-cbb04bd8d86c"
+  },
+  {
+   "name": "창원컨벤션센터",
+   "category": "장소",
+   "disambig": "창원시 성산구의 전시·컨벤션센터",
+   "url": "https://thealibrary.org/p/d5ef3a6d-b8c3-4a52-8bad-970740823bae"
+  },
+  {
+   "name": "청주오스코",
+   "category": "장소",
+   "disambig": "청주시 흥덕구 오송의 전시·컨벤션센터",
+   "url": "https://thealibrary.org/p/de7c03db-15ac-4eab-bc84-e371d20f9f67"
+  },
+  {
+   "name": "태화강역",
+   "category": "장소",
+   "disambig": "울산 남구 삼산동의 동해선 철도역",
+   "url": "https://thealibrary.org/p/04d95db5-8eb8-4cd3-a832-69eb94e1dfe0"
+  },
+  {
+   "name": "한국프레스센터",
+   "category": "장소",
+   "disambig": "서울 중구 세종대로의 언론 회관 건물",
+   "url": "https://thealibrary.org/p/dcfcc194-3e50-4870-824f-458344d2f441"
+  },
+  {
+   "name": "현대백화점 판교점",
+   "category": "장소",
+   "disambig": "성남시 분당구의 백화점",
+   "url": "https://thealibrary.org/p/401f6248-ac75-4bf4-9104-d31aca72088d"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-27T02:06:18+00:00"
+ "exported_at": "2026-12-27T02:46:42+00:00"
 }
