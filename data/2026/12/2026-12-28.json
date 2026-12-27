@@ -1,0 +1,1224 @@
+{
+ "date": "2026-12-28",
+ "timezone": "Asia/Seoul",
+ "format": "list",
+ "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
+ "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
+ "counts": {
+  "updates": 98,
+  "new_planets": 54,
+  "bulk_added": 0
+ },
+ "updates": [
+  {
+   "title": "Sweet Check — 4킬로그램 특대 푸딩",
+   "type": "새 영상",
+   "date": "2026-07-23",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/d49f5d40-15fe-4e18-9082-450221dc182e"
+  },
+  {
+   "title": "Sweet Check — 라클렛 초콜릿을 부어 주는 바스크 치즈케이크",
+   "type": "새 영상",
+   "date": "2026-08-08",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/feaf83b5-6591-409d-866f-24ac77b7f5bd"
+  },
+  {
+   "title": "Sweet Check — 햄버그와 카망베르를 넣은 두꺼운 오므라이스",
+   "type": "새 영상",
+   "date": "2026-08-04",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/ee0e2673-25db-4a34-929c-303d7985202b"
+  },
+  {
+   "title": "that's rice — 새벽 4시부터 준비한 오니기리 가게 개점",
+   "type": "새 영상",
+   "date": "2026-09-25",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/5e069362-269b-4282-bb17-124a48139155"
+  },
+  {
+   "title": "いせ源 — 7대째 아귀 요릿집의 큰 아귀 손질",
+   "type": "새 영상",
+   "date": "2026-10-28",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/64d7b93c-3431-4967-9af8-f83e971014fc"
+  },
+  {
+   "title": "いせ源 — 창업 196년 아귀 요릿집의 아귀 손질",
+   "type": "새 영상",
+   "date": "2026-08-21",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/de7b4821-9180-44db-a386-284b456d62ce"
+  },
+  {
+   "title": "うどんそば処福太郎 · らーめん 蝦夷 — 새벽 1시부터 준비하는 소바집과 45년 넘은 라멘집",
+   "type": "새 영상",
+   "date": "2026-07-19",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/52d517ad-64f8-42a1-b050-cb20915cb91c"
+  },
+  {
+   "title": "うどんそば処福太郎 · 南天 本店 — 니쿠소바로 이름난 소바집과 5초 소바집",
+   "type": "새 영상",
+   "date": "2026-10-25",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/4e412b3c-6e14-4ae3-b856-435f7f084643"
+  },
+  {
+   "title": "うどんそば処福太郎 — 5초에 나오는 400엔 서서 먹는 소바",
+   "type": "새 영상",
+   "date": "2026-12-21",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/fd91ba51-c90c-488a-9fbc-e64385e45d3c"
+  },
+  {
+   "title": "えんふく家 — 라이스 50엔, 10석 라멘집의 하루",
+   "type": "새 영상",
+   "date": "2026-12-08",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/23176e66-13d8-4aee-a24d-beda47b25716"
+  },
+  {
+   "title": "お弁当の伊兵衛 · ごうのめし — 가족 다섯이 하는 곱빼기 정식집과 도시락집",
+   "type": "새 영상",
+   "date": "2026-11-08",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/778097b0-34ac-46ba-a927-7a8ab37eee40"
+  },
+  {
+   "title": "お弁当の伊兵衛 — 가라아게와 햄에그 도시락 600개",
+   "type": "새 영상",
+   "date": "2026-12-12",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/39b9f681-e284-4583-9edb-d18353962126"
+  },
+  {
+   "title": "お弁当の伊兵衛 — 새벽 5시부터 500명이 찾는 도시락집",
+   "type": "새 영상",
+   "date": "2026-07-17",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/813fde6a-933d-47e4-ad7c-8a3dcd67aa80"
+  },
+  {
+   "title": "きつねや · 中華料理 菜来軒 — 동네 중식당과 쓰키지 호르몬동",
+   "type": "새 영상",
+   "date": "2026-09-13",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/5d5f237a-e8d9-4e9d-9f28-ced75f93be9d"
+  },
+  {
+   "title": "きつねや — 1평 가게의 15초 호르몬동",
+   "type": "새 영상",
+   "date": "2026-12-03",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/309f345a-48cd-42c4-8554-4003dcb4f849"
+  },
+  {
+   "title": "きつねや — 앉으면 15초에 나오는 호르몬동",
+   "type": "새 영상",
+   "date": "2026-08-12",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/fbe02287-cab8-4140-b572-efaaf5ac0b16"
+  },
+  {
+   "title": "くれないの豚 桶川本店 — 집 앞 2평 야키토리집의 하루",
+   "type": "새 영상",
+   "date": "2026-09-16",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/14e4fbf7-3552-44e4-b5ed-99b8687b802e"
+  },
+  {
+   "title": "くれないの豚 桶川本店 — 하루 200꼬치 파는 2평 야키토리 노점",
+   "type": "새 영상",
+   "date": "2026-12-01",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/4369a799-f56e-41d8-acfd-834d7d3c7a72"
+  },
+  {
+   "title": "ごうのめし — 밥 750그램 곱빼기 식당",
+   "type": "새 영상",
+   "date": "2026-12-07",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/2f1c3eab-c4da-4a2d-a1c3-d6f01f0a473e"
+  },
+  {
+   "title": "ちちてつ 御花畑駅そば店 — 20초에 나오는 역 소바",
+   "type": "새 영상",
+   "date": "2026-09-11",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/fe2ec182-09bd-47c9-9411-657d95878559"
+  },
+  {
+   "title": "ちちてつ 御花畑駅そば店 — 20초에 한 그릇, 역 안 소바집의 아침",
+   "type": "새 영상",
+   "date": "2026-11-25",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/87036d8b-4499-40db-a259-770388853261"
+  },
+  {
+   "title": "ちちてつ 御花畑駅そば店 — 한 그릇 500엔 역 소바(짧은 영상)",
+   "type": "새 영상",
+   "date": "2026-09-21",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/227f5574-4682-4137-ae44-853416e423d8"
+  },
+  {
+   "title": "どんとこい家 — 새벽 4시 이에케이 라멘집의 라멘라이스",
+   "type": "새 영상",
+   "date": "2026-10-07",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/47cccba0-0893-4f25-80f9-a5e0880bd7d8"
+  },
+  {
+   "title": "どんとこい家 — 새벽 4시에 여는 이에케이 라멘과 라이스",
+   "type": "새 영상",
+   "date": "2026-07-03",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/95396a7d-6e14-43da-9dc8-b54158356417"
+  },
+  {
+   "title": "どんとこい家 — 아침 4시에 시작하는 이에케이 라멘",
+   "type": "새 영상",
+   "date": "2026-12-17",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/8dcd6eda-6cae-41ca-b26a-bbf3655a0374"
+  },
+  {
+   "title": "みや古食堂 — 하루 100장 굽는 철판구이와 밥 700그램",
+   "type": "새 영상",
+   "date": "2026-11-26",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/70cb53b2-d5f9-423b-9caf-42d679acaa88"
+  },
+  {
+   "title": "もつ乃 · きつねや — 줄 서는 모쓰니 식당 두 곳",
+   "type": "새 영상",
+   "date": "2026-12-20",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/550a9960-a59e-4a11-836b-85e91056f50e"
+  },
+  {
+   "title": "もつ乃 · くれないの豚 桶川本店 — 2평 야키토리 노점과 모쓰니 식당",
+   "type": "새 영상",
+   "date": "2026-07-24",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/634a1b08-a64e-4943-abbf-2f108378f223"
+  },
+  {
+   "title": "もつ乃 — 모쓰 120킬로그램 손질",
+   "type": "새 영상",
+   "date": "2026-11-23",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/46e6f7d4-bef8-4722-bdcc-85c8aac2a14c"
+  },
+  {
+   "title": "もつ煮家 えん — 7평 조립식 가게에서 완판되는 모쓰니 100인분",
+   "type": "새 영상",
+   "date": "2026-12-19",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/97dae8f3-41e7-4b9e-9819-0a5b9ff6b93e"
+  },
+  {
+   "title": "もつ煮家 えん — 밥 500그램과 모쓰니를 찾는 100명의 점심",
+   "type": "새 영상",
+   "date": "2026-08-19",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/eca79ac8-13ec-45b7-912a-8d5f2033bed0"
+  },
+  {
+   "title": "もつ煮家 えん — 혼자 하는 모쓰니집의 밥 500그램 점심",
+   "type": "새 영상",
+   "date": "2026-10-21",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/4bcb6e35-b56d-4c0a-ba23-055b94f28c48"
+  },
+  {
+   "title": "やおき — 값싸기로 이름난 동네 빵집",
+   "type": "새 영상",
+   "date": "2026-08-17",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/e548498f-8a0a-4f5c-8307-8b426fd99741"
+  },
+  {
+   "title": "らー麺 ぶたのジョー。 — 아침 7시, 출근 전 아침 라멘라이스",
+   "type": "새 영상",
+   "date": "2026-11-03",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/f19433af-3729-4002-8b97-58ab3fd8e248"
+  },
+  {
+   "title": "アラモード — 55년째 만드는 브라우니",
+   "type": "새 영상",
+   "date": "2026-07-07",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/9da3c7b2-9eed-4148-9d35-e24bce9cb937"
+  },
+  {
+   "title": "ガッツグリル 新宿店 — 직장인으로 44석이 차는 신주쿠 스테이크집",
+   "type": "새 영상",
+   "date": "2026-11-16",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/280a9821-0c26-43fb-b66b-ac65948f7b5f"
+  },
+  {
+   "title": "キッチン ニューほしの — 가쓰카레로 이름난 오래된 양식집",
+   "type": "새 영상",
+   "date": "2026-08-03",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/c34e14ee-8b4b-464e-a428-b70452ade231"
+  },
+  {
+   "title": "キッチン ニューほしの — 시장에서 56년 된 양식집의 가쓰카레",
+   "type": "새 영상",
+   "date": "2026-09-22",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/d716ab20-8b40-490f-bf6c-21dc68d1c066"
+  },
+  {
+   "title": "ステーキロッヂ 渋谷道玄坂店 — 13시간 고기를 굽는 시부야 스테이크집",
+   "type": "새 영상",
+   "date": "2026-11-14",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/595fdced-a31d-4b5b-97b4-517113e97884"
+  },
+  {
+   "title": "ビフリパ — 고기를 더 얹어 주는 우에노 스테이크집",
+   "type": "새 영상",
+   "date": "2026-11-13",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/46fda4fe-0487-49a0-b0dd-1e95c0e8e128"
+  },
+  {
+   "title": "ラーメンショップ 城東店 — 새벽 5시 라멘숍의 곱빼기 라멘라이스",
+   "type": "새 영상",
+   "date": "2026-12-02",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/7830ead2-37a4-4187-b7e0-ecc56cf1376b"
+  },
+  {
+   "title": "ラーメンショップ 城東店 — 새벽 5시 야간 근무 뒤의 라멘라이스",
+   "type": "새 영상",
+   "date": "2026-08-28",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/ed2b661b-771c-4856-876c-12ef970b5c07"
+  },
+  {
+   "title": "ラーメンショップ 城東店 — 새벽 5시에 여는 라멘숍, 하루 300명",
+   "type": "새 영상",
+   "date": "2026-07-16",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/60526e3f-a753-42d1-9331-25a61d6365c3"
+  },
+  {
+   "title": "ラーメンショップ北川辺 · ラーメンショップ山村 — 아침부터 라멘라이스를 파는 라멘숍 두 곳",
+   "type": "새 영상",
+   "date": "2026-08-02",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/0d270650-f2a5-4f15-aff0-29f4841e2aa0"
+  },
+  {
+   "title": "ラーメンショップ北川辺 — 아침 4시 50분 특대 라멘라이스",
+   "type": "새 영상",
+   "date": "2026-12-05",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/c896c88c-9a0f-474f-9438-3199c0564765"
+  },
+  {
+   "title": "ラーメンショップ北川辺 — 아침 4시 50분에 여는 라멘숍의 라멘라이스",
+   "type": "새 영상",
+   "date": "2026-07-26",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/1bd59fbe-28f3-4dc8-9871-4a81ff3cfe49"
+  },
+  {
+   "title": "ラーメンショップ山村 — 아침 6시부터 손님이 몰리는 라멘숍",
+   "type": "새 영상",
+   "date": "2026-11-28",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/f896d67f-5535-4fea-b16a-d03e2b58b166"
+  },
+  {
+   "title": "ラーメンショップ山村 — 아침 6시에 여는 라멘숍의 라멘라이스",
+   "type": "새 영상",
+   "date": "2026-09-09",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/58d7b0f0-e056-4fc1-8688-03d19502bb9a"
+  },
+  {
+   "title": "ラーメンショップ幸手本店 金田亭 — 창업 33년 라멘숍의 단골들",
+   "type": "새 영상",
+   "date": "2026-10-22",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/9f4a135f-2c3d-4f50-a909-ffccc1646c7b"
+  },
+  {
+   "title": "ラーメンショップ椿 厚木店 — 새벽 4시부터 쉬지 않는 라멘숍의 하루",
+   "type": "새 영상",
+   "date": "2026-11-12",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/c3c0badd-a22e-48b7-a0fb-4b3b5803301a"
+  },
+  {
+   "title": "ラーメンショップ椿 厚木店 — 새벽 4시부터 일하는 라멘숍 부부",
+   "type": "새 영상",
+   "date": "2026-08-14",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/e75cbc7c-527a-4d06-bff5-238a166e935f"
+  },
+  {
+   "title": "ラーメンショップ石川店 — 아침 6시부터 만석인 라멘숍",
+   "type": "새 영상",
+   "date": "2026-11-20",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/4207fd29-51a4-405f-a50c-b8330f701349"
+  },
+  {
+   "title": "中華料理 大進亭 — 하치오지 중식당의 1.2킬로그램 볶음밥",
+   "type": "새 영상",
+   "date": "2026-12-15",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/6ca28aae-8e74-4223-bb20-759f76465aa6"
+  },
+  {
+   "title": "中華料理 紘月 — 창업 25년 도쿄 중식당의 점심 주문",
+   "type": "새 영상",
+   "date": "2026-07-08",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/aa558f85-9d64-4e22-a1a4-f6ea0c692a0e"
+  },
+  {
+   "title": "中華料理 菜来軒 — 곱빼기 볶음밥을 볶는 동네 중식당",
+   "type": "새 영상",
+   "date": "2026-09-02",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/c8675e71-0b3e-47a7-940a-db430c42040f"
+  },
+  {
+   "title": "中華料理 菜来軒 — 큰 중화냄비로 볶는 동네 중식당의 하루",
+   "type": "새 영상",
+   "date": "2026-12-10",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/954ddb67-8d9a-4586-9e9e-989738864df0"
+  },
+  {
+   "title": "中華麺店 喜楽 — 시부야 골목 74년 중식당의 라멘",
+   "type": "새 영상",
+   "date": "2026-11-21",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/f5b5d53a-ded1-4f3d-823c-6b6a3281e414"
+  },
+  {
+   "title": "二代目 らーめん 谷瀬家 — 하루 최대 400명이 찾는 이에케이 라멘집",
+   "type": "새 영상",
+   "date": "2026-11-27",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/93de4315-7e5b-43df-9326-864da4a751cf"
+  },
+  {
+   "title": "南天 本店 — 2.8평 서서 먹는 소바집의 새벽 5시",
+   "type": "새 영상",
+   "date": "2026-07-15",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/8edd0dc9-bea3-45f3-9e84-11cd70a18cc2"
+  },
+  {
+   "title": "南天 本店 — 이른 아침 붐비는 2.8평 서서 먹는 소바집",
+   "type": "새 영상",
+   "date": "2026-09-30",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/9407e04b-106d-44e8-9735-a13350d34e7e"
+  },
+  {
+   "title": "博多豚骨 一歩 — 하루 100그릇의 볶음밥",
+   "type": "새 영상",
+   "date": "2026-09-20",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/9b0a99d6-d3e0-4438-9a36-b819b018f69f"
+  },
+  {
+   "title": "天丼はなぶさ — 2평 주방 6석을 혼자 맡는 덴동집",
+   "type": "새 영상",
+   "date": "2026-08-05",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/186eaa7e-25a7-4a70-b834-cb15ec9e1d54"
+  },
+  {
+   "title": "天丼はなぶさ — 6석 작은 가게의 덴동",
+   "type": "새 영상",
+   "date": "2026-11-30",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/9ff51c63-9ccc-466e-bf56-8ff856c4082c"
+  },
+  {
+   "title": "天丼まさる · 天丼はなぶさ · 赤坂 天ばら丼 星野屋 — 에도마에 덴동집 세 곳",
+   "type": "새 영상",
+   "date": "2026-08-30",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/0f57d346-345b-483b-abeb-29ce8dced834"
+  },
+  {
+   "title": "天丼まさる — 80년 넘은 아사쿠사의 에도마에 덴동",
+   "type": "새 영상",
+   "date": "2026-12-24",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/db9b61dd-9d37-4774-85a8-5fb1a6c6a001"
+  },
+  {
+   "title": "娘娘 上尾愛宕店 · 本手打ちうどん庄司 — 스태미나 라멘 · 스태미나 카레와 수타 우동집",
+   "type": "새 영상",
+   "date": "2026-07-05",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/4652d090-28b0-4c33-bc9e-4b83f99dd2c7"
+  },
+  {
+   "title": "娘娘 上尾愛宕店 — 50년 요리사의 스태미나 카레",
+   "type": "새 영상",
+   "date": "2026-11-19",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/56b0018a-a7a2-4d28-9aed-42a667f16093"
+  },
+  {
+   "title": "娘娘 上尾愛宕店 — 시나가와 동네 중식당의 교자와 아게오 스태미나 카레",
+   "type": "새 영상",
+   "date": "2026-10-11",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/caf84259-4961-4336-8b71-e1ce6ca89435"
+  },
+  {
+   "title": "新ラーメンショップ 狭山本部 — 점심에 붐비는 라멘숍의 라멘라이스",
+   "type": "새 영상",
+   "date": "2026-12-22",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/301820e7-0c30-4c9b-a84a-0f1ccccab2b2"
+  },
+  {
+   "title": "末廣鮨 — 참치 살 발라내는 솜씨",
+   "type": "새 영상",
+   "date": "2026-08-24",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/67a500c9-8b58-493c-9d30-86f9132aec99"
+  },
+  {
+   "title": "横浜魚市場卸協同組合 厚生食堂 — 새벽 3시 반에 여는 어시장 식당",
+   "type": "새 영상",
+   "date": "2026-10-10",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/a17c2eb4-5ec1-4c2d-9ca3-33effd6790e9"
+  },
+  {
+   "title": "横浜魚市場卸協同組合 厚生食堂 — 새벽 3시부터 혼자 하는 어시장 직원 식당",
+   "type": "새 영상",
+   "date": "2026-12-23",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/fc639da2-d608-476d-902c-fb7223d83e27"
+  },
+  {
+   "title": "横浜魚市場卸協同組合 厚生食堂 — 새벽에 여는 어시장 직원 식당(짧은 영상)",
+   "type": "새 영상",
+   "date": "2026-10-01",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/4a50e580-38a0-4ad3-a605-91fc49bf815c"
+  },
+  {
+   "title": "波止場食堂 出田町店 — 300엔 도시락을 파는 항만 식당(짧은 영상)",
+   "type": "새 영상",
+   "date": "2026-07-18",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/e99cdff3-067a-4146-8164-7827eab1d220"
+  },
+  {
+   "title": "波止場食堂 出田町店 — 트럭 기사가 모이는 300엔 도시락 항만 식당",
+   "type": "새 영상",
+   "date": "2026-08-01",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/35accfa9-4854-4942-ae67-6604f123bc26"
+  },
+  {
+   "title": "洋食バル ちょーと亭 · 天丼はなぶさ — 혼자 하는 양식집의 돈테키와 2평 덴동집",
+   "type": "새 영상",
+   "date": "2026-11-22",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/7bc30724-b28f-4753-8438-199b2da3c051"
+  },
+  {
+   "title": "洋食バル ちょーと亭 — 새벽 4시까지 여는 나카노부의 양식집",
+   "type": "새 영상",
+   "date": "2026-12-26",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/530fd036-5058-4bb5-95cf-9f25735aaf8e"
+  },
+  {
+   "title": "洋食バル ちょーと亭 — 새벽 4시까지 혼자 하는 양식집",
+   "type": "새 영상",
+   "date": "2026-07-20",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/b68ed986-d01e-4099-bd71-80ddf3cbc60c"
+  },
+  {
+   "title": "洋食バル ちょーと亭 — 하루 16시간 혼자 하는 양식집",
+   "type": "새 영상",
+   "date": "2026-10-14",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/dda0ef2f-8298-4c92-8a4c-2607cca1bea1"
+  },
+  {
+   "title": "洋食屋 にゅうとん · お弁当の伊兵衛 — 오피스 거리의 완판 도시락과 새벽 도시락집",
+   "type": "새 영상",
+   "date": "2026-08-16",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/bd83f4a7-e39b-4862-a7c0-77e2bf74d3cf"
+  },
+  {
+   "title": "洋食屋 にゅうとん — 한 시간 만에 다 팔리는 도시락",
+   "type": "새 영상",
+   "date": "2026-12-14",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/ad7f4775-2e43-4e7e-8947-26c794b26bbe"
+  },
+  {
+   "title": "珍々軒 — 늦은 밤까지 줄 서는 우에노 중식당의 볶음밥",
+   "type": "새 영상",
+   "date": "2026-07-01",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/d32bcde5-5c2e-4a1a-86b1-d69fd089bd93"
+  },
+  {
+   "title": "珍々軒 — 아메요코 오래된 중식당의 볶음밥",
+   "type": "새 영상",
+   "date": "2026-11-24",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/e05aaf97-a6a7-4292-937e-e59a9cce28b1"
+  },
+  {
+   "title": "珍來総本店直営 草加駅前店 · 中華料理 菜来軒 — 볶음밥이 빠른 중식당 두 곳",
+   "type": "새 영상",
+   "date": "2026-12-13",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/e65f14eb-d662-46b9-b9e8-3b52cd242b99"
+  },
+  {
+   "title": "珍來総本店直営 草加駅前店 · 波止場食堂 出田町店 — 항만 직원 식당과 중식당의 곱빼기 아침밥",
+   "type": "새 영상",
+   "date": "2026-09-27",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/c221eb1b-3bdd-45b2-b9be-35b71d9ad0ea"
+  },
+  {
+   "title": "珍來総本店直営 草加駅前店 — 볶음밥 주문이 몰리는 오래된 중식당",
+   "type": "새 영상",
+   "date": "2026-08-26",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/450289b6-5bcf-4f0f-98e8-bc8258b5aaa3"
+  },
+  {
+   "title": "珍來総本店直営 草加駅前店 — 소카역 앞 중식 체인의 볶음밥",
+   "type": "새 영상",
+   "date": "2026-07-10",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/f2670ac7-dfd0-4d69-8182-dee36f2db900"
+  },
+  {
+   "title": "田口肉店 — 가족이 잇는 창업 90년 정육점",
+   "type": "새 영상",
+   "date": "2026-07-24",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/c09244a4-8db4-4574-9443-e0e4d08519fc"
+  },
+  {
+   "title": "田口肉店 — 가족이 하는 정육점의 600엔 도시락과 볶음밥",
+   "type": "새 영상",
+   "date": "2026-12-09",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/62df62af-1a12-4e89-bdd9-28973b380c2c"
+  },
+  {
+   "title": "田口肉店 — 정육점의 볶음밥과 600엔 도시락",
+   "type": "새 영상",
+   "date": "2026-10-05",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/5ea5fadf-8408-494b-9dc1-ba9fb3f7cbb6"
+  },
+  {
+   "title": "相州そば 関内本店 — 아침 6시부터 이어지는 서서 먹는 소바집의 주문",
+   "type": "새 영상",
+   "date": "2026-11-18",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/618b65e9-aa40-48eb-a1af-472312f74834"
+  },
+  {
+   "title": "相州そば 関内本店 — 아침 6시에 여는 서서 먹는 소바집의 튀김",
+   "type": "새 영상",
+   "date": "2026-09-04",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/dbdd086b-e8ff-4474-afa8-76c73b80c12d"
+  },
+  {
+   "title": "自家製麺 まる太 — 두꺼운 차슈 지로계 라멘(짧은 영상)",
+   "type": "새 영상",
+   "date": "2026-11-01",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/00d531c7-bc11-48c5-b35e-6e6c0e4f5850"
+  },
+  {
+   "title": "自家製麺 まる太 — 두꺼운 차슈를 올린 1킬로그램 지로계 라멘",
+   "type": "새 영상",
+   "date": "2026-10-27",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/f4988102-6557-462c-b80c-2223baaba93a"
+  },
+  {
+   "title": "赤坂 天ばら丼 星野屋 — 하루 200그릇 팔리는 덴동",
+   "type": "새 영상",
+   "date": "2026-11-04",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/8a4e5a56-768e-42d6-bc75-152a496b789d"
+  },
+  {
+   "title": "青竹手打ちラーメン 桂林 — 산처럼 쌓은 볶음밥과 큰 라멘",
+   "type": "새 영상",
+   "date": "2026-11-17",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/0e0a33d0-fb05-4979-b11e-55718c7fa7cb"
+  },
+  {
+   "title": "麺飯店 俵飯 — 1킬로그램 넘는 특대 볶음밥",
+   "type": "새 영상",
+   "date": "2026-12-06",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/9a75dbc2-14fc-45f5-a7fb-1f49be32c070"
+  },
+  {
+   "title": "麺飯店 俵飯 — 고가네이 덮밥집의 특대 볶음밥(짧은 영상)",
+   "type": "새 영상",
+   "date": "2026-12-15",
+   "about": [
+    "Fun Eats"
+   ],
+   "url": "https://thealibrary.org/p/31d06e56-b962-4d5d-be45-8fa09721cfec"
+  }
+ ],
+ "new_planets": [
+  {
+   "name": "Fun Eats",
+   "category": "인물",
+   "disambig": "일본의 맛집 유튜브 채널(@funjapaneats)",
+   "url": "https://thealibrary.org/p/9fa7a84c-52c9-4120-bfef-b395c2111945"
+  },
+  {
+   "name": "Sweet Check",
+   "category": "장소",
+   "disambig": "Minato의 카페",
+   "url": "https://thealibrary.org/p/bf0ff300-65e1-4ed8-852e-5cecdb68fe8b"
+  },
+  {
+   "name": "that's rice",
+   "category": "장소",
+   "disambig": "Naka의 음식점",
+   "url": "https://thealibrary.org/p/9784cc9d-3732-4d9d-ba98-4632fdd815ee"
+  },
+  {
+   "name": "いせ源",
+   "category": "장소",
+   "disambig": "Chiyoda의 음식점",
+   "url": "https://thealibrary.org/p/bd11b97c-9720-4915-96de-91617ce8773c"
+  },
+  {
+   "name": "うどんそば処福太郎",
+   "category": "장소",
+   "disambig": "Koto의 음식점",
+   "url": "https://thealibrary.org/p/d3d6700d-396f-42f7-a282-338c2d123260"
+  },
+  {
+   "name": "えんふく家",
+   "category": "장소",
+   "disambig": "Koganei의 음식점",
+   "url": "https://thealibrary.org/p/c3c6d1cb-3b5c-4e1e-84b2-ad006f8b6c0a"
+  },
+  {
+   "name": "お弁当の伊兵衛",
+   "category": "장소",
+   "disambig": "Kanagawa의 음식점",
+   "url": "https://thealibrary.org/p/b983a719-1e64-443c-8e89-e7cb2844b9df"
+  },
+  {
+   "name": "きつねや",
+   "category": "장소",
+   "disambig": "Chuo의 음식점",
+   "url": "https://thealibrary.org/p/9b5dd648-bac5-4b40-a4bf-d01e61fe82a7"
+  },
+  {
+   "name": "くれないの豚 桶川本店",
+   "category": "장소",
+   "disambig": "Okegawa의 음식점",
+   "url": "https://thealibrary.org/p/9d6b2145-5bcc-431e-bd71-da4d6012d0e0"
+  },
+  {
+   "name": "ごうのめし",
+   "category": "장소",
+   "disambig": "Setagaya의 음식점",
+   "url": "https://thealibrary.org/p/e88457dd-3b80-4147-b058-fddb3c8c4266"
+  },
+  {
+   "name": "ちちてつ 御花畑駅そば店",
+   "category": "장소",
+   "disambig": "Chichibu의 음식점",
+   "url": "https://thealibrary.org/p/b27571f8-46f0-458e-9487-0a43313b4a22"
+  },
+  {
+   "name": "どんとこい家",
+   "category": "장소",
+   "disambig": "Hodogaya의 음식점",
+   "url": "https://thealibrary.org/p/6af42efc-775b-423a-af42-31b53de2ad48"
+  },
+  {
+   "name": "みや古食堂",
+   "category": "장소",
+   "disambig": "Hadano의 음식점",
+   "url": "https://thealibrary.org/p/2b0302aa-3db1-4bdd-84e2-0aa06dad13ac"
+  },
+  {
+   "name": "もつ乃",
+   "category": "장소",
+   "disambig": "Aikawa의 음식점",
+   "url": "https://thealibrary.org/p/9ad2803b-3232-4260-8758-400a094e0874"
+  },
+  {
+   "name": "もつ煮家 えん",
+   "category": "장소",
+   "disambig": "Kawagoe의 음식점",
+   "url": "https://thealibrary.org/p/57a9b7e9-d1e9-45bb-a813-7c258eb3b231"
+  },
+  {
+   "name": "やおき",
+   "category": "장소",
+   "disambig": "Higashi의 빵집",
+   "url": "https://thealibrary.org/p/af4e7939-3307-4fa8-8467-4ffdfe435e34"
+  },
+  {
+   "name": "らーめん 蝦夷",
+   "category": "장소",
+   "disambig": "Kiyose의 음식점",
+   "url": "https://thealibrary.org/p/08dfd68d-30ac-4f14-9310-86fd54ab5375"
+  },
+  {
+   "name": "らー麺 ぶたのジョー。",
+   "category": "장소",
+   "disambig": "Soka의 음식점",
+   "url": "https://thealibrary.org/p/ac106bbb-4d76-4a3b-9ac6-83981b1ab82b"
+  },
+  {
+   "name": "アラモード",
+   "category": "장소",
+   "disambig": "Uruma의 빵집",
+   "url": "https://thealibrary.org/p/83827384-1465-4a7e-94b4-5fcc1c69be53"
+  },
+  {
+   "name": "ガッツグリル 新宿店",
+   "category": "장소",
+   "disambig": "Shinjuku의 음식점",
+   "url": "https://thealibrary.org/p/3b78a16d-afb5-477e-b6b1-17d7fc0d58d6"
+  },
+  {
+   "name": "キッチン ニューほしの",
+   "category": "장소",
+   "disambig": "Kita의 음식점",
+   "url": "https://thealibrary.org/p/6b2c5bc9-7d5a-4a3e-b02e-52f4099d584e"
+  },
+  {
+   "name": "ステーキロッヂ 渋谷道玄坂店",
+   "category": "장소",
+   "disambig": "Shibuya의 음식점",
+   "url": "https://thealibrary.org/p/31e8067d-0a1f-4b2f-b6f2-7f8966e8be55"
+  },
+  {
+   "name": "ビフリパ",
+   "category": "장소",
+   "disambig": "Taito의 음식점",
+   "url": "https://thealibrary.org/p/b4904887-c054-4476-bd78-7f756dd2c210"
+  },
+  {
+   "name": "ラーメンショップ 城東店",
+   "category": "장소",
+   "disambig": "Oyama의 음식점",
+   "url": "https://thealibrary.org/p/f65211cf-1ea5-490a-84ca-e3406ec51aac"
+  },
+  {
+   "name": "ラーメンショップ北川辺",
+   "category": "장소",
+   "disambig": "Kazo의 음식점",
+   "url": "https://thealibrary.org/p/aabd465f-7d69-4a8d-8e56-2558437a4a8d"
+  },
+  {
+   "name": "ラーメンショップ山村",
+   "category": "장소",
+   "disambig": "Machida의 음식점",
+   "url": "https://thealibrary.org/p/0114581b-59ff-4a61-96f4-3c3ff8ded47a"
+  },
+  {
+   "name": "ラーメンショップ幸手本店 金田亭",
+   "category": "장소",
+   "disambig": "Satte의 음식점",
+   "url": "https://thealibrary.org/p/16f2142c-40d3-45c9-9d5a-0520fd1decd9"
+  },
+  {
+   "name": "ラーメンショップ椿 厚木店",
+   "category": "장소",
+   "disambig": "Atsugi의 음식점",
+   "url": "https://thealibrary.org/p/8638bc7b-7672-4ec7-8081-9a6eddf64ec8"
+  },
+  {
+   "name": "ラーメンショップ石川店",
+   "category": "장소",
+   "disambig": "Fujisawa의 음식점",
+   "url": "https://thealibrary.org/p/945e1a91-d646-4316-a958-cd5f557b0a42"
+  },
+  {
+   "name": "中華料理 大進亭",
+   "category": "장소",
+   "disambig": "Hachioji의 음식점",
+   "url": "https://thealibrary.org/p/891309d3-98c1-4d09-934a-6ba2b1348b96"
+  },
+  {
+   "name": "中華料理 紘月",
+   "category": "장소",
+   "disambig": "Shinagawa의 음식점",
+   "url": "https://thealibrary.org/p/00b6c40d-b57c-4993-9382-1331051193ea"
+  },
+  {
+   "name": "中華料理 菜来軒",
+   "category": "장소",
+   "disambig": "Sumida의 음식점",
+   "url": "https://thealibrary.org/p/76d41a25-3cfa-427d-bb8b-21f78a363ae4"
+  },
+  {
+   "name": "中華麺店 喜楽",
+   "category": "장소",
+   "disambig": "Shibuya의 음식점",
+   "url": "https://thealibrary.org/p/68977048-f2be-4cd9-b772-ceaf59464118"
+  },
+  {
+   "name": "二代目 らーめん 谷瀬家",
+   "category": "장소",
+   "disambig": "Chiyoda의 음식점",
+   "url": "https://thealibrary.org/p/d75f6e75-a815-4c66-a4f2-543431f28c8e"
+  },
+  {
+   "name": "南天 本店",
+   "category": "장소",
+   "disambig": "Toshima의 음식점",
+   "url": "https://thealibrary.org/p/e90198a4-fbc8-44f8-80ea-8c1c3000dc2a"
+  },
+  {
+   "name": "博多豚骨 一歩",
+   "category": "장소",
+   "disambig": "Kasuga의 음식점",
+   "url": "https://thealibrary.org/p/212511a9-957f-4842-b42a-4fbcf0e32e64"
+  },
+  {
+   "name": "天丼はなぶさ",
+   "category": "장소",
+   "disambig": "Sumida의 음식점",
+   "url": "https://thealibrary.org/p/9eb6c176-a387-4706-8553-248f2990a70d"
+  },
+  {
+   "name": "天丼まさる",
+   "category": "장소",
+   "disambig": "Taito의 음식점",
+   "url": "https://thealibrary.org/p/a3faca6e-2324-4ec7-b5ad-6afa60a48572"
+  },
+  {
+   "name": "娘娘 上尾愛宕店",
+   "category": "장소",
+   "disambig": "Ageo의 음식점",
+   "url": "https://thealibrary.org/p/3bea1171-0abd-46d2-8db4-0a66b8a9ca4f"
+  },
+  {
+   "name": "新ラーメンショップ 狭山本部",
+   "category": "장소",
+   "disambig": "Sayama의 음식점",
+   "url": "https://thealibrary.org/p/fd697e38-d9c6-4530-9365-1afa1f3ca309"
+  },
+  {
+   "name": "末廣鮨",
+   "category": "장소",
+   "disambig": "Shimizu의 음식점",
+   "url": "https://thealibrary.org/p/4abf8e26-b1e4-4673-852a-518776fcc2ca"
+  },
+  {
+   "name": "本手打ちうどん庄司",
+   "category": "장소",
+   "disambig": "Kawajima의 음식점",
+   "url": "https://thealibrary.org/p/c5d2ab44-46d9-4f6d-b368-5da39fa79d1a"
+  },
+  {
+   "name": "横浜魚市場卸協同組合 厚生食堂",
+   "category": "장소",
+   "disambig": "Kanagawa의 음식점",
+   "url": "https://thealibrary.org/p/d6a90444-cf03-4eb0-99c8-f91e7227a565"
+  },
+  {
+   "name": "波止場食堂 出田町店",
+   "category": "장소",
+   "disambig": "Kanagawa의 음식점",
+   "url": "https://thealibrary.org/p/4e909ead-8e58-405e-979a-972f8a0ccaad"
+  },
+  {
+   "name": "洋食バル ちょーと亭",
+   "category": "장소",
+   "disambig": "Shinagawa의 음식점",
+   "url": "https://thealibrary.org/p/0afc1108-40b2-4a4b-aa88-d8f5f91bd2fc"
+  },
+  {
+   "name": "洋食屋 にゅうとん",
+   "category": "장소",
+   "disambig": "Tachikawa의 음식점",
+   "url": "https://thealibrary.org/p/55e208cf-53d8-47ff-9ac6-0e86ac4411d0"
+  },
+  {
+   "name": "珍々軒",
+   "category": "장소",
+   "disambig": "Taito의 음식점",
+   "url": "https://thealibrary.org/p/80a460d2-8a3b-4ec8-ac25-60678dfbc791"
+  },
+  {
+   "name": "珍來総本店直営 草加駅前店",
+   "category": "장소",
+   "disambig": "Soka의 음식점",
+   "url": "https://thealibrary.org/p/7243f8ee-465f-4d76-a42a-8ddd1c7a9c06"
+  },
+  {
+   "name": "田口肉店",
+   "category": "장소",
+   "disambig": "Konosu의 음식점",
+   "url": "https://thealibrary.org/p/afe78d96-c51a-47db-9c55-051e0b7e9182"
+  },
+  {
+   "name": "相州そば 関内本店",
+   "category": "장소",
+   "disambig": "Naka의 음식점",
+   "url": "https://thealibrary.org/p/84f0fce9-b54f-4963-9401-a2021161ecf3"
+  },
+  {
+   "name": "自家製麺 まる太",
+   "category": "장소",
+   "disambig": "Koganei의 음식점",
+   "url": "https://thealibrary.org/p/80961077-e31d-464f-8b1f-6cbb0423c3e5"
+  },
+  {
+   "name": "赤坂 天ばら丼 星野屋",
+   "category": "장소",
+   "disambig": "Minato의 음식점",
+   "url": "https://thealibrary.org/p/6ae60e07-07ec-4f1f-95e5-dd547b06016d"
+  },
+  {
+   "name": "青竹手打ちラーメン 桂林",
+   "category": "장소",
+   "disambig": "Ashikaga의 음식점",
+   "url": "https://thealibrary.org/p/126430bd-0a25-447f-9150-f5f943b0bfde"
+  },
+  {
+   "name": "麺飯店 俵飯",
+   "category": "장소",
+   "disambig": "Koganei의 음식점",
+   "url": "https://thealibrary.org/p/499e4e0c-0ad0-4daf-a4b5-608a462c7fd4"
+  }
+ ],
+ "bulk_added": [],
+ "exported_at": "2026-12-27T15:55:21+00:00"
+}
