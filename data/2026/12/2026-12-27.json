@@ -5,8 +5,8 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 175,
-  "new_planets": 142,
+  "updates": 185,
+  "new_planets": 427,
   "bulk_added": 0
  },
  "updates": [
@@ -1584,6 +1584,96 @@
     "Hilary Swank"
    ],
    "url": "https://thealibrary.org/p/8eb5a884-6659-465a-ab90-0814cb7aa800"
+  },
+  {
+   "title": "Stray Kids × SKZOO 팝업 「RUN IT & STAY in Winter Village」, 이태원에서 운영",
+   "type": "행사",
+   "date": "2026-12-17",
+   "about": [
+    "Stray Kids"
+   ],
+   "url": "https://thealibrary.org/p/fbee720b-0e8c-478d-8fb3-b0f3b240a991"
+  },
+  {
+   "title": "「굿파트너 2」 12회 전국 17.5%, 순간 최고 20.1%로 자체 최고 경신",
+   "type": "회차",
+   "date": "2026-12-26",
+   "about": [
+    "굿파트너 2"
+   ],
+   "url": "https://thealibrary.org/p/c29b3762-3c3f-4e4e-bfe8-d086855de750"
+  },
+  {
+   "title": "「기프트」 7회 전국 6.0%, 순간 최고 7.5%",
+   "type": "회차",
+   "date": "2026-12-26",
+   "about": [
+    "기프트"
+   ],
+   "url": "https://thealibrary.org/p/a7c5386c-66a3-4999-9b91-038f35929f02"
+  },
+  {
+   "title": "「너의 그라운드」 2회 전국 1.1%, 첫 회보다 0.5%포인트 하락",
+   "type": "회차",
+   "date": "2026-12-26",
+   "about": [
+    "너의 그라운드"
+   ],
+   "url": "https://thealibrary.org/p/18849cf4-2ad0-47eb-ab23-3c222d357738"
+  },
+  {
+   "title": "「캡콤 스토어 서울」, 12월 28일 용산 아이파크몰에서 개장",
+   "type": "행사",
+   "date": "2026-12-28",
+   "about": [
+    "カプコン"
+   ],
+   "url": "https://thealibrary.org/p/7a3ddb35-e62e-43d4-9ac4-db46fe01cf26"
+  },
+  {
+   "title": "가루다 인도네시아, BTS 자카르타 공연 맞아 특별기 「AIR-RIRANG」 39편 운항",
+   "type": "뉴스",
+   "date": "2026-12-22",
+   "about": [
+    "방탄소년단"
+   ],
+   "url": "https://thealibrary.org/p/bd20c013-219e-4219-b6b0-6038fa60330e"
+  },
+  {
+   "title": "무직타이거 팝업 「뚱랑이의 사랑 뜨개공방」, KT&G 상상마당 홍대에서 운영",
+   "type": "행사",
+   "date": "2026-12-22",
+   "about": [
+    "무직타이거"
+   ],
+   "url": "https://thealibrary.org/p/ea0d4a36-9147-4ec2-b411-5fcb4f22234c"
+  },
+  {
+   "title": "배우 이정현, 비연예인 연인과 결혼",
+   "type": "결혼",
+   "date": "2026-12-27",
+   "about": [
+    "이정현"
+   ],
+   "url": "https://thealibrary.org/p/92f7a92c-f435-497a-8190-06679449755a"
+  },
+  {
+   "title": "슈퍼주니어-D&E 15주년 팝업 「ODE-VENTURE PARK」, 성수에서 개최",
+   "type": "행사",
+   "date": "2027-01-02",
+   "about": [
+    "슈퍼주니어-D&E"
+   ],
+   "url": "https://thealibrary.org/p/8e4782b7-3184-4076-9cd7-c320f7cc4d4a"
+  },
+  {
+   "title": "아이유 「White Blackberry」 두 번째 뮤직비디오 Side B 티저 공개",
+   "type": "경과",
+   "date": "2026-12-26",
+   "about": [
+    "아이유"
+   ],
+   "url": "https://thealibrary.org/p/5142a013-536d-4ea4-974c-51f17c60dee6"
   }
  ],
  "new_planets": [
@@ -2438,8 +2528,1718 @@
    "category": "작품",
    "disambig": "AI와 인간의 관계를 다룬 한국 영화(2026 전주국제영화제 상영)",
    "url": "https://thealibrary.org/p/5e42377b-011c-4de6-8ad7-dbe5e6d2df10"
+  },
+  {
+   "name": "무직타이거",
+   "category": "단체",
+   "disambig": "캐릭터 뚱랑이로 알려진 한국 디자인 브랜드(스튜디오무직 운영, 성남 분당)",
+   "url": "https://thealibrary.org/p/6259c65a-d6d0-4050-a413-9bba8bedee57"
+  },
+  {
+   "name": "20th Television",
+   "category": "단체",
+   "disambig": "디즈니 산하의 미국 TV 제작사",
+   "url": "https://thealibrary.org/p/5f57e38d-433b-444a-b591-bd80b85e6cd3"
+  },
+  {
+   "name": "30e",
+   "category": "단체",
+   "disambig": "브라질 상파울루의 공연 · 투어 기획사",
+   "url": "https://thealibrary.org/p/6441591a-d6b4-48cc-a935-8fe8bfecea51"
+  },
+  {
+   "name": "50 Top Italy",
+   "category": "단체",
+   "disambig": "이탈리아 요리 식당 순위를 매기는 온라인 가이드",
+   "url": "https://thealibrary.org/p/a1c84172-537b-4d5e-aa03-ae4d66e1e895"
+  },
+  {
+   "name": "81プロデュース",
+   "category": "단체",
+   "disambig": "일본의 성우 사무소 81 프로듀스(1981년 설립, 도쿄 시부야)",
+   "url": "https://thealibrary.org/p/bbaad2ad-b28d-4ef4-8251-f0286f56aa60"
+  },
+  {
+   "name": "935엔터테인먼트",
+   "category": "단체",
+   "disambig": "남궁민 · 박주현 등이 속한 대한민국 배우 기획사(2014년 설립)",
+   "url": "https://thealibrary.org/p/81d23689-7acb-47e2-917a-10fd2171cfc0"
+  },
+  {
+   "name": "9아토엔터테인먼트",
+   "category": "단체",
+   "disambig": "한소희 등이 속한 대한민국 연예 기획사(서울 강남구)",
+   "url": "https://thealibrary.org/p/414e2f2c-caa8-4141-bfff-81c3c7451cf6"
+  },
+  {
+   "name": "A House of Dynamite",
+   "category": "작품",
+   "disambig": "캐스린 비글로 감독의 넷플릭스 정치 스릴러 영화(2025)",
+   "url": "https://thealibrary.org/p/28a0908f-5c48-4c8e-8e7b-dee37f76ca8b"
+  },
+  {
+   "name": "Andy Szekeres",
+   "category": "인물",
+   "disambig": "The Avalanches 의 멤버(전 Midnight Juggernauts)",
+   "url": "https://thealibrary.org/p/90037708-2e96-4e66-b6d1-398c99cea53d"
+  },
+  {
+   "name": "Angela Finocchiaro",
+   "category": "인물",
+   "disambig": "이탈리아의 배우 · 코미디언(1955년생, 밀라노)",
+   "url": "https://thealibrary.org/p/6af1dd68-b328-42a9-85d8-516c9d92bb74"
+  },
+  {
+   "name": "Another Simple Favor",
+   "category": "작품",
+   "disambig": "2025년 폴 피그 감독의 블랙 코미디 미스터리 영화, 「부탁 하나만 들어줘」 속편",
+   "url": "https://thealibrary.org/p/0b4c5093-1327-456f-b1f7-c63e21bbd6ed"
+  },
+  {
+   "name": "Avatar: Fire and Ash",
+   "category": "작품",
+   "disambig": "제임스 캐머런의 「아바타」 3편(2025 영화)",
+   "url": "https://thealibrary.org/p/cb490da8-d876-49d5-87d6-acf26b8d9662"
+  },
+  {
+   "name": "Awkwafina",
+   "category": "인물",
+   "disambig": "미국의 배우 · 코미디언 · 래퍼(1988년생), 「페어웰」 주연",
+   "url": "https://thealibrary.org/p/2dd1c6bb-797a-4234-9a41-cc267a8c342c"
+  },
+  {
+   "name": "BLUE LABEL",
+   "category": "단체",
+   "disambig": "일본 제작사 MMJ가 배우 · 창작자를 맡기는 매니지먼트 레이블",
+   "url": "https://thealibrary.org/p/dc1e16dc-d3d4-4eb6-8924-99c9cad233e5"
+  },
+  {
+   "name": "Barclay",
+   "category": "단체",
+   "disambig": "프랑스 음반 레이블 바클레이(1953년 에디 바클레이 창립, 유니버설 뮤직 산하)",
+   "url": "https://thealibrary.org/p/cc3a0ff5-5bf6-452e-9416-ea451b5913d6"
+  },
+  {
+   "name": "Billboard Japan",
+   "category": "단체",
+   "disambig": "일본의 음악 차트 발표처 — 阪神コンテンツリンク가 미국 Billboard 라이선스로 운영",
+   "url": "https://thealibrary.org/p/6ea7cd60-2261-41cf-9033-66e263f66844"
+  },
+  {
+   "name": "Black Phone 2",
+   "category": "작품",
+   "disambig": "「블랙폰」 속편 공포 영화(2025)",
+   "url": "https://thealibrary.org/p/918e3eb1-7819-45e1-92b9-78b991b2f89a"
+  },
+  {
+   "name": "Bride Hard",
+   "category": "작품",
+   "disambig": "2025년 레벨 윌슨 주연의 액션 코미디 영화",
+   "url": "https://thealibrary.org/p/67a2d2d8-288f-49c1-8d38-a7bac7706cfa"
+  },
+  {
+   "name": "Bridget Jones: Mad About the Boy",
+   "category": "작품",
+   "disambig": "「브리짓 존스」 4편(2025 영화), 러네이 젤위거 주연",
+   "url": "https://thealibrary.org/p/34881747-39f8-4593-8dbe-828025790371"
+  },
+  {
+   "name": "CULEN",
+   "category": "단체",
+   "disambig": "전 SMAP 멤버 셋이 함께하는 일본의 연예 기획사",
+   "url": "https://thealibrary.org/p/dc154371-7eb8-4de9-accb-e7c6223b4a69"
+  },
+  {
+   "name": "Canale 5",
+   "category": "단체",
+   "disambig": "이탈리아 Mediaset의 대표 민영 텔레비전 채널(1980년 전국 방송)",
+   "url": "https://thealibrary.org/p/0bec387d-9c47-4cfc-824d-bf65fdf350a9"
+  },
+  {
+   "name": "Captain America: Brave New World",
+   "category": "작품",
+   "disambig": "마블 「캡틴 아메리카」 4편(2025 영화)",
+   "url": "https://thealibrary.org/p/17d720e0-ee50-44e4-b01b-2dd9cc1d1fac"
+  },
+  {
+   "name": "Central Board of Film Certification",
+   "category": "단체",
+   "disambig": "인도에서 영화 상영 등급을 심의하는 중앙 정부 기관",
+   "url": "https://thealibrary.org/p/83f28f23-3723-4763-b6bf-9bcb2cbbd926"
+  },
+  {
+   "name": "Chien 51",
+   "category": "작품",
+   "disambig": "2025년 세드릭 히메네즈 감독의 프랑스 SF 스릴러 영화",
+   "url": "https://thealibrary.org/p/5bc1853d-e318-4f22-99d1-624c530bc817"
+  },
+  {
+   "name": "Cold Storage",
+   "category": "작품",
+   "disambig": "2026년 데이비드 켑 소설 원작의 공포 코미디 영화",
+   "url": "https://thealibrary.org/p/cb9daa8e-d317-4c92-a836-319305e9cef4"
+  },
+  {
+   "name": "Columbia Records",
+   "category": "단체",
+   "disambig": "소니 뮤직 산하 미국 음반 레이블 컬럼비아 레코드(1889년 창립, 뉴욕)",
+   "url": "https://thealibrary.org/p/f29ef460-b1bb-4510-952b-e47c5c1d92be"
+  },
+  {
+   "name": "Crime 101",
+   "category": "작품",
+   "disambig": "바트 레이턴 감독의 범죄 스릴러 영화(2026), 크리스 헴스워스 주연",
+   "url": "https://thealibrary.org/p/d5ceb057-f13f-4100-8b35-514df939f82c"
+  },
+  {
+   "name": "Death of a Unicorn",
+   "category": "작품",
+   "disambig": "2025년 A24의 다크 판타지 코미디 공포 영화",
+   "url": "https://thealibrary.org/p/f8bcd314-d551-4c2a-82ee-43a7d54edcb6"
+  },
+  {
+   "name": "Def Jam Recordings",
+   "category": "단체",
+   "disambig": "유니버설 뮤직 그룹 산하 미국 힙합 · R&B 레이블 데프 잼(1984년, 뉴욕)",
+   "url": "https://thealibrary.org/p/1e01d270-eda4-41ad-aa7e-a3d10c3194ab"
+  },
+  {
+   "name": "Der Held vom Bahnhof Friedrichstraße",
+   "category": "작품",
+   "disambig": "2025년 볼프강 베커의 유작이 된 독일 희비극 영화",
+   "url": "https://thealibrary.org/p/8f78c301-e0b3-4046-abfe-71ae85127bc3"
+  },
+  {
+   "name": "Deutsche Grammophon",
+   "category": "단체",
+   "disambig": "독일의 클래식 음반 레이블 도이치 그라모폰(1898년 창립, 베를린, 유니버설 뮤직 산하)",
+   "url": "https://thealibrary.org/p/8140b8cb-84b1-44ef-9c41-87b53d61e10f"
+  },
+  {
+   "name": "Downton Abbey: The Grand Finale",
+   "category": "작품",
+   "disambig": "2025년 영국 시대극 영화, 「다운튼 애비」 극장판 세 번째이자 완결편",
+   "url": "https://thealibrary.org/p/74ed825e-829a-4895-b421-9518a755769b"
+  },
+  {
+   "name": "Epic Records",
+   "category": "단체",
+   "disambig": "소니 뮤직 산하 미국 음반 레이블 에픽 레코드(1953년 창립, 뉴욕)",
+   "url": "https://thealibrary.org/p/0a5b1df2-4f8d-4d75-9801-0985c0793e92"
+  },
+  {
+   "name": "Fagor Professional",
+   "category": "단체",
+   "disambig": "스페인 바스크 오냐티의 업소용 주방 · 세탁 설비 제조사(Onnera Group)",
+   "url": "https://thealibrary.org/p/977458ba-a8af-460d-afdd-0f4150ff5415"
+  },
+  {
+   "name": "Federazione Industria Musicale Italiana",
+   "category": "단체",
+   "disambig": "이탈리아 음반 산업 협회(음반 차트 · 인증 발표)",
+   "url": "https://thealibrary.org/p/650c8c46-8090-45b8-b510-24d33ef0f4c5"
+  },
+  {
+   "name": "Fenix Entertainment",
+   "category": "단체",
+   "disambig": "아르헨티나의 공연 · 스포츠 기획사",
+   "url": "https://thealibrary.org/p/49eb3958-5010-4036-8abe-c2d44e1d2a66"
+  },
+  {
+   "name": "FilmOne Entertainment",
+   "category": "단체",
+   "disambig": "나이지리아 라고스의 영화 배급 · 제작사",
+   "url": "https://thealibrary.org/p/e863eede-94d1-4423-8ceb-01e4a14a52da"
+  },
+  {
+   "name": "First Arsch",
+   "category": "단체",
+   "disambig": "1986년 동독 슈베린에서 결성한 펑크 밴드 — 람슈타인 결성 전 틸 린데만 · 리하르트 크루스페 · 파울 란더스가 거침",
+   "url": "https://thealibrary.org/p/27e1f5a4-c890-4ece-87a9-300c5a0dcf5b"
+  },
+  {
+   "name": "For Worse",
+   "category": "작품",
+   "disambig": "에이미 랜데커 각본 · 감독 · 주연 로맨틱 코미디 영화(2025)",
+   "url": "https://thealibrary.org/p/5b1a45fc-09bb-4839-b8ad-ac721c454870"
+  },
+  {
+   "name": "Guide Kaspro",
+   "category": "단체",
+   "disambig": "프랑스령 레위니옹의 식당 안내서와 그 시상(Thierry Kasprowicz 발행)",
+   "url": "https://thealibrary.org/p/f3b063af-166b-43de-8d1d-84ea0662e595"
+  },
+  {
+   "name": "HLL중앙",
+   "category": "단체",
+   "disambig": "골든디스크어워즈 · 백상예술대상을 여는 중앙그룹 계열 잡지 · 콘텐츠 회사",
+   "url": "https://thealibrary.org/p/094a211c-ea9e-4cf9-aa64-567fa2c0fd41"
+  },
+  {
+   "name": "Happy Gilmore 2",
+   "category": "작품",
+   "disambig": "넷플릭스 골프 코미디 영화(2025), 애덤 샌들러 주연",
+   "url": "https://thealibrary.org/p/f444b2b3-e704-43e7-8d9c-4ac3865c0197"
+  },
+  {
+   "name": "Harts Group",
+   "category": "단체",
+   "disambig": "Barrafina · Quo Vadis 등을 운영하는 영국 런던의 외식 기업",
+   "url": "https://thealibrary.org/p/48b07129-4b8a-424b-bf6c-53f7e1714c58"
+  },
+  {
+   "name": "Hedda",
+   "category": "작품",
+   "disambig": "니아 다코스타 감독의 「헤다 가블러」 각색 영화(2025)",
+   "url": "https://thealibrary.org/p/362c144b-f2ce-4150-bce8-52d9e3140001"
+  },
+  {
+   "name": "Hollywood Records",
+   "category": "단체",
+   "disambig": "디즈니 뮤직 그룹 산하 미국 음반 레이블 할리우드 레코드(1989년, 버뱅크)",
+   "url": "https://thealibrary.org/p/3405ad8f-4d2c-494b-921f-4d7d9feb4ab0"
+  },
+  {
+   "name": "Honey Don't!",
+   "category": "작품",
+   "disambig": "2025년 이선 코언 감독의 네오 누아르 블랙 코미디 영화",
+   "url": "https://thealibrary.org/p/8fad3998-4cf5-47d5-a96d-bf56694dc9cd"
+  },
+  {
+   "name": "Island Records",
+   "category": "단체",
+   "disambig": "유니버설 뮤직 그룹 산하 음반 레이블 아일랜드 레코드(1959년 자메이카에서 창립)",
+   "url": "https://thealibrary.org/p/a9d7fc66-ccda-433f-97df-3393b0d8c408"
+  },
+  {
+   "name": "JDB엔터테인먼트",
+   "category": "단체",
+   "disambig": "개그맨 · 개그우먼이 주로 속한 대한민국 연예 기획사(서울 마포구)",
+   "url": "https://thealibrary.org/p/e4fa2a80-568d-4389-8f61-44e2dc28d8d7"
+  },
+  {
+   "name": "Jay Kelly",
+   "category": "작품",
+   "disambig": "2025년 노아 바움백 감독, 조지 클루니 주연의 드라마 영화",
+   "url": "https://thealibrary.org/p/b76ee3c0-4e48-474b-ba0c-c981e88e5ae6"
+  },
+  {
+   "name": "JioHotstar",
+   "category": "단체",
+   "disambig": "인도 JioStar 의 OTT 스트리밍 서비스",
+   "url": "https://thealibrary.org/p/2c0355cf-b1d9-49a7-a7f1-c74209421621"
+  },
+  {
+   "name": "Juliet & Romeo",
+   "category": "작품",
+   "disambig": "티머시 스콧 보거트 감독의 뮤지컬 로맨스 영화(2025)",
+   "url": "https://thealibrary.org/p/455a8907-a959-47b1-9109-0094cf08368a"
+  },
+  {
+   "name": "KBS 2TV",
+   "category": "단체",
+   "disambig": "KBS가 운영하는 지상파 텔레비전 채널",
+   "url": "https://thealibrary.org/p/72f47654-2f40-4828-ae1b-31b5e38c3194"
+  },
+  {
+   "name": "KOZ엔터테인먼트",
+   "category": "단체",
+   "disambig": "지코가 세운 하이브 산하 음악 레이블",
+   "url": "https://thealibrary.org/p/902cc14e-2124-4dc0-a326-024d8c33dda7"
+  },
+  {
+   "name": "Köln 75",
+   "category": "작품",
+   "disambig": "2025년 키스 자렛의 쾰른 콘서트 뒷이야기를 그린 독일 음악 영화",
+   "url": "https://thealibrary.org/p/a7a1805d-035a-466f-949a-99c2a5085a62"
+  },
+  {
+   "name": "LG생활건강",
+   "category": "단체",
+   "disambig": "화장품 · 생활용품 · 음료를 만드는 대한민국의 LG 계열 회사",
+   "url": "https://thealibrary.org/p/c3bf69a0-8320-4e59-a8e9-468ef6a301aa"
+  },
+  {
+   "name": "LINEヤフー",
+   "category": "단체",
+   "disambig": "Yahoo! JAPAN 과 LINE 을 운영하는 일본 인터넷 회사",
+   "url": "https://thealibrary.org/p/cb31419b-4d85-4bb9-9d17-06a23ac2e4cd"
+  },
+  {
+   "name": "Leonardo Hotels",
+   "category": "단체",
+   "disambig": "Fattal Hotel Group의 유럽 호텔 브랜드 · 운영사(중부유럽 본사 베를린)",
+   "url": "https://thealibrary.org/p/1f023c9a-3079-4f30-9d3b-985b45d79d14"
+  },
+  {
+   "name": "Live Nation Entertainment",
+   "category": "단체",
+   "disambig": "미국 비벌리힐스의 세계적인 공연 기획 · 티켓 판매 기업(Ticketmaster 모회사)",
+   "url": "https://thealibrary.org/p/f9c1ebb4-1484-42d4-9622-64799e6fb3e2"
+  },
+  {
+   "name": "Loungers",
+   "category": "단체",
+   "disambig": "영국 · 독일에서 카페바와 식당을 운영하는 영국 회사",
+   "url": "https://thealibrary.org/p/b8749da4-ed2e-47e9-acc6-41824a8c44bd"
+  },
+  {
+   "name": "Love Hurts",
+   "category": "작품",
+   "disambig": "키 호이 콴 주연 액션 코미디 영화(2025)",
+   "url": "https://thealibrary.org/p/b5e201bb-2ee8-4576-9a78-09451fc67cd9"
+  },
+  {
+   "name": "MAPPA",
+   "category": "단체",
+   "disambig": "일본 도쿄의 애니메이션 제작사(2011년 丸山正雄 설립)",
+   "url": "https://thealibrary.org/p/2293e795-4e0e-4aee-b7f6-74843da125d8"
+  },
+  {
+   "name": "Martin McDonagh",
+   "category": "인물",
+   "disambig": "런던 태생의 아일랜드계 극작가 · 영화감독(「Wild Horse Nine」)",
+   "url": "https://thealibrary.org/p/24443623-d777-4abe-a125-2d9eb2cd3eb1"
+  },
+  {
+   "name": "Masters of the Universe",
+   "category": "작품",
+   "disambig": "마텔 「히맨」 실사 영화(2026), 트래비스 나이트 감독",
+   "url": "https://thealibrary.org/p/2f6099d9-976e-4f7e-af14-56916f09f840"
+  },
+  {
+   "name": "MobLand",
+   "category": "작품",
+   "disambig": "2025년 시작한 파라마운트+의 런던 범죄 조직 드라마",
+   "url": "https://thealibrary.org/p/affbe9e4-037e-4841-b361-3e5090561123"
+  },
+  {
+   "name": "Motown",
+   "category": "단체",
+   "disambig": "1959년 베리 고디가 디트로이트에서 세운 미국 음반 레이블 모타운(유니버설 뮤직 산하)",
+   "url": "https://thealibrary.org/p/5bb100ce-154e-4f38-ada9-e538d721d88e"
+  },
+  {
+   "name": "NBC News",
+   "category": "단체",
+   "disambig": "미국 NBC 의 보도 부문 NBC 뉴스(1940년 시작, 뉴욕 30 록펠러 플라자)",
+   "url": "https://thealibrary.org/p/36abae4a-60bb-47fe-85e0-abbdf98d8b7d"
+  },
+  {
+   "name": "Nonnas",
+   "category": "작품",
+   "disambig": "넷플릭스 코미디 드라마 영화(2025), 빈스 본 주연",
+   "url": "https://thealibrary.org/p/dcc2e007-cf4e-4fdd-95f4-0618e8912bf0"
+  },
+  {
+   "name": "Office of the United States Trade Representative",
+   "category": "단체",
+   "disambig": "미국의 통상 정책과 무역 협상을 맡는 대통령실 소속 기관",
+   "url": "https://thealibrary.org/p/912a17ab-a02e-4c4f-873a-bf8c4bc5c345"
+  },
+  {
+   "name": "Panini Comics",
+   "category": "단체",
+   "disambig": "이탈리아 모데나의 만화 출판사 파니니 코믹스(파니니 그룹 만화 부문) — 일본 만화의 유럽 번역 출판",
+   "url": "https://thealibrary.org/p/f7019b7c-a426-4e6b-9281-75d9f2dcec5a"
+  },
+  {
+   "name": "Penske Media Corporation",
+   "category": "단체",
+   "disambig": "Variety · Billboard · Rolling Stone 등을 내는 미국 미디어 회사(제이 펜스키 창업)",
+   "url": "https://thealibrary.org/p/3ea95cf4-b320-4700-9116-975714af586b"
+  },
+  {
+   "name": "Peter Sarsgaard",
+   "category": "인물",
+   "disambig": "미국의 배우(1971년생), 「메모리」로 베네치아 볼피컵 남우주연상",
+   "url": "https://thealibrary.org/p/9362c557-b23e-4c79-ba4b-fdf9d0d4ac8a"
+  },
+  {
+   "name": "Plankton: The Movie",
+   "category": "작품",
+   "disambig": "2025년 넷플릭스의 「네모바지 스폰지밥」 플랑크톤 외전 애니메이션 영화",
+   "url": "https://thealibrary.org/p/b17d5e08-49a9-48c9-8821-7f5e6d1898ba"
+  },
+  {
+   "name": "Polydor Records",
+   "category": "단체",
+   "disambig": "유니버설 뮤직 그룹 산하 영국 음반 레이블 폴리도어(1913년 독일에서 시작, 런던)",
+   "url": "https://thealibrary.org/p/164f55da-bd42-43db-9fe7-0f0fb97d8e19"
+  },
+  {
+   "name": "Preferred Hotels & Resorts",
+   "category": "단체",
+   "disambig": "독립 호텔들이 가입하는 미국의 호텔 브랜드 회사",
+   "url": "https://thealibrary.org/p/5941e1db-4f4c-4400-ab10-6ffc4121493d"
+  },
+  {
+   "name": "Punch",
+   "category": "단체",
+   "disambig": "미국 뉴욕의 술 · 음주 문화 전문 온라인 매체(2013년 창간)",
+   "url": "https://thealibrary.org/p/c0bdfa03-e79e-4c4d-ab7e-b0a992a81412"
+  },
+  {
+   "name": "RCA Records",
+   "category": "단체",
+   "disambig": "소니 뮤직 산하 미국 음반 레이블 RCA 레코드(뉴욕)",
+   "url": "https://thealibrary.org/p/1997e956-e11b-4443-a0bc-31cfe784ffa7"
+  },
+  {
+   "name": "RTL",
+   "category": "단체",
+   "disambig": "독일 쾰른의 민영 TV 채널",
+   "url": "https://thealibrary.org/p/0c9bb2fd-e19f-41c5-8bbc-c3b44c655869"
+  },
+  {
+   "name": "Remarkably Bright Creatures",
+   "category": "작품",
+   "disambig": "2026년 넷플릭스 영화, 셸비 밴 펠트의 소설 원작",
+   "url": "https://thealibrary.org/p/8320a8e0-5d2a-405c-bafe-e80d9d31018a"
+  },
+  {
+   "name": "Reminders of Him",
+   "category": "작품",
+   "disambig": "콜린 후버 소설 원작 로맨스 영화(2026), 마이카 먼로 주연",
+   "url": "https://thealibrary.org/p/029e26ca-06b7-4e51-be23-0e3b04fc2747"
+  },
+  {
+   "name": "Revo Hospitality Group",
+   "category": "단체",
+   "disambig": "독일 베를린의 호텔 운영사(옛 HR Group, 2026년 1월 파산 신청)",
+   "url": "https://thealibrary.org/p/d50c9dfc-e53c-4e16-bd43-e8e745c7aedc"
+  },
+  {
+   "name": "Robbie Chater",
+   "category": "인물",
+   "disambig": "The Avalanches 의 창립 멤버(호주 음악가 · 프로듀서)",
+   "url": "https://thealibrary.org/p/7e98406d-2b17-4f0a-b334-9f95d5728a70"
+  },
+  {
+   "name": "Roc Nation",
+   "category": "단체",
+   "disambig": "제이지가 2008년 세운 미국 엔터테인먼트 회사 록 네이션(뉴욕)",
+   "url": "https://thealibrary.org/p/77d5ca68-7c28-45bd-b7a7-9a28251372d1"
+  },
+  {
+   "name": "Rocketfuel Entertainment",
+   "category": "단체",
+   "disambig": "말레이시아 Astro 산하의 연예 매니지먼트 · 음반 회사(쿠알라룸푸르, 2017년 설립)",
+   "url": "https://thealibrary.org/p/65951aa2-10eb-41e3-9578-a9aa64fc42ef"
+  },
+  {
+   "name": "SK에코플랜트",
+   "category": "단체",
+   "disambig": "SK그룹 계열의 건설 · 환경에너지 회사(옛 SK건설)",
+   "url": "https://thealibrary.org/p/002358ce-4cbf-44b1-af96-4c4690fe9df2"
+  },
+  {
+   "name": "Scary Movie",
+   "category": "작품",
+   "disambig": "「무서운 영화」 시리즈 6편(2026 패러디 영화)",
+   "url": "https://thealibrary.org/p/5445d87f-a923-48d4-9a48-f2a8ba8096cb"
+  },
+  {
+   "name": "Sky Italia",
+   "category": "단체",
+   "disambig": "이탈리아의 유료 방송 플랫폼 회사(Sky Group 계열)",
+   "url": "https://thealibrary.org/p/f1eda392-b1f1-414a-9530-64e901208652"
+  },
+  {
+   "name": "Sniper: The Last Stand",
+   "category": "작품",
+   "disambig": "2025년 「스나이퍼」 시리즈의 액션 영화",
+   "url": "https://thealibrary.org/p/341c6fbf-2302-49b1-ba4d-1bdf806ea214"
+  },
+  {
+   "name": "Sony Music Entertainment",
+   "category": "단체",
+   "disambig": "소니 그룹의 미국 음반 회사 소니 뮤직(뉴욕) — 일본 법인 Sony Music Entertainment Japan 과 다른 회사",
+   "url": "https://thealibrary.org/p/545bba5f-101c-477b-a20b-f0493f62b151"
+  },
+  {
+   "name": "Sony Music Latin",
+   "category": "단체",
+   "disambig": "소니 뮤직의 라틴 음악 레이블(마이애미)",
+   "url": "https://thealibrary.org/p/f165bbb0-81d3-4250-9b83-539cc53befb9"
+  },
+  {
+   "name": "Star Trek: Section 31",
+   "category": "작품",
+   "disambig": "파라마운트+ 「스타 트렉」 TV 영화(2025), 양자경 주연",
+   "url": "https://thealibrary.org/p/111fccfb-e339-4eb8-8d69-50a2f861422f"
+  },
+  {
+   "name": "TWIN PLANET",
+   "category": "단체",
+   "disambig": "일본 IP 프로덕션 · 연예기획 회사(2006년 설립, 도쿄 시부야구 진구마에)",
+   "url": "https://thealibrary.org/p/142a7a62-0c86-4f4b-9e29-1fbea93ebc60"
+  },
+  {
+   "name": "The Amateur",
+   "category": "작품",
+   "disambig": "2025년 라미 말렉 주연의 첩보 액션 영화",
+   "url": "https://thealibrary.org/p/d05deddb-27d0-43e9-8c99-421caaee2dc0"
+  },
+  {
+   "name": "The Avalanches",
+   "category": "단체",
+   "disambig": "오스트레일리아 멜버른의 일렉트로닉 음악 그룹",
+   "url": "https://thealibrary.org/p/8900a02c-b595-486b-b2e0-329707641695"
+  },
+  {
+   "name": "The Choral",
+   "category": "작품",
+   "disambig": "2025년 니컬러스 하이트너 감독, 앨런 베넷 각본의 영국 시대극 영화",
+   "url": "https://thealibrary.org/p/5ea5b104-378b-4d87-8269-775790ff4162"
+  },
+  {
+   "name": "The Devil Wears Prada 2",
+   "category": "작품",
+   "disambig": "「악마는 프라다를 입는다」 속편 영화(2026)",
+   "url": "https://thealibrary.org/p/e9e22932-fe27-48be-8ea5-1e67ffb7498b"
+  },
+  {
+   "name": "The Electric State",
+   "category": "작품",
+   "disambig": "2025년 루소 형제의 넷플릭스 SF 영화",
+   "url": "https://thealibrary.org/p/dd8c2659-0779-4457-bd8d-298e25fee8b6"
+  },
+  {
+   "name": "The Last Rodeo",
+   "category": "작품",
+   "disambig": "2025년 존 애브넛 감독의 로데오 드라마 영화",
+   "url": "https://thealibrary.org/p/d6ca7847-dc57-47d7-82e3-53cf0e6e79e6"
+  },
+  {
+   "name": "The Magic Faraway Tree",
+   "category": "작품",
+   "disambig": "이니드 블라이턴 동화 원작 판타지 영화(2026)",
+   "url": "https://thealibrary.org/p/d9d6d9e5-40b0-4856-a976-458b0bcd3b74"
+  },
+  {
+   "name": "The Naked Gun",
+   "category": "작품",
+   "disambig": "2025년 리암 니슨 주연의 「총알 탄 사나이」 새 영화",
+   "url": "https://thealibrary.org/p/712e8115-5504-43ae-9799-741deeb04970"
+  },
+  {
+   "name": "The Phoenician Scheme",
+   "category": "작품",
+   "disambig": "2025년 웨스 앤더슨 감독의 첩보 블랙 코미디 영화",
+   "url": "https://thealibrary.org/p/3ff5df15-6b23-451d-8d50-00dde3c6b07a"
+  },
+  {
+   "name": "The Roaring Game",
+   "category": "작품",
+   "disambig": "톰 데누치 감독의 컬링 로맨틱 코미디 영화(2025)",
+   "url": "https://thealibrary.org/p/9ea1ed92-3d11-4d93-8de2-da09fe97b146"
+  },
+  {
+   "name": "The Running Man",
+   "category": "작품",
+   "disambig": "2025년 에드거 라이트 감독의 디스토피아 액션 영화, 스티븐 킹 소설 원작",
+   "url": "https://thealibrary.org/p/1caa7ad2-fe3d-454a-9099-7fb410be6834"
+  },
+  {
+   "name": "Thunderbolts*",
+   "category": "작품",
+   "disambig": "마블 안티히어로 팀 영화(2025)",
+   "url": "https://thealibrary.org/p/f8593072-dfb6-44bf-a7c8-e1577bd52b71"
+  },
+  {
+   "name": "Tony Di Blasi",
+   "category": "인물",
+   "disambig": "The Avalanches 의 창립 멤버(호주 음악가)",
+   "url": "https://thealibrary.org/p/2b3339f0-3689-471b-aa13-91dc0556a270"
+  },
+  {
+   "name": "TopCoat",
+   "category": "단체",
+   "disambig": "일본 도쿄 시부야의 연예 기획사(渡辺万由美 대표)",
+   "url": "https://thealibrary.org/p/834c8027-9dc0-46d4-83cf-6c52fca0c340"
+  },
+  {
+   "name": "Train Dreams",
+   "category": "작품",
+   "disambig": "2025년 클린트 벤틀리 감독의 시대극 영화, 데니스 존슨 소설 원작",
+   "url": "https://thealibrary.org/p/c66c71bc-e16d-4a19-bb48-65f1471d6b66"
+  },
+  {
+   "name": "Twinless",
+   "category": "작품",
+   "disambig": "제임스 스위니 각본 · 감독의 블랙 코미디 영화(2025), 딜런 오브라이언 주연",
+   "url": "https://thealibrary.org/p/76101cf5-3302-4288-af8d-b1226cb36c03"
+  },
+  {
+   "name": "UAA",
+   "category": "단체",
+   "disambig": "김다미 · 장기용 등이 속한 대한민국 배우 기획사(서울 강남구)",
+   "url": "https://thealibrary.org/p/bcac476d-c605-4968-b723-4f86f5b1709d"
+  },
+  {
+   "name": "United States Department of Commerce",
+   "category": "단체",
+   "disambig": "무역 · 산업 · 수출통제를 맡는 미국 연방 행정부처",
+   "url": "https://thealibrary.org/p/321eb213-aa4d-4576-8331-0e67f06808eb"
+  },
+  {
+   "name": "ViCo",
+   "category": "단체",
+   "disambig": "호찌민의 지속가능성 활동가 커뮤니티(The Vietnam Community)",
+   "url": "https://thealibrary.org/p/d1808d8a-1d8e-4150-a0ca-8695191122f6"
+  },
+  {
+   "name": "Vie privée",
+   "category": "작품",
+   "disambig": "2025년 레베카 즐로토프스키 감독의 프랑스 미스터리 영화, 조디 포스터 주연",
+   "url": "https://thealibrary.org/p/4bcf088c-5534-43dc-af9c-47045974fab9"
+  },
+  {
+   "name": "Virgin Records",
+   "category": "단체",
+   "disambig": "1972년 리처드 브랜슨 등이 세운 영국 음반 레이블 버진 레코드(지금은 유니버설 뮤직 산하)",
+   "url": "https://thealibrary.org/p/1c6548d5-31d1-4e14-8ca7-2b78ed6c4e99"
+  },
+  {
+   "name": "Warner Music Group",
+   "category": "단체",
+   "disambig": "미국 뉴욕의 대형 음악 회사 워너 뮤직 그룹(WMG)",
+   "url": "https://thealibrary.org/p/b43ccc60-1d51-4e23-8046-b82caa9f33c5"
+  },
+  {
+   "name": "Warner Music Italy",
+   "category": "단체",
+   "disambig": "워너 뮤직 그룹의 이탈리아 음반 회사(밀라노)",
+   "url": "https://thealibrary.org/p/2e7989a6-7bc0-41bc-a4a9-84fb105ff795"
+  },
+  {
+   "name": "Warner Records",
+   "category": "단체",
+   "disambig": "워너 뮤직 그룹 산하 미국 음반 레이블 워너 레코드(2019년까지 Warner Bros. Records, 로스앤젤레스)",
+   "url": "https://thealibrary.org/p/09e45048-9339-464a-b24d-b06c25561d04"
+  },
+  {
+   "name": "Xbox Game Studios",
+   "category": "단체",
+   "disambig": "마이크로소프트 엑스박스의 게임 개발 · 배급 조직(2000년, 워싱턴주 레드먼드, 옛 Microsoft Studios)",
+   "url": "https://thealibrary.org/p/7d28663d-8471-4271-bf49-07c4e5a1f261"
+  },
+  {
+   "name": "سينرجي",
+   "category": "단체",
+   "disambig": "이집트의 드라마 · 영화 · 광고 제작사 시너지(2003년 설립)",
+   "url": "https://thealibrary.org/p/5c9c3a88-3d71-4a07-92f1-b1403ada430b"
+  },
+  {
+   "name": "あんぱん",
+   "category": "작품",
+   "disambig": "NHK 2025년 전반기 연속TV소설(이마다 미오 주연)",
+   "url": "https://thealibrary.org/p/8257a0a8-665b-41c5-92bb-82ae22b437ee"
+  },
+  {
+   "name": "アイムエンタープライズ",
+   "category": "단체",
+   "disambig": "일본 성우 기획사(1993년 설립, 도쿄 시부야구 요요기), 아츠비전 계열",
+   "url": "https://thealibrary.org/p/1cffb831-f3a5-44ed-ae69-c02797d314db"
+  },
+  {
+   "name": "アクセルワン",
+   "category": "단체",
+   "disambig": "성우 森川智之가 세운 일본의 성우 기획사",
+   "url": "https://thealibrary.org/p/8d67c2be-ebed-4f68-8c95-1ab641588051"
+  },
+  {
+   "name": "アップフロントクリエイト",
+   "category": "단체",
+   "disambig": "일본 업프런트 그룹의 연예 기획사 업프런트 크리에이트 — アップフロントプロモーション과 다른 회사",
+   "url": "https://thealibrary.org/p/bd23a4d7-fd96-4ef0-b88d-a46f868a9d78"
+  },
+  {
+   "name": "アップフロントプロモーション",
+   "category": "단체",
+   "disambig": "하로! 프로젝트가 소속한 일본의 연예 기획사",
+   "url": "https://thealibrary.org/p/694fac68-3cd5-4b2f-ab00-b93bffadf893"
+  },
+  {
+   "name": "アミューズ",
+   "category": "단체",
+   "disambig": "일본의 대형 연예 기획사 아뮤즈(1978년 설립, 도쿄증권거래소 상장 4301) — 본사는 야마나시현",
+   "url": "https://thealibrary.org/p/deb916a7-7ba1-4efa-8ec3-5453c5d22b6a"
+  },
+  {
+   "name": "アルファエージェンシー",
+   "category": "단체",
+   "disambig": "일본 도쿄의 배우 전문 연예 기획사",
+   "url": "https://thealibrary.org/p/16cc8472-77ce-48f3-aeb1-40015823137d"
+  },
+  {
+   "name": "アーツビジョン",
+   "category": "단체",
+   "disambig": "일본의 성우 사무소 아트비전(1984년 설립, 도쿄 시부야)",
+   "url": "https://thealibrary.org/p/8e736e77-be4e-4ed2-9965-f59ed14b9268"
+  },
+  {
+   "name": "インテンション",
+   "category": "단체",
+   "disambig": "성우 스즈무라 겐이치의 성우 기획사(2009년 설립, 도쿄 시부야구) — 2027-03-31 해산 예정",
+   "url": "https://thealibrary.org/p/a62e6eec-8396-447c-b4a3-dcc79a2f28f3"
+  },
+  {
+   "name": "エイベックス・マネジメント・エージェンシー",
+   "category": "단체",
+   "disambig": "에이벡스 그룹의 배우 · 탤런트 기획사(2023년 8월 발족) — 음악 쪽 エイベックス・マネジメント와 다른 회사",
+   "url": "https://thealibrary.org/p/00725d14-de46-4889-b5c0-0c35467a25b1"
+  },
+  {
+   "name": "エヴァーグリーン・エンタテイメント",
+   "category": "단체",
+   "disambig": "일본 연예 · 모델 기획사(도쿄 미나토구 아카사카), 나카다 시게루 설립",
+   "url": "https://thealibrary.org/p/059a0af8-3b3d-4435-92d2-dd47ca959c5e"
+  },
+  {
+   "name": "オスカープロモーション",
+   "category": "단체",
+   "disambig": "일본 모델 · 연예기획사(1970년 설립, 도쿄 미나토구 아카사카), 「전일본 국민적 미소녀 콘테스트」 개최",
+   "url": "https://thealibrary.org/p/eadff00d-6fd8-4037-bea6-f543be0f0c70"
+  },
+  {
+   "name": "キューブ",
+   "category": "단체",
+   "disambig": "도쿄 시부야의 일본 연예 기획사 · 공연 제작사 큐브(1997년 설립) — 한국 큐브엔터테인먼트와 다른 회사",
+   "url": "https://thealibrary.org/p/56d52c0b-6914-4a31-a9b5-a4cb76f169ff"
+  },
+  {
+   "name": "クアッガ",
+   "category": "단체",
+   "disambig": "빵 통신판매 서비스 rebake 를 운영하는 일본 회사",
+   "url": "https://thealibrary.org/p/2ce466de-b11c-4873-b53e-6ae4f031547b"
+  },
+  {
+   "name": "シス・カンパニー",
+   "category": "단체",
+   "disambig": "일본 연예기획 · 연극 제작사(1989년 설립, 도쿄 시부야구 에비스)",
+   "url": "https://thealibrary.org/p/057f7a6c-1f1c-459f-a2d4-a3b5094ca650"
+  },
+  {
+   "name": "ジャパン・ミュージックエンターテインメント",
+   "category": "단체",
+   "disambig": "일본 연예기획사 JME(1980년 창업, 도쿄 미나토구) — 배우 · 가수 · 모델 매니지먼트",
+   "url": "https://thealibrary.org/p/f400847d-4740-4803-a69a-3b03516db71d"
+  },
+  {
+   "name": "ソニー・ミュージックアソシエイテッドレコーズ",
+   "category": "단체",
+   "disambig": "ソニー・ミュージックレーベルズ 안의 일본 음반 레이블",
+   "url": "https://thealibrary.org/p/bd213827-43c4-4897-b84d-7451c3198728"
+  },
+  {
+   "name": "ソニー・ミュージックアーティスツ",
+   "category": "단체",
+   "disambig": "소니 뮤직 엔터테인먼트(일본) 산하 연예 기획사(1974년 설립)",
+   "url": "https://thealibrary.org/p/ef622ed3-315d-48c0-8830-39af33546209"
+  },
+  {
+   "name": "タイシステム",
+   "category": "단체",
+   "disambig": "도심형 바비큐장을 운영하는 OIC 그룹 회사",
+   "url": "https://thealibrary.org/p/9a61bb58-5520-4a39-9843-2ec31a8e1bee"
+  },
+  {
+   "name": "テンカラット",
+   "category": "단체",
+   "disambig": "일본 도쿄 시부야의 연예 · 모델 기획사",
+   "url": "https://thealibrary.org/p/69952ee4-3d45-4823-a477-6c84eafb2a90"
+  },
+  {
+   "name": "ディケイド",
+   "category": "단체",
+   "disambig": "영화 중심 배우가 소속된 일본의 기획사 디케이드(1991년 설립, 도쿄 아카사카)",
+   "url": "https://thealibrary.org/p/77943c98-4ab2-4ca8-8bc0-e818af14342a"
+  },
+  {
+   "name": "トイズファクトリー",
+   "category": "단체",
+   "disambig": "일본 음반사 · 매니지먼트 회사(1990년 설립, 도쿄 시부야구), Mr.Children · BUMP OF CHICKEN 소속",
+   "url": "https://thealibrary.org/p/85ab64ea-09bc-4a52-a0ae-dd3bb2ed4f42"
+  },
+  {
+   "name": "トライストーン・エンタテイメント",
+   "category": "단체",
+   "disambig": "일본 연예기획 · 영화 제작사(1993년 설립, 도쿄 세타가야구 산겐자야), 오구리 슌이 대표이사 사장",
+   "url": "https://thealibrary.org/p/514cae3a-1ccb-4f32-a1ce-508fe84b9ab7"
+  },
+  {
+   "name": "ノックアウト",
+   "category": "단체",
+   "disambig": "일본 도쿄 시부야의 배우 중심 연예 기획사(영상 제작도 함)",
+   "url": "https://thealibrary.org/p/e5f53af9-9baa-44fe-b585-13d9178967bc"
+  },
+  {
+   "name": "バンダイナムコホールディングス",
+   "category": "단체",
+   "disambig": "반다이 남코 그룹의 일본 지주회사(2005년 반다이 · 남코 경영 통합, 도쿄 미나토구)",
+   "url": "https://thealibrary.org/p/c8f6404c-9ccc-47a2-b59c-0f427751bae7"
+  },
+  {
+   "name": "パパドゥ",
+   "category": "단체",
+   "disambig": "일본의 연예 기획사 파파두(1982년 설립, 도쿄 시부야 사루가쿠초)",
+   "url": "https://thealibrary.org/p/78780afc-be01-42ba-99b5-63e9242ed3d8"
+  },
+  {
+   "name": "ファザーズコーポレーション",
+   "category": "단체",
+   "disambig": "일본 도쿄 시부야의 배우 기획사",
+   "url": "https://thealibrary.org/p/0de07e7a-893c-4e69-a53b-88bdde4c7c51"
+  },
+  {
+   "name": "フォニックス",
+   "category": "단체",
+   "disambig": "프리 아나운서 전문 일본 기획사 포닉스(2008년 설립, 공동 텔레비전 자회사)",
+   "url": "https://thealibrary.org/p/242c4321-fe60-40ac-b402-d34e3e936ec0"
+  },
+  {
+   "name": "フラーム",
+   "category": "단체",
+   "disambig": "일본 도쿄의 여성 배우 · 모델 전문 연예 기획사",
+   "url": "https://thealibrary.org/p/24a415f7-7593-4f3e-8f53-2f5c166fd30c"
+  },
+  {
+   "name": "フロム・ファーストプロダクション",
+   "category": "단체",
+   "disambig": "일본 연예기획사(1982년 설립, 도쿄 지요다구 로쿠반초)",
+   "url": "https://thealibrary.org/p/d0a9b414-307b-4a6b-94ed-3906f8f699ff"
+  },
+  {
+   "name": "ホリプロ",
+   "category": "단체",
+   "disambig": "일본 연예기획사 호리프로(1960년 창업, 도쿄 메구로구) — 매니지먼트와 방송 · 무대 제작",
+   "url": "https://thealibrary.org/p/3d93050b-e7ef-48a5-8de9-eb88ee74483d"
+  },
+  {
+   "name": "マセキ芸能社",
+   "category": "단체",
+   "disambig": "코미디언이 많이 소속한 일본 도쿄의 연예 기획사",
+   "url": "https://thealibrary.org/p/c38fc291-c64a-4483-b9d0-33299bf75dac"
+  },
+  {
+   "name": "ライジングプロダクション",
+   "category": "단체",
+   "disambig": "일본의 연예 기획사 라이징 프로덕션(1985년 설립, 도쿄 시부야) — 한때 비전 팩토리",
+   "url": "https://thealibrary.org/p/0ad76456-c76f-456b-9a92-54c504c49fc6"
+  },
+  {
+   "name": "リマックス",
+   "category": "단체",
+   "disambig": "일본 성우 · 탤런트 기획사(1997년 설립, 도쿄 지요다구 이와모토초)",
+   "url": "https://thealibrary.org/p/d6aa715a-6124-4ed0-8af3-9f220178cd07"
+  },
+  {
+   "name": "レプロエンタテインメント",
+   "category": "단체",
+   "disambig": "일본 도쿄의 연예 기획사",
+   "url": "https://thealibrary.org/p/22633f68-2e34-4295-8fb7-4b37ce23d17c"
+  },
+  {
+   "name": "ワーナーミュージック・ジャパン",
+   "category": "단체",
+   "disambig": "Warner Music Group 산하의 일본 음반사",
+   "url": "https://thealibrary.org/p/46e53423-76bc-4b9e-ab91-214ba1c46cab"
+  },
+  {
+   "name": "中华人民共和国商务部",
+   "category": "단체",
+   "disambig": "중국 국무원의 통상 · 상업 담당 부처",
+   "url": "https://thealibrary.org/p/6c2aaea3-ae93-4bf6-9d94-01301a7d9267"
+  },
+  {
+   "name": "公視",
+   "category": "단체",
+   "disambig": "대만의 공영방송(公共電視文化事業基金會)",
+   "url": "https://thealibrary.org/p/e47f03d6-cd7d-4772-ae3b-0217307ce1d1"
+  },
+  {
+   "name": "劇団ひまわり",
+   "category": "단체",
+   "disambig": "일본의 아동 극단 겸 연예 기획사 극단 히마와리(1952년 창립, 도쿄 에비스)",
+   "url": "https://thealibrary.org/p/63a1e747-7631-496e-8d0f-cc68fe14c53e"
+  },
+  {
+   "name": "华谊兄弟",
+   "category": "단체",
+   "disambig": "베이징의 영화 · 연예 회사 화이브라더스(1994년 왕중쥔 · 왕중레이 형제 창업)",
+   "url": "https://thealibrary.org/p/6bd5f21c-f32a-44fd-8ee5-02fe5f7e255b"
+  },
+  {
+   "name": "大沢事務所",
+   "category": "단체",
+   "disambig": "일본의 성우 사무소 오사와 사무소(1984년 설립, 도쿄 아카사카)",
+   "url": "https://thealibrary.org/p/3cc56768-7488-4cf6-9ab6-29ec4c6344b3"
+  },
+  {
+   "name": "太田プロダクション",
+   "category": "단체",
+   "disambig": "일본의 연예 기획사 오타 프로덕션(1963년 설립, 도쿄 신주쿠) — 개그맨 · 배우 · 아이돌 출신 소속",
+   "url": "https://thealibrary.org/p/cc880970-5515-4e21-b9ef-71758acfbd2b"
+  },
+  {
+   "name": "小林ゆう",
+   "category": "인물",
+   "disambig": "일본의 여성 성우 · 가수(1982년생, 「진격의 거인」 사샤 브라우스 역)",
+   "url": "https://thealibrary.org/p/26bf8a6f-bee3-4082-adcc-8f3acef43fce"
+  },
+  {
+   "name": "悠木碧",
+   "category": "인물",
+   "disambig": "일본의 성우 · 배우 · 가수(1992년생), 「마법소녀 마도카☆마기카」 카나메 마도카 역",
+   "url": "https://thealibrary.org/p/5c273b87-bff9-4c89-aae3-ae36c6c80c0e"
+  },
+  {
+   "name": "新光三越",
+   "category": "단체",
+   "disambig": "대만 신광그룹과 일본 미쓰코시가 합작한 백화점 회사",
+   "url": "https://thealibrary.org/p/f19894e7-edb8-40ee-b8d5-9b116916618e"
+  },
+  {
+   "name": "旅と日々",
+   "category": "작품",
+   "disambig": "미야케 쇼 감독 · 심은경 주연 일본 영화(2025)",
+   "url": "https://thealibrary.org/p/b3a17255-9698-44dc-8aa8-5bb5313e6a13"
+  },
+  {
+   "name": "日笠陽子",
+   "category": "인물",
+   "disambig": "일본의 성우 · 가수(1985년생), 「케이온!」 아키야마 미오 역",
+   "url": "https://thealibrary.org/p/947a2e7d-dcf9-4a29-afc5-5af8c17fd879"
+  },
+  {
+   "name": "朝日放送テレビ",
+   "category": "단체",
+   "disambig": "일본 오사카의 민영 텔레비전 방송사 ABC테레비(TV아사히 계열)",
+   "url": "https://thealibrary.org/p/65c45835-c3e4-47f5-8158-16675aa2f201"
+  },
+  {
+   "name": "東京俳優生活協同組合",
+   "category": "단체",
+   "disambig": "배우 · 성우가 조합원인 일본의 생활협동조합 기획사 하이쿄(1960년 설립, 도쿄 시부야구)",
+   "url": "https://thealibrary.org/p/dce64720-8d1e-4cc4-a2af-c971bcb298a0"
+  },
+  {
+   "name": "東宝芸能",
+   "category": "단체",
+   "disambig": "도호가 100% 가진 일본 연예기획사(1963년 설립, 도쿄 지요다구 유라쿠초)",
+   "url": "https://thealibrary.org/p/06fb379e-963b-422e-b431-dce57ff9bc1c"
+  },
+  {
+   "name": "東急",
+   "category": "단체",
+   "disambig": "일본 도쿄 시부야의 철도 · 부동산 · 생활 서비스 그룹 모회사",
+   "url": "https://thealibrary.org/p/01424c7a-7005-43ff-b4bf-fe0ef26d6123"
+  },
+  {
+   "name": "相信音樂",
+   "category": "단체",
+   "disambig": "타이베이의 음반 · 매니지먼트 회사 B'in Music(2006년 창립, 五月天 소속사)",
+   "url": "https://thealibrary.org/p/bab7f165-7a93-4e03-a6db-2339983fad60"
+  },
+  {
+   "name": "研音",
+   "category": "단체",
+   "disambig": "배우가 많이 소속한 일본 도쿄의 연예 기획사",
+   "url": "https://thealibrary.org/p/39c83483-0e6b-4919-b413-62ccf49a6777"
+  },
+  {
+   "name": "竹下景子",
+   "category": "인물",
+   "disambig": "일본의 배우(1953년생), 「北の国から」 출연",
+   "url": "https://thealibrary.org/p/e6c05f6b-896d-42db-9d26-99e63a58085a"
+  },
+  {
+   "name": "花瀬琴音",
+   "category": "인물",
+   "disambig": "일본의 배우(2002년생), 영화 「遠いところ」 주연",
+   "url": "https://thealibrary.org/p/875031c3-3c28-4721-acdb-6605f0a304ed"
+  },
+  {
+   "name": "英皇娛樂",
+   "category": "단체",
+   "disambig": "홍콩 英皇集團의 연예 회사 Emperor Entertainment Group(1999년 설립) — 음반 · 영화 · 매니지먼트",
+   "url": "https://thealibrary.org/p/0c52af5d-559f-44e6-8192-cfd9b7ec9cba"
+  },
+  {
+   "name": "菱川花菜",
+   "category": "인물",
+   "disambig": "일본의 성우(2003년생), 「デリシャスパーティ♡プリキュア」 주인공 역",
+   "url": "https://thealibrary.org/p/b316a30a-29b8-4412-8dce-de479e4fb4bd"
+  },
+  {
+   "name": "藤田玲",
+   "category": "인물",
+   "disambig": "일본의 배우 · 음악가(1988년생), 록 밴드 DUSTZ",
+   "url": "https://thealibrary.org/p/5e7d75e8-3ad9-40f4-9164-d975c0d7405e"
+  },
+  {
+   "name": "西岡德馬",
+   "category": "인물",
+   "disambig": "일본의 배우 · 성우(1946년생), 「東京ラブストーリー」 출연",
+   "url": "https://thealibrary.org/p/e4ef97e6-34fa-4a90-a50c-45a2029ca637"
+  },
+  {
+   "name": "読売テレビ",
+   "category": "단체",
+   "disambig": "오사카의 닛폰 TV 계열 민영 방송사",
+   "url": "https://thealibrary.org/p/e9758b0d-6d5e-4d20-bf78-9e1190d40280"
+  },
+  {
+   "name": "賢プロダクション",
+   "category": "단체",
+   "disambig": "일본 성우 기획사(1984년 우쓰미 겐지 설립, 도쿄 시부야구 에비스)",
+   "url": "https://thealibrary.org/p/639b182c-51cf-408c-86b1-b0d1a1aa9b5f"
+  },
+  {
+   "name": "邵氏兄弟控股",
+   "category": "단체",
+   "disambig": "홍콩 상장사 Shaw Brothers Holdings(0953) — 배우 매니지먼트와 영화 투자, 옛 쇼 브라더스 영화사와 법인이 다름",
+   "url": "https://thealibrary.org/p/67731f93-0901-4571-91d9-b64cad5a921e"
+  },
+  {
+   "name": "鈍牛倶楽部",
+   "category": "단체",
+   "disambig": "일본 도쿄 시부야의 배우 중심 연예 기획사",
+   "url": "https://thealibrary.org/p/42b296a8-df8d-4e14-9143-349ceee40fe7"
+  },
+  {
+   "name": "集英社",
+   "category": "단체",
+   "disambig": "「주간 소년 점프」를 내는 일본의 종합 출판사 슈에이샤(도쿄 지요다)",
+   "url": "https://thealibrary.org/p/25c569fa-aa84-460a-ba44-8e269f5ca1c8"
+  },
+  {
+   "name": "青二プロダクション",
+   "category": "단체",
+   "disambig": "일본 최초의 성우 전문 사무소 아오니 프로덕션(1969년 설립)",
+   "url": "https://thealibrary.org/p/6a53058f-89b4-4886-a2be-08eece85688f"
+  },
+  {
+   "name": "鬼頭明里",
+   "category": "인물",
+   "disambig": "일본의 성우 · 가수(1994년생), 「귀멸의 칼날」 카마도 네즈코 역",
+   "url": "https://thealibrary.org/p/36cb8e97-7bf1-4ab5-93d9-4b8f9f5a1c3d"
+  },
+  {
+   "name": "黃冠智",
+   "category": "인물",
+   "disambig": "대만의 배우(1995년생), 「聽海湧」 주연",
+   "url": "https://thealibrary.org/p/bbebaf3b-9fee-41f6-acdb-de0ca4cc3f7c"
+  },
+  {
+   "name": "齊石傳播",
+   "category": "단체",
+   "disambig": "타이베이의 연예인 매니지먼트 회사 齊石傳播(1996년 설립)",
+   "url": "https://thealibrary.org/p/67387bf1-ab3c-43fd-8523-8a47c4164502"
+  },
+  {
+   "name": "가천대학교",
+   "category": "단체",
+   "disambig": "경기 성남과 인천에 캠퍼스를 둔 사립 종합대학",
+   "url": "https://thealibrary.org/p/8f21ccfc-d270-4725-a14c-949f4ba875e1"
+  },
+  {
+   "name": "고위공직자범죄수사처",
+   "category": "단체",
+   "disambig": "대한민국의 고위공직자 범죄 수사 기관",
+   "url": "https://thealibrary.org/p/52199c53-21bc-4e1a-8e6f-a91858ca0d3b"
+  },
+  {
+   "name": "국가교육위원회",
+   "category": "단체",
+   "disambig": "중장기 교육정책과 국가교육과정을 정하는 대한민국 대통령 소속 행정위원회",
+   "url": "https://thealibrary.org/p/0dd91131-b71e-43dd-883f-e038de9868c8"
+  },
+  {
+   "name": "국가보훈부",
+   "category": "단체",
+   "disambig": "국가유공자 예우와 제대군인 지원을 맡는 대한민국 중앙행정기관",
+   "url": "https://thealibrary.org/p/95c4bb28-891e-49d0-8893-7cb0ab9741a2"
+  },
+  {
+   "name": "국가철도공단",
+   "category": "단체",
+   "disambig": "대한민국의 철도시설 건설 · 관리 준정부기관",
+   "url": "https://thealibrary.org/p/18880936-152b-46f7-be97-ddd48921bac8"
+  },
+  {
+   "name": "국립공원공단",
+   "category": "단체",
+   "disambig": "대한민국의 국립공원 관리 준정부기관",
+   "url": "https://thealibrary.org/p/62c50a02-3f75-461b-96f9-352b5678113d"
+  },
+  {
+   "name": "국립과학수사연구원",
+   "category": "단체",
+   "disambig": "범죄 수사에 필요한 감정·부검을 하는 대한민국 행정안전부 소속 기관",
+   "url": "https://thealibrary.org/p/dfef79d4-f0ad-4077-8a17-53cee668ab4b"
+  },
+  {
+   "name": "국무조정실",
+   "category": "단체",
+   "disambig": "국무총리를 보좌하는 중앙행정기관",
+   "url": "https://thealibrary.org/p/f06af67e-a5b3-4212-904b-a5a298762211"
+  },
+  {
+   "name": "국민건강보험공단",
+   "category": "단체",
+   "disambig": "국민건강보험과 노인장기요양보험을 운영하는 대한민국 보건복지부 산하 준정부기관",
+   "url": "https://thealibrary.org/p/ee2d1f98-3f5e-4975-8494-0e8e465fd253"
+  },
+  {
+   "name": "국민권익위원회",
+   "category": "단체",
+   "disambig": "대한민국의 중앙행정기관(고충민원 · 부패방지)",
+   "url": "https://thealibrary.org/p/06cbda69-80ad-41e7-ad23-655e45d9cf46"
+  },
+  {
+   "name": "국민체육진흥공단",
+   "category": "단체",
+   "disambig": "체육진흥기금을 조성·운용하는 대한민국 문화체육관광부 산하 준정부기관",
+   "url": "https://thealibrary.org/p/27c1f02d-1d68-4e74-a888-c983293e675a"
+  },
+  {
+   "name": "국세청",
+   "category": "단체",
+   "disambig": "대한민국의 국세 부과 · 징수 기관",
+   "url": "https://thealibrary.org/p/abf3c8e2-87ba-4ad0-945b-b43821609ce0"
+  },
+  {
+   "name": "그레이트엠엔터테인먼트",
+   "category": "단체",
+   "disambig": "보이그룹 82메이저가 소속된 대한민국의 연예 기획사",
+   "url": "https://thealibrary.org/p/916baedc-3570-4961-a71d-3e08759a510f"
+  },
+  {
+   "name": "네슬레코리아",
+   "category": "단체",
+   "disambig": "스위스 네슬레의 한국 법인(네스카페 · 네스프레소 · 퓨리나)",
+   "url": "https://thealibrary.org/p/55542160-3433-422f-b5a2-53bcc2438517"
+  },
+  {
+   "name": "넥스트엔터테인먼트월드",
+   "category": "단체",
+   "disambig": "영화 투자 · 배급사 NEW(뉴), 서울 강남구의 코스닥 상장사",
+   "url": "https://thealibrary.org/p/34fbb3f3-e79f-4d2d-9a84-a8e657c5cd33"
+  },
+  {
+   "name": "농심켈로그",
+   "category": "단체",
+   "disambig": "켈로그 시리얼을 한국에서 만들고 파는 식품 회사",
+   "url": "https://thealibrary.org/p/a53d6e7c-089e-46d4-bcd2-5d34cd4c7f41"
+  },
+  {
+   "name": "농촌진흥청",
+   "category": "단체",
+   "disambig": "대한민국의 농업 연구 · 지도 중앙행정기관",
+   "url": "https://thealibrary.org/p/d885bec5-28ed-4548-91ad-f9c6c8163c9a"
+  },
+  {
+   "name": "농협목우촌",
+   "category": "단체",
+   "disambig": "농협의 육가공 · 축산식품 회사(주부9단)",
+   "url": "https://thealibrary.org/p/0df019c9-e528-43d3-9dee-43bc648f3c70"
+  },
+  {
+   "name": "대상",
+   "category": "단체",
+   "disambig": "청정원 · 종가 브랜드를 가진 대한민국의 종합 식품 회사",
+   "url": "https://thealibrary.org/p/57ef3fe4-ee61-4611-98ae-8bcda58ac62e"
+  },
+  {
+   "name": "대한무역투자진흥공사",
+   "category": "단체",
+   "disambig": "대한민국의 무역 · 투자 진흥 공기업(코트라)",
+   "url": "https://thealibrary.org/p/4b8d9cee-867f-4cce-bf41-2d81c5b31129"
+  },
+  {
+   "name": "대한적십자사",
+   "category": "단체",
+   "disambig": "대한민국의 적십자 인도주의 기관(보건복지부 산하 특수법인)",
+   "url": "https://thealibrary.org/p/d28fec60-b334-43e7-a4ca-2754ac4837cd"
+  },
+  {
+   "name": "대한체육회",
+   "category": "단체",
+   "disambig": "대한민국 체육을 총괄하는 특수법인이자 국가올림픽위원회",
+   "url": "https://thealibrary.org/p/d7daad92-da89-4d3e-8227-56a344155a72"
+  },
+  {
+   "name": "동아제약",
+   "category": "단체",
+   "disambig": "박카스 · 가그린을 만드는 대한민국의 제약 회사(2026년 10월 동아쏘시오홀딩스가 흡수합병하고 이 이름으로 바꿈)",
+   "url": "https://thealibrary.org/p/51892442-de6a-4719-ae76-d2c6826cd172"
+  },
+  {
+   "name": "동원F&B",
+   "category": "단체",
+   "disambig": "동원참치 · 양반 · 덴마크 브랜드의 대한민국 식품 회사",
+   "url": "https://thealibrary.org/p/5642095e-88f3-41e1-916a-9da70dba8c60"
+  },
+  {
+   "name": "롯데칠성음료",
+   "category": "단체",
+   "disambig": "음료와 주류를 만드는 대한민국의 롯데 계열 회사",
+   "url": "https://thealibrary.org/p/49d2ce8b-4671-4585-818b-4974b448af04"
+  },
+  {
+   "name": "리얼미터",
+   "category": "단체",
+   "disambig": "대한민국의 여론조사 회사",
+   "url": "https://thealibrary.org/p/497e626b-bcc2-48f3-884f-bb1d0a1593f3"
+  },
+  {
+   "name": "매일유업",
+   "category": "단체",
+   "disambig": "매일우유 · 상하목장 · 맘마밀을 만드는 대한민국의 유가공 회사",
+   "url": "https://thealibrary.org/p/b3fcfdde-8d82-497d-b1bf-5b57a093d085"
+  },
+  {
+   "name": "바로엔터테인먼트",
+   "category": "단체",
+   "disambig": "변우석 등이 소속된 대한민국의 연예 기획사",
+   "url": "https://thealibrary.org/p/064371b0-9cff-41c9-9225-f2dffdd114ae"
+  },
+  {
+   "name": "바이어스도르프코리아",
+   "category": "단체",
+   "disambig": "니베아를 파는 독일 바이어스도르프의 한국 법인",
+   "url": "https://thealibrary.org/p/47d18428-4f02-47e1-83c9-6f5e2aeb5fd0"
+  },
+  {
+   "name": "방송미디어통신심의위원회",
+   "category": "단체",
+   "disambig": "방송과 통신 콘텐츠를 심의하는 대한민국의 합의제 민간독립기구",
+   "url": "https://thealibrary.org/p/82ac405f-c1ba-4637-a87c-6d37424416e8"
+  },
+  {
+   "name": "법원행정처",
+   "category": "단체",
+   "disambig": "대법원 소속의 사법행정 기관",
+   "url": "https://thealibrary.org/p/d54bf6d7-f791-4f1f-9092-742e142e8867"
+  },
+  {
+   "name": "병무청",
+   "category": "단체",
+   "disambig": "징집·소집 등 병역 행정을 맡는 대한민국 중앙행정기관",
+   "url": "https://thealibrary.org/p/e2b152ef-49c4-43c0-9b25-183c2ae9432b"
+  },
+  {
+   "name": "부산항만공사",
+   "category": "단체",
+   "disambig": "부산항을 개발 · 운영하는 공기업",
+   "url": "https://thealibrary.org/p/2d69a00a-ba07-454f-9fda-300956383da6"
+  },
+  {
+   "name": "블러썸 엔터테인먼트",
+   "category": "단체",
+   "disambig": "차태현 등이 속한 대한민국 배우 기획 · 콘텐츠 제작사(2012년 설립)",
+   "url": "https://thealibrary.org/p/1166c995-8199-409e-b10e-6083ce139b0c"
+  },
+  {
+   "name": "블리츠웨이엔터테인먼트",
+   "category": "단체",
+   "disambig": "피규어 제작과 배우 기획을 함께 하는 대한민국 코스닥 상장사",
+   "url": "https://thealibrary.org/p/d6322f81-9a7a-4751-9830-cc0da8c283a3"
+  },
+  {
+   "name": "비웨이브 엔터테인먼트",
+   "category": "단체",
+   "disambig": "원어스 · 서예지 등이 소속된 대한민국의 연예 기획사",
+   "url": "https://thealibrary.org/p/33a15b7e-598b-4112-a6a6-d4e77e54d7d2"
+  },
+  {
+   "name": "사조대림",
+   "category": "단체",
+   "disambig": "해표 식용유와 대림선 어묵 · 맛살을 만드는 사조그룹 식품 계열사",
+   "url": "https://thealibrary.org/p/a8a45d66-9b74-448f-aec0-4a47b69581f5"
+  },
+  {
+   "name": "삼립",
+   "category": "단체",
+   "disambig": "호빵 · 크림빵으로 알려진 대한민국의 제빵 식품 회사(옛 SPC삼립)",
+   "url": "https://thealibrary.org/p/d39d6f3f-3e41-462c-9f91-c0e212ecdcc9"
+  },
+  {
+   "name": "삼양사",
+   "category": "단체",
+   "disambig": "큐원 설탕 · 밀가루와 화학 소재를 만드는 삼양그룹 계열사(삼양식품과 다름)",
+   "url": "https://thealibrary.org/p/b0320f76-22c4-41d1-b3f3-7a8e01277674"
+  },
+  {
+   "name": "샘표식품",
+   "category": "단체",
+   "disambig": "간장 · 된장 · 연두를 만드는 대한민국의 식품 회사",
+   "url": "https://thealibrary.org/p/5b6817b7-de95-4ccd-bb9b-e3559c8af781"
+  },
+  {
+   "name": "서울우유협동조합",
+   "category": "단체",
+   "disambig": "서울우유를 만드는 대한민국의 낙농 협동조합",
+   "url": "https://thealibrary.org/p/26a57de8-c219-4c6e-abe5-a3d7cd90765e"
+  },
+  {
+   "name": "성평등가족부",
+   "category": "단체",
+   "disambig": "대한민국의 중앙행정기관(옛 여성가족부)",
+   "url": "https://thealibrary.org/p/ebd7bd23-2abf-4e52-af32-9b974fa5e987"
+  },
+  {
+   "name": "세메스",
+   "category": "단체",
+   "disambig": "삼성전자 자회사인 반도체 · 디스플레이 제조장비 회사",
+   "url": "https://thealibrary.org/p/7221687c-2fd5-4020-ac43-4fed35b8cc14"
+  },
+  {
+   "name": "쌍용C&B",
+   "category": "단체",
+   "disambig": "코디 화장지 · 키퍼스 성인용 기저귀를 만드는 대한민국의 위생용품 회사",
+   "url": "https://thealibrary.org/p/2150f9a3-f87c-47d4-84b1-f8dc6fb018b0"
+  },
+  {
+   "name": "써브라임",
+   "category": "단체",
+   "disambig": "나나 · 혜리 등이 속한 대한민국 연예 기획사(2015년 설립)",
+   "url": "https://thealibrary.org/p/0e8e32f2-7e4b-4c16-9910-480d5f209d37"
+  },
+  {
+   "name": "아리랑국제방송",
+   "category": "단체",
+   "disambig": "국제방송교류재단이 운영하는 대한민국의 영어 국제방송",
+   "url": "https://thealibrary.org/p/d8d95895-6bb1-4dd7-9ce6-3a0cb0ca7119"
+  },
+  {
+   "name": "애경산업",
+   "category": "단체",
+   "disambig": "세제 · 치약 · 샴푸 · 화장품을 만드는 대한민국의 생활용품 회사(2026년 태광산업 계열)",
+   "url": "https://thealibrary.org/p/1162f749-ca9d-4f85-9684-917ae3e71f73"
+  },
+  {
+   "name": "애프터스쿨",
+   "category": "단체",
+   "disambig": "플레디스 소속이던 대한민국 걸그룹(2009~2020)",
+   "url": "https://thealibrary.org/p/fc91fe72-27fa-40e3-a9b3-5d205ea31897"
+  },
+  {
+   "name": "에스씨존슨코리아",
+   "category": "단체",
+   "disambig": "에프킬라 · 지퍼락을 파는 미국 SC존슨의 한국 법인",
+   "url": "https://thealibrary.org/p/1d225a14-db93-4894-98c6-a3f3edd90f09"
+  },
+  {
+   "name": "에일리언컴퍼니",
+   "category": "단체",
+   "disambig": "이무생 · 김지석 등이 속한 대한민국 배우 기획사(2021년 설립)",
+   "url": "https://thealibrary.org/p/3a64ae52-2594-4956-b0f0-f80f904a1ffe"
+  },
+  {
+   "name": "오크컴퍼니",
+   "category": "단체",
+   "disambig": "대한민국의 연예 기획사 겸 드라마 제작사",
+   "url": "https://thealibrary.org/p/62718b9d-a338-411d-82ea-584e56b5d413"
+  },
+  {
+   "name": "우정사업본부",
+   "category": "단체",
+   "disambig": "대한민국의 우편 · 우체국 금융 기관",
+   "url": "https://thealibrary.org/p/10693d46-8ac2-4c3c-bbe7-fb047709cb8e"
+  },
+  {
+   "name": "울산항만공사",
+   "category": "단체",
+   "disambig": "울산항을 개발 · 운영하는 공기업",
+   "url": "https://thealibrary.org/p/810e63cc-0aa5-4bd3-a82a-b40cbbd8104c"
+  },
+  {
+   "name": "워너브러더스 코리아",
+   "category": "단체",
+   "disambig": "워너브러더스의 한국 영화 배급 법인",
+   "url": "https://thealibrary.org/p/dd60ae1e-52e4-41ea-b2f6-ce6dc7e214a5"
+  },
+  {
+   "name": "유니레버코리아",
+   "category": "단체",
+   "disambig": "영국 유니레버의 한국 법인(도브 · 바세린)",
+   "url": "https://thealibrary.org/p/61423ed3-8085-4629-98ce-04aeb37ddb44"
+  },
+  {
+   "name": "유니세프 한국위원회",
+   "category": "단체",
+   "disambig": "유엔아동기금(유니세프)을 대표해 국내에서 모금 · 아동권리 활동을 하는 사단법인",
+   "url": "https://thealibrary.org/p/2c2dc584-1f16-49b5-92ce-04d4bfc93d2d"
+  },
+  {
+   "name": "유본컴퍼니",
+   "category": "단체",
+   "disambig": "조우진 · 문소리 등이 속한 대한민국 배우 기획사(2015년 설립)",
+   "url": "https://thealibrary.org/p/d91af8c6-201f-4e79-9082-cd5fc3bd9708"
+  },
+  {
+   "name": "유한양행",
+   "category": "단체",
+   "disambig": "1926년 유일한이 세운 대한민국의 제약 · 생활화학 회사",
+   "url": "https://thealibrary.org/p/cb45d8d9-f2bc-4b2f-a72d-5a9bf8a582e0"
+  },
+  {
+   "name": "유한킴벌리",
+   "category": "단체",
+   "disambig": "크리넥스 · 하기스를 만드는 대한민국의 위생용품 회사",
+   "url": "https://thealibrary.org/p/30aa4590-f4d8-4f04-9c86-90273b6d4319"
+  },
+  {
+   "name": "이밋하우스",
+   "category": "단체",
+   "disambig": "트와이스 지효가 세운 연예 기획사",
+   "url": "https://thealibrary.org/p/19b921d4-4537-44dd-a1bd-e8b3395a5a04"
+  },
+  {
+   "name": "이학주",
+   "category": "인물",
+   "disambig": "대한민국의 배우(1989년생), 「부부의 세계」 「마이 네임」 출연",
+   "url": "https://thealibrary.org/p/0cedf725-4f44-43cf-bf7b-e6d98d76bf70"
+  },
+  {
+   "name": "인천항만공사",
+   "category": "단체",
+   "disambig": "인천항을 개발·관리·운영하는 대한민국 공기업",
+   "url": "https://thealibrary.org/p/57ee474e-ad6c-49f3-bed9-925964d17869"
+  },
+  {
+   "name": "일동후디스",
+   "category": "단체",
+   "disambig": "산양분유 · 이유식 · 하이뮨을 만드는 대한민국의 식품 회사",
+   "url": "https://thealibrary.org/p/84fb80ad-9f93-468a-b19e-5b1e6d82d63e"
+  },
+  {
+   "name": "임성재",
+   "category": "인물",
+   "disambig": "대한민국의 배우(1987년생), 「브로큰」 「서초동」 출연 — 골프 선수 임성재와 다른 사람",
+   "url": "https://thealibrary.org/p/580b5288-7d7a-45fa-abaf-0fd3211b00b3"
+  },
+  {
+   "name": "잼엔터테인먼트",
+   "category": "단체",
+   "disambig": "조정석 · 정상훈 등이 속한 대한민국 배우 기획사(서울 마포구)",
+   "url": "https://thealibrary.org/p/d60eee1f-ad5a-4a96-929e-554c09489149"
+  },
+  {
+   "name": "전남대학교병원",
+   "category": "단체",
+   "disambig": "광주에 있는 전남대학교 부설 국립대학병원",
+   "url": "https://thealibrary.org/p/dec818e5-303d-4c43-81d7-07c4c4efed1c"
+  },
+  {
+   "name": "제이와이드컴퍼니",
+   "category": "단체",
+   "disambig": "추영우 · 이보영 등이 속한 대한민국 배우 기획사(카카오엔터테인먼트 자회사)",
+   "url": "https://thealibrary.org/p/241446a2-b3bb-4f82-a9ad-b0119e0fe118"
+  },
+  {
+   "name": "제주특별자치도개발공사",
+   "category": "단체",
+   "disambig": "제주삼다수를 만드는 제주도의 지방공기업",
+   "url": "https://thealibrary.org/p/3fbbcf42-4471-4f87-89b5-52a45202f638"
+  },
+  {
+   "name": "조달청",
+   "category": "단체",
+   "disambig": "정부 물자 구매와 주요 시설공사 계약을 맡는 대한민국 중앙행정기관",
+   "url": "https://thealibrary.org/p/57dcb9e3-792a-4617-9e07-d5cf75548d3f"
+  },
+  {
+   "name": "조선호텔앤리조트",
+   "category": "단체",
+   "disambig": "이마트 계열의 호텔 · 리조트 회사",
+   "url": "https://thealibrary.org/p/0d4691cd-08cb-4452-9da0-8d6f107224ef"
+  },
+  {
+   "name": "주택도시보증공사",
+   "category": "단체",
+   "disambig": "주택 분양·전세 보증과 주택도시기금 운용을 맡는 대한민국 공기업",
+   "url": "https://thealibrary.org/p/6beedf97-3917-4e75-ab70-7554fd9e3f09"
+  },
+  {
+   "name": "지방시대위원회",
+   "category": "단체",
+   "disambig": "지방분권과 균형발전 정책을 심의·의결하는 대한민국 대통령 직속 위원회",
+   "url": "https://thealibrary.org/p/b3777ab8-7abc-4f1c-ae0d-088b81d4b532"
+  },
+  {
+   "name": "진실·화해를위한과거사정리위원회",
+   "category": "단체",
+   "disambig": "대한민국의 과거사 진실규명 국가 조사기관",
+   "url": "https://thealibrary.org/p/8b777ec8-c352-4869-afd2-c789b0aa3fd8"
+  },
+  {
+   "name": "참여연대",
+   "category": "단체",
+   "disambig": "대한민국의 시민단체",
+   "url": "https://thealibrary.org/p/82ded411-6c57-4fa8-91c6-95d2e8d36430"
+  },
+  {
+   "name": "초록우산",
+   "category": "단체",
+   "disambig": "대한민국의 아동복지 전문 재단(초록우산 어린이재단)",
+   "url": "https://thealibrary.org/p/f3d93d34-e9ab-4cb2-b727-7eae186c83e8"
+  },
+  {
+   "name": "켄뷰코리아",
+   "category": "단체",
+   "disambig": "뉴트로지나 · 리스테린 · 존슨즈를 파는 켄뷰의 한국 법인(옛 한국존슨앤드존슨 소비재)",
+   "url": "https://thealibrary.org/p/13c3d4b2-3779-4e18-a069-e55570761a3e"
+  },
+  {
+   "name": "코카콜라음료",
+   "category": "단체",
+   "disambig": "한국에서 코카콜라 제품을 만들고 파는 LG생활건강 계열 음료 회사(한국 코카-콜라와 다른 법인)",
+   "url": "https://thealibrary.org/p/e0475ce0-f3f6-43ea-bb7e-eeddedb50df9"
+  },
+  {
+   "name": "크리컴퍼니",
+   "category": "단체",
+   "disambig": "문근영 · 김향기 등이 속한 대한민국 배우 기획사(서울 성동구)",
+   "url": "https://thealibrary.org/p/d2d4344b-b54c-4b45-9947-d0d1ced51dab"
+  },
+  {
+   "name": "크린랩",
+   "category": "단체",
+   "disambig": "식품 포장용 랩 · 위생장갑 · 지퍼백을 만드는 대한민국의 회사",
+   "url": "https://thealibrary.org/p/1c28ae3d-95c7-4942-990f-b308e780faea"
+  },
+  {
+   "name": "통일부",
+   "category": "단체",
+   "disambig": "남북 대화·교류와 통일 정책을 맡는 대한민국 중앙행정기관",
+   "url": "https://thealibrary.org/p/6baee1de-ae1f-496a-975c-217c1890e2d5"
+  },
+  {
+   "name": "팔도",
+   "category": "단체",
+   "disambig": "팔도 비빔면 · 왕뚜껑을 만드는 대한민국의 식품 회사(hy 자회사)",
+   "url": "https://thealibrary.org/p/fe356751-a1ee-47a3-b1f0-4cae77c57fb9"
+  },
+  {
+   "name": "피죤",
+   "category": "단체",
+   "disambig": "섬유유연제 피죤 · 액츠 세제를 만드는 대한민국의 생활용품 회사",
+   "url": "https://thealibrary.org/p/4a039441-5192-41a9-b368-f86c6d2166b1"
+  },
+  {
+   "name": "하이지음스튜디오",
+   "category": "단체",
+   "disambig": "김지원 · 송중기 등이 속한 대한민국 드라마 제작 · 배우 기획사",
+   "url": "https://thealibrary.org/p/69abac41-680b-4671-b530-ba7b257459f8"
+  },
+  {
+   "name": "한국P&G",
+   "category": "단체",
+   "disambig": "미국 P&G의 한국 법인(다우니 · 페브리즈 · 오랄비)",
+   "url": "https://thealibrary.org/p/f762d7d9-35ec-4f8e-9baf-0cf221f532a0"
+  },
+  {
+   "name": "한국공항공사",
+   "category": "단체",
+   "disambig": "대한민국의 공항 운영 공기업",
+   "url": "https://thealibrary.org/p/6532369b-870a-4d50-a41e-2ce994052a31"
+  },
+  {
+   "name": "한국교육과정평가원",
+   "category": "단체",
+   "disambig": "대한민국의 교육과정 · 평가 연구기관(수능 출제)",
+   "url": "https://thealibrary.org/p/9eef3377-f52a-4f43-a9b9-8a41c68e2916"
+  },
+  {
+   "name": "한국교통안전공단",
+   "category": "단체",
+   "disambig": "대한민국의 교통안전 준정부기관",
+   "url": "https://thealibrary.org/p/267dcefb-2c06-40a7-92a5-70c3bbca58e5"
+  },
+  {
+   "name": "한국농어촌공사",
+   "category": "단체",
+   "disambig": "농업 기반 시설 관리와 농어촌 정비를 맡는 대한민국 농림축산식품부 산하 준정부기관",
+   "url": "https://thealibrary.org/p/3d83f228-5ea0-499d-9e47-85a03a788a79"
+  },
+  {
+   "name": "한국도로공사",
+   "category": "단체",
+   "disambig": "고속도로를 건설·관리하는 대한민국 국토교통부 산하 공기업",
+   "url": "https://thealibrary.org/p/128fc6f3-50a2-4564-8515-20bd40b18a7e"
+  },
+  {
+   "name": "한국산업인력공단",
+   "category": "단체",
+   "disambig": "국가기술자격 검정과 직업능력개발을 맡는 대한민국 고용노동부 산하 준정부기관",
+   "url": "https://thealibrary.org/p/35c98123-0c3a-49d0-aa1b-c559859e1d4f"
+  },
+  {
+   "name": "한국수목원정원관리원",
+   "category": "단체",
+   "disambig": "국립수목원을 운영하고 정원산업 진흥을 맡는 대한민국 산림청 산하 준정부기관",
+   "url": "https://thealibrary.org/p/405e51ff-7c16-49d2-9b63-bf3a91635411"
+  },
+  {
+   "name": "한국예탁결제원",
+   "category": "단체",
+   "disambig": "증권의 예탁과 결제를 맡는 대한민국의 중앙예탁결제기관",
+   "url": "https://thealibrary.org/p/fd9092e6-b606-4407-993b-19b9109a98c9"
+  },
+  {
+   "name": "한국전자통신연구원",
+   "category": "단체",
+   "disambig": "정보통신·전자 기술을 연구하는 대한민국의 정부출연 연구기관",
+   "url": "https://thealibrary.org/p/f05d79fc-6fe4-4d28-af54-bd0e7190c57d"
+  },
+  {
+   "name": "한국콘텐츠진흥원",
+   "category": "단체",
+   "disambig": "대한민국의 콘텐츠산업 진흥 기관",
+   "url": "https://thealibrary.org/p/5533db42-ac6e-4aa7-9a28-198ecb3b5b6c"
+  },
+  {
+   "name": "한국해양진흥공사",
+   "category": "단체",
+   "disambig": "대한민국의 해운산업 지원 공공기관",
+   "url": "https://thealibrary.org/p/5c29a127-4e94-4d2e-9e21-09e70ef9d014"
+  },
+  {
+   "name": "한생",
+   "category": "단체",
+   "disambig": "충남 서천의 고춧가루 · 참깨 · 기름 가공 농업회사법인(친정엄마)",
+   "url": "https://thealibrary.org/p/70d20888-d29a-4ef1-aa78-59bc24abe3c3"
+  },
+  {
+   "name": "한성기업",
+   "category": "단체",
+   "disambig": "게맛살 크래미와 젓갈을 만드는 부산의 수산식품 회사",
+   "url": "https://thealibrary.org/p/367ace21-235f-4bee-8ce2-e746614aa47e"
+  },
+  {
+   "name": "합동참모본부",
+   "category": "단체",
+   "disambig": "대한민국 국군의 작전을 지휘·감독하는 최고 군령 기관",
+   "url": "https://thealibrary.org/p/8924bf72-13da-4501-9bba-410758a4775e"
+  },
+  {
+   "name": "해태제과식품",
+   "category": "단체",
+   "disambig": "오예스 · 고향만두를 만드는 대한민국의 제과 회사",
+   "url": "https://thealibrary.org/p/dc808b50-1abe-4b9d-a784-59e3ef14c009"
+  },
+  {
+   "name": "헨켈컨슈머브랜드코리아",
+   "category": "단체",
+   "disambig": "퍼실 · 홈키파 · 컴배트를 파는 독일 헨켈의 한국 생활용품 법인(옛 헨켈홈케어코리아)",
+   "url": "https://thealibrary.org/p/70aa1262-7eb2-4095-ad02-e5f45cb97bfc"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-27T01:01:15+00:00"
+ "exported_at": "2026-12-27T02:06:18+00:00"
 }
