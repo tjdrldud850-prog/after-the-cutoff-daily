@@ -6,7 +6,7 @@
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
   "updates": 185,
-  "new_planets": 1858,
+  "new_planets": 2237,
   "bulk_added": 0
  },
  "updates": [
@@ -4888,12 +4888,6 @@
    "url": "https://thealibrary.org/p/cba35aae-bfd8-46ee-86b8-f55cd30b83c9"
   },
   {
-   "name": "갈비백",
-   "category": "장소",
-   "disambig": "부민동2가의 음식점",
-   "url": "https://thealibrary.org/p/f078a505-3ae1-482b-b75f-db9a9c2b3f5e"
-  },
-  {
    "name": "갈비어천가",
    "category": "장소",
    "disambig": "웅천동의 음식점",
@@ -6550,12 +6544,6 @@
    "url": "https://thealibrary.org/p/b192706c-5292-4375-86cc-acc29b55e37e"
   },
   {
-   "name": "명가의 뜰 김해국제공항국제선청사점",
-   "category": "장소",
-   "disambig": "대저2동의 음식점",
-   "url": "https://thealibrary.org/p/bf9b3cca-00e7-4655-8a55-e4595f09e4f5"
-  },
-  {
    "name": "명동돼지찌개 중앙점",
    "category": "장소",
    "disambig": "중앙동3가의 음식점",
@@ -7790,12 +7778,6 @@
    "category": "장소",
    "disambig": "석수동의 관광지",
    "url": "https://thealibrary.org/p/9f621f80-ff5d-42fb-a4be-3efda3b07aea"
-  },
-  {
-   "name": "샤보텐 신세계광주점",
-   "category": "장소",
-   "disambig": "광천동의 음식점",
-   "url": "https://thealibrary.org/p/028bc8eb-ad5f-445e-8443-5b88e8108aa4"
   },
   {
    "name": "샤브드해운대",
@@ -9718,12 +9700,6 @@
    "url": "https://thealibrary.org/p/fcd63b62-9103-4dc0-82a1-e5e391688780"
   },
   {
-   "name": "워킹시애틀흑석점",
-   "category": "장소",
-   "disambig": "흑석동의 카페",
-   "url": "https://thealibrary.org/p/30d8baa4-24a6-4b9b-b81c-4409d354cf83"
-  },
-  {
    "name": "원당산공원",
    "category": "장소",
    "disambig": "장덕동의 관광지",
@@ -10646,12 +10622,6 @@
    "category": "장소",
    "disambig": "적성면의 관광지",
    "url": "https://thealibrary.org/p/6a1214c0-399c-49bf-9d3b-1380fb1affad"
-  },
-  {
-   "name": "주커피 영등포지하상가점",
-   "category": "장소",
-   "disambig": "영등포동3가의 카페",
-   "url": "https://thealibrary.org/p/574d744a-f01f-4000-80da-899f1292b35a"
   },
   {
    "name": "죽곡댓잎소리길",
@@ -11594,12 +11564,6 @@
    "category": "장소",
    "disambig": "만덕동의 음식점",
    "url": "https://thealibrary.org/p/7b3a212a-acee-4a0a-92e0-5278364928ee"
-  },
-  {
-   "name": "통뼈 감자탕",
-   "category": "장소",
-   "disambig": "해남읍의 음식점",
-   "url": "https://thealibrary.org/p/8a0ca11a-3aba-4302-94b7-24ec7027696e"
   },
   {
    "name": "통영회수산",
@@ -12824,8 +12788,2318 @@
    "category": "장소",
    "disambig": "탄현면의 카페",
    "url": "https://thealibrary.org/p/7e46dd51-4d43-49f3-a00f-c71199351c03"
+  },
+  {
+   "name": "가덕도 등대",
+   "category": "장소",
+   "disambig": "대항동의 관광지",
+   "url": "https://thealibrary.org/p/9aa7de6b-2275-45f3-aa11-7581b53762d4"
+  },
+  {
+   "name": "감악산",
+   "category": "장소",
+   "disambig": "신림면의 관광지",
+   "url": "https://thealibrary.org/p/e1ae64b0-3fb9-4c4c-a66b-40112869aa21"
+  },
+  {
+   "name": "강천사",
+   "category": "장소",
+   "disambig": "팔덕면의 관광지",
+   "url": "https://thealibrary.org/p/73b56d4a-471b-405b-959d-864a89171efa"
+  },
+  {
+   "name": "개나리공원",
+   "category": "장소",
+   "disambig": "반송동의 관광지",
+   "url": "https://thealibrary.org/p/970915ee-72ec-42b1-a322-e5fdb42a8e2f"
+  },
+  {
+   "name": "거북바위",
+   "category": "장소",
+   "disambig": "을왕동의 관광지",
+   "url": "https://thealibrary.org/p/c46692ee-cf99-4ab0-804b-48f3dfd65dee"
+  },
+  {
+   "name": "거잠포해변",
+   "category": "장소",
+   "disambig": "운서동의 관광지",
+   "url": "https://thealibrary.org/p/60f9b570-447c-44b0-9370-6411b4332328"
+  },
+  {
+   "name": "경인아라뱃길 아라타워 전망대",
+   "category": "장소",
+   "disambig": "오류동의 관광지",
+   "url": "https://thealibrary.org/p/d263b3a0-24d2-4193-9a29-0ad5dddc82b7"
+  },
+  {
+   "name": "계방산",
+   "category": "장소",
+   "disambig": "내면의 관광지",
+   "url": "https://thealibrary.org/p/074283cd-6ecd-4524-a6e0-3ec3bbe6733c"
+  },
+  {
+   "name": "관음사",
+   "category": "장소",
+   "disambig": "설천면의 관광지",
+   "url": "https://thealibrary.org/p/9026a900-07f2-429d-b93b-3a93cba7d713"
+  },
+  {
+   "name": "관음사",
+   "category": "장소",
+   "disambig": "오등동의 관광지",
+   "url": "https://thealibrary.org/p/b44a5d6a-77c9-4f0a-ada3-0b4b24e50358"
+  },
+  {
+   "name": "광교호수공원 반려견 놀이터",
+   "category": "장소",
+   "disambig": "하동의 관광지",
+   "url": "https://thealibrary.org/p/d59af761-b7a7-4035-8823-22fa531a652f"
+  },
+  {
+   "name": "광주과학기술원 르네상스",
+   "category": "장소",
+   "disambig": "오룡동의 음식점",
+   "url": "https://thealibrary.org/p/89bee2ba-a814-40d3-bf64-00da48be5a1b"
+  },
+  {
+   "name": "광주향교",
+   "category": "장소",
+   "disambig": "구동의 관광지",
+   "url": "https://thealibrary.org/p/a4ba8324-7bb2-454c-b9d6-7c66cdca8f64"
+  },
+  {
+   "name": "구봉도 낙조전망대",
+   "category": "장소",
+   "disambig": "대부북동의 관광지",
+   "url": "https://thealibrary.org/p/cb418c75-6e8a-4695-815d-691273118fdd"
+  },
+  {
+   "name": "구암서원",
+   "category": "장소",
+   "disambig": "산격동의 관광지",
+   "url": "https://thealibrary.org/p/c66e1d56-88d6-44c5-8cf9-3e35778ddc84"
+  },
+  {
+   "name": "국립전주박물관",
+   "category": "장소",
+   "disambig": "효자동2가의 미술·공연",
+   "url": "https://thealibrary.org/p/8cbd5e41-e9e9-437f-91df-d897240d7f0d"
+  },
+  {
+   "name": "국립청주박물관 어린이박물관",
+   "category": "장소",
+   "disambig": "명암동의 미술·공연",
+   "url": "https://thealibrary.org/p/07bc04c8-dbf5-43b0-9069-072a8b0bd845"
+  },
+  {
+   "name": "국사봉",
+   "category": "장소",
+   "disambig": "아주동의 관광지",
+   "url": "https://thealibrary.org/p/2c406460-f579-4468-919a-bf3fa214edf3"
+  },
+  {
+   "name": "국제시장",
+   "category": "장소",
+   "disambig": "신창동3가의 유통·상거래",
+   "url": "https://thealibrary.org/p/eca5b663-492f-4e4a-b0fc-a9e0047cb3f3"
+  },
+  {
+   "name": "국화도",
+   "category": "장소",
+   "disambig": "우정읍의 관광지",
+   "url": "https://thealibrary.org/p/f140b055-6a3a-4400-9774-21c280da05ca"
+  },
+  {
+   "name": "궁평관광지",
+   "category": "장소",
+   "disambig": "서신면의 관광지",
+   "url": "https://thealibrary.org/p/e0137d51-4166-4563-a9ea-f9fed38bb3f7"
+  },
+  {
+   "name": "궁평리 해수욕장",
+   "category": "장소",
+   "disambig": "서신면의 관광지",
+   "url": "https://thealibrary.org/p/4ddd297f-f334-42d9-b400-7b7f90486dd3"
+  },
+  {
+   "name": "궁평해송군락지",
+   "category": "장소",
+   "disambig": "서신면의 관광지",
+   "url": "https://thealibrary.org/p/ac505cec-aadb-4ae3-8163-1368e34e0e81"
+  },
+  {
+   "name": "그린피아관광호텔",
+   "category": "장소",
+   "disambig": "안녕동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/d275c8c1-10b4-4a41-8e47-b4808032cf6e"
+  },
+  {
+   "name": "금곡사",
+   "category": "장소",
+   "disambig": "가산면의 관광지",
+   "url": "https://thealibrary.org/p/75d04f95-6f66-450d-9ecd-257defe6dcb9"
+  },
+  {
+   "name": "기산저수지",
+   "category": "장소",
+   "disambig": "백석읍의 관광지",
+   "url": "https://thealibrary.org/p/55b4ae96-5172-4c27-92a3-4a7da66b99d9"
+  },
+  {
+   "name": "길건너한옥마을",
+   "category": "장소",
+   "disambig": "남노송동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/5c7cc9b5-03a3-4851-b03f-17d747b5e2a5"
+  },
+  {
+   "name": "나무와베이커리 운정산내마을점",
+   "category": "장소",
+   "disambig": "목동동의 제과점",
+   "url": "https://thealibrary.org/p/ed852ab4-f4a5-4301-bd5d-200e4141f1b5"
+  },
+  {
+   "name": "남양호",
+   "category": "장소",
+   "disambig": "장안면의 관광지",
+   "url": "https://thealibrary.org/p/168395f6-7913-455c-90fd-1c943cad7fa7"
+  },
+  {
+   "name": "남이장군묘",
+   "category": "장소",
+   "disambig": "비봉면의 관광지",
+   "url": "https://thealibrary.org/p/0c93d86c-cbbb-4e43-b14d-04716c898617"
+  },
+  {
+   "name": "남천교 청연루",
+   "category": "장소",
+   "disambig": "동서학동의 관광지",
+   "url": "https://thealibrary.org/p/991079ac-18c0-46fc-988e-e048c8b1b8a1"
+  },
+  {
+   "name": "노을공원",
+   "category": "장소",
+   "disambig": "청라동의 관광지",
+   "url": "https://thealibrary.org/p/ed825690-212b-41d8-9e78-eee339bb66f1"
+  },
+  {
+   "name": "노작호수공원",
+   "category": "장소",
+   "disambig": "석우동의 관광지",
+   "url": "https://thealibrary.org/p/91973ad7-5f50-4ad1-a34e-2939f96f3142"
+  },
+  {
+   "name": "다원이음터",
+   "category": "장소",
+   "disambig": "영천동의 관광지",
+   "url": "https://thealibrary.org/p/4d59271f-2e07-4795-9702-4a730f9c3c19"
+  },
+  {
+   "name": "달전망대",
+   "category": "장소",
+   "disambig": "대부동동의 관광지",
+   "url": "https://thealibrary.org/p/14cd6678-63d5-4023-9fa9-3e1a12aef007"
+  },
+  {
+   "name": "대부도 펜션시티",
+   "category": "장소",
+   "disambig": "대부동동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/8c124593-8c64-4919-bf70-08990664912b"
+  },
+  {
+   "name": "대성사",
+   "category": "장소",
+   "disambig": "서야동의 관광지",
+   "url": "https://thealibrary.org/p/6c864749-dca6-4d87-89b3-6dba5fb1f833"
+  },
+  {
+   "name": "대원사",
+   "category": "장소",
+   "disambig": "북면의 관광지",
+   "url": "https://thealibrary.org/p/12644efb-2a2a-4b54-aab0-1f823866c4b3"
+  },
+  {
+   "name": "대흥사",
+   "category": "장소",
+   "disambig": "삼산면의 관광지",
+   "url": "https://thealibrary.org/p/020d0b44-3cd8-4d27-8bfc-d7eade6b7fe7"
+  },
+  {
+   "name": "더위크앤리조트",
+   "category": "장소",
+   "disambig": "을왕동의 관광지",
+   "url": "https://thealibrary.org/p/56273bef-abf7-41b4-afb0-fe5b3d827e84"
+  },
+  {
+   "name": "덕산사",
+   "category": "장소",
+   "disambig": "부리면의 관광지",
+   "url": "https://thealibrary.org/p/2047303e-f3cf-47f4-8030-cc0dfba76975"
+  },
+  {
+   "name": "덕양서원",
+   "category": "장소",
+   "disambig": "동일면의 관광지",
+   "url": "https://thealibrary.org/p/7304ca74-ede1-4046-88a1-09bab80d340c"
+  },
+  {
+   "name": "덕우저수지",
+   "category": "장소",
+   "disambig": "봉담읍의 관광지",
+   "url": "https://thealibrary.org/p/057ae60d-cbe0-4405-a3c8-dc292e0bcd65"
+  },
+  {
+   "name": "델로스호스텔",
+   "category": "장소",
+   "disambig": "을왕동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/34a8eeab-52fc-4ac6-9a8e-531748b86705"
+  },
+  {
+   "name": "도림사",
+   "category": "장소",
+   "disambig": "곡성읍의 관광지",
+   "url": "https://thealibrary.org/p/86151e28-9f89-42f9-ab26-ffa54d93ed70"
+  },
+  {
+   "name": "도원체육공원",
+   "category": "장소",
+   "disambig": "향남읍의 관광지",
+   "url": "https://thealibrary.org/p/f71e328b-1bbd-4373-9e75-9b7bae08639e"
+  },
+  {
+   "name": "돈하리 영도본점",
+   "category": "장소",
+   "disambig": "동삼동의 음식점",
+   "url": "https://thealibrary.org/p/eb8178cd-e03f-41a9-be84-fd9997b97077"
+  },
+  {
+   "name": "동미산펜션",
+   "category": "장소",
+   "disambig": "서신면의 숙박·호텔",
+   "url": "https://thealibrary.org/p/9a6b7177-dce2-4743-80da-c8e4a287d984"
+  },
+  {
+   "name": "동탄센트럴파크",
+   "category": "장소",
+   "disambig": "반송동의 관광지",
+   "url": "https://thealibrary.org/p/0072ed63-def5-4cb7-b783-3085851f292c"
+  },
+  {
+   "name": "동탄여울공원",
+   "category": "장소",
+   "disambig": "여울동의 관광지",
+   "url": "https://thealibrary.org/p/b317fbe7-549b-4fcb-a40e-b87baa713028"
+  },
+  {
+   "name": "동탄중앙어울림센터",
+   "category": "장소",
+   "disambig": "청계동의 관광지",
+   "url": "https://thealibrary.org/p/cdc2a620-b3e8-432e-b392-defcae8754b2"
+  },
+  {
+   "name": "동탄호수공원",
+   "category": "장소",
+   "disambig": "송동의 관광지",
+   "url": "https://thealibrary.org/p/cd4fb2a5-e442-4c69-995f-2a2df8a9bd26"
+  },
+  {
+   "name": "동학산공원",
+   "category": "장소",
+   "disambig": "석우동의 관광지",
+   "url": "https://thealibrary.org/p/d64d219c-f1c6-435d-a9d8-6b10f4b7461e"
+  },
+  {
+   "name": "동학혁명기념관",
+   "category": "장소",
+   "disambig": "풍남동3가의 미술·공연",
+   "url": "https://thealibrary.org/p/81c26ff0-892d-433c-8713-d3c5b632359b"
+  },
+  {
+   "name": "드림아트스페이스",
+   "category": "장소",
+   "disambig": "매송면의 미술·공연",
+   "url": "https://thealibrary.org/p/8afa9d53-f997-4c07-bdbd-5620c1b186b6"
+  },
+  {
+   "name": "등광사",
+   "category": "장소",
+   "disambig": "혈동의 관광지",
+   "url": "https://thealibrary.org/p/0ca6ae98-9ac6-42d9-94fa-0eb2f246d199"
+  },
+  {
+   "name": "디스커버리 네이처스케이프 동탄점",
+   "category": "장소",
+   "disambig": "송동의 관광지",
+   "url": "https://thealibrary.org/p/891ed221-f16f-499d-b149-4c88642159f1"
+  },
+  {
+   "name": "띵동제주대패랑옛날갈비 연산점",
+   "category": "장소",
+   "disambig": "연산동의 음식점",
+   "url": "https://thealibrary.org/p/2d10bee9-c088-4a9e-86f6-1667248d49a6"
+  },
+  {
+   "name": "라비돌 호텔&리조트",
+   "category": "장소",
+   "disambig": "정남면의 관광지",
+   "url": "https://thealibrary.org/p/582d67e2-b59a-4af0-b789-65bb56305018"
+  },
+  {
+   "name": "라임호텔",
+   "category": "장소",
+   "disambig": "우아동2가의 숙박·호텔",
+   "url": "https://thealibrary.org/p/0017d9cc-1d24-4b27-a8ec-a43d701a3bd1"
+  },
+  {
+   "name": "라한호텔 포항",
+   "category": "장소",
+   "disambig": "장성동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/8ed6cc08-76cf-4032-8f7d-d15a8d953682"
+  },
+  {
+   "name": "망월사",
+   "category": "장소",
+   "disambig": "배동의 관광지",
+   "url": "https://thealibrary.org/p/40212bcf-96f1-47e4-888f-85fe301fc244"
+  },
+  {
+   "name": "매송체육공원",
+   "category": "장소",
+   "disambig": "매송면의 관광지",
+   "url": "https://thealibrary.org/p/a5999500-9c99-442f-95a4-27b54571f76d"
+  },
+  {
+   "name": "매향리평화생태공원",
+   "category": "장소",
+   "disambig": "우정읍의 관광지",
+   "url": "https://thealibrary.org/p/c7a1e37e-9b6c-46d7-8de3-b3ed37309bb8"
+  },
+  {
+   "name": "매향리평화역사관",
+   "category": "장소",
+   "disambig": "우정읍의 미술·공연",
+   "url": "https://thealibrary.org/p/fff3e19e-0e82-4b5f-a748-291e5db61dd7"
+  },
+  {
+   "name": "매향항선착장",
+   "category": "장소",
+   "disambig": "우정읍의 관광지",
+   "url": "https://thealibrary.org/p/b85db221-f338-43a9-bca1-3ba5b64f6d38"
+  },
+  {
+   "name": "무량사",
+   "category": "장소",
+   "disambig": "북한동의 관광지",
+   "url": "https://thealibrary.org/p/9ba9950b-4324-4ad0-9ef9-717844b9ba02"
+  },
+  {
+   "name": "무릉도원수목원",
+   "category": "장소",
+   "disambig": "춘의동의 관광지",
+   "url": "https://thealibrary.org/p/8c776829-4d35-4a9c-8419-9c3aa6be6434"
+  },
+  {
+   "name": "무의도",
+   "category": "장소",
+   "disambig": "무의동의 관광지",
+   "url": "https://thealibrary.org/p/e4e6fb70-ca11-4fe3-8c0c-2f917036487f"
+  },
+  {
+   "name": "문수사",
+   "category": "장소",
+   "disambig": "도개면의 관광지",
+   "url": "https://thealibrary.org/p/6cad3af6-f1b2-41d4-9390-56f879a275b4"
+  },
+  {
+   "name": "문수사",
+   "category": "장소",
+   "disambig": "여산면의 관광지",
+   "url": "https://thealibrary.org/p/3303d006-7ffe-4b4c-8649-b4df0dd57051"
+  },
+  {
+   "name": "문화살롱",
+   "category": "장소",
+   "disambig": "송천동2가의 관광지",
+   "url": "https://thealibrary.org/p/6b174fb2-5924-40cf-90b6-f391c9eba7a4"
+  },
+  {
+   "name": "물레방앗간",
+   "category": "장소",
+   "disambig": "봉평면의 관광지",
+   "url": "https://thealibrary.org/p/9f09beb9-ede8-4b9d-a5f5-97726f015794"
+  },
+  {
+   "name": "미륵산",
+   "category": "장소",
+   "disambig": "귀래면의 관광지",
+   "url": "https://thealibrary.org/p/0ea93e72-0530-440b-ad1c-b36b5348ba48"
+  },
+  {
+   "name": "미리내마술극단 은하수홀",
+   "category": "장소",
+   "disambig": "팔달로3가의 미술·공연",
+   "url": "https://thealibrary.org/p/204fee4c-e932-4292-b383-6e6336a5805b"
+  },
+  {
+   "name": "바다내음펜션",
+   "category": "장소",
+   "disambig": "소원면의 숙박·호텔",
+   "url": "https://thealibrary.org/p/2fab16f5-ffcd-43cf-9f40-9a3d8485478d"
+  },
+  {
+   "name": "바른스포츠월드",
+   "category": "장소",
+   "disambig": "석곡동의 관광지",
+   "url": "https://thealibrary.org/p/3b8ec8f7-e983-47b2-adca-e483e984887c"
+  },
+  {
+   "name": "방아머리선착장",
+   "category": "장소",
+   "disambig": "대부북동의 관광지",
+   "url": "https://thealibrary.org/p/b7bf23f3-08e4-48da-832c-bceca005a96d"
+  },
+  {
+   "name": "방아머리해수욕장",
+   "category": "장소",
+   "disambig": "대부북동의 관광지",
+   "url": "https://thealibrary.org/p/d4e8f88a-ae17-48a9-a222-dd2c4eef370e"
+  },
+  {
+   "name": "배내골",
+   "category": "장소",
+   "disambig": "원동면의 관광지",
+   "url": "https://thealibrary.org/p/751739b8-473c-42ef-83ba-fb6694e5a914"
+  },
+  {
+   "name": "배혜정도가",
+   "category": "장소",
+   "disambig": "정남면의 관광지",
+   "url": "https://thealibrary.org/p/dcfa6124-e851-449d-bc86-d296a7ad29da"
+  },
+  {
+   "name": "백련사",
+   "category": "장소",
+   "disambig": "하점면의 관광지",
+   "url": "https://thealibrary.org/p/6e4b7835-f6f7-45a1-87a4-dfcf45e9aebd"
+  },
+  {
+   "name": "백미리어촌체험휴양마을",
+   "category": "장소",
+   "disambig": "서신면의 관광지",
+   "url": "https://thealibrary.org/p/d1aaf858-b4db-4255-9ae0-9637a1088b7e"
+  },
+  {
+   "name": "백미항",
+   "category": "장소",
+   "disambig": "서신면의 관광지",
+   "url": "https://thealibrary.org/p/5ed57256-e3f6-4d1d-859a-ad5b6eb9356d"
+  },
+  {
+   "name": "백암산",
+   "category": "장소",
+   "disambig": "북하면의 관광지",
+   "url": "https://thealibrary.org/p/87f1fb55-e471-4fd7-81f7-b2fa3bc13f80"
+  },
+  {
+   "name": "백운사",
+   "category": "장소",
+   "disambig": "옥룡면의 관광지",
+   "url": "https://thealibrary.org/p/0c3453bc-a8b6-4dd7-8109-6e04e4a0fdf1"
+  },
+  {
+   "name": "백운산",
+   "category": "장소",
+   "disambig": "옥룡면의 관광지",
+   "url": "https://thealibrary.org/p/3bfc8c49-a164-49fc-a97a-4e51be5ed8ed"
+  },
+  {
+   "name": "백운산",
+   "category": "장소",
+   "disambig": "신동읍의 관광지",
+   "url": "https://thealibrary.org/p/81a87dc5-d45e-45cb-90b4-f9134249f143"
+  },
+  {
+   "name": "법륜사",
+   "category": "장소",
+   "disambig": "원삼면의 관광지",
+   "url": "https://thealibrary.org/p/bd7f7a2a-97f5-4a0d-83af-fb8dcf93d8b5"
+  },
+  {
+   "name": "벗이미술관",
+   "category": "장소",
+   "disambig": "양지읍의 미술·공연",
+   "url": "https://thealibrary.org/p/eafcb56b-82f9-4f6e-ba33-b750ce3e7f2b"
+  },
+  {
+   "name": "베니키아 전주한성 호텔",
+   "category": "장소",
+   "disambig": "고사동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/919f8f95-67b8-4585-9a69-ff13ef4b5282"
+  },
+  {
+   "name": "벡스커피 벡스코 본점",
+   "category": "장소",
+   "disambig": "우동의 카페",
+   "url": "https://thealibrary.org/p/0ec395c5-56d4-4cc0-b692-ff251947963b"
+  },
+  {
+   "name": "보난자커피 스타필드빌리지 운정",
+   "category": "장소",
+   "disambig": "와동동의 카페",
+   "url": "https://thealibrary.org/p/fb0c6fcb-1401-4c4a-a5e1-9d12e3d30106"
+  },
+  {
+   "name": "보림사",
+   "category": "장소",
+   "disambig": "유치면의 관광지",
+   "url": "https://thealibrary.org/p/64b578ef-7a98-416f-9bc7-db55c400f7c0"
+  },
+  {
+   "name": "보통저수지",
+   "category": "장소",
+   "disambig": "정남면의 관광지",
+   "url": "https://thealibrary.org/p/b87f1d78-1e26-4c2b-ad60-8811244ce1bd"
+  },
+  {
+   "name": "복천사",
+   "category": "장소",
+   "disambig": "신선동3가의 관광지",
+   "url": "https://thealibrary.org/p/408588e0-64b5-4c7b-b949-f3abc5a39a45"
+  },
+  {
+   "name": "복천암",
+   "category": "장소",
+   "disambig": "수동의 관광지",
+   "url": "https://thealibrary.org/p/e7871f2c-6f85-4054-8dd2-7992804f675f"
+  },
+  {
+   "name": "봉강서원",
+   "category": "장소",
+   "disambig": "신봉동의 관광지",
+   "url": "https://thealibrary.org/p/a67ab588-eccf-480d-9d11-de8003bd8218"
+  },
+  {
+   "name": "봉담호수공원",
+   "category": "장소",
+   "disambig": "봉담읍의 관광지",
+   "url": "https://thealibrary.org/p/b9d1d26d-4a40-45a6-911d-e1a9dd950f9a"
+  },
+  {
+   "name": "봉림사",
+   "category": "장소",
+   "disambig": "남양읍의 관광지",
+   "url": "https://thealibrary.org/p/d16ecda7-da08-4e29-9794-500274ebc05a"
+  },
+  {
+   "name": "봉화산",
+   "category": "장소",
+   "disambig": "아영면의 관광지",
+   "url": "https://thealibrary.org/p/bfc4b920-e4e4-4799-8211-4cc2968a5ccc"
+  },
+  {
+   "name": "봉황대",
+   "category": "장소",
+   "disambig": "궁류면의 관광지",
+   "url": "https://thealibrary.org/p/51223726-d5b7-4d85-af1c-1c0c93e53273"
+  },
+  {
+   "name": "봉황대",
+   "category": "장소",
+   "disambig": "삼천동의 관광지",
+   "url": "https://thealibrary.org/p/f9999c1b-a205-4d20-b505-d4863f3cf2bc"
+  },
+  {
+   "name": "부천 원미종합시장",
+   "category": "장소",
+   "disambig": "원미동의 유통·상거래",
+   "url": "https://thealibrary.org/p/6fa71754-67c4-4bd6-bb6a-cb827f10fb57"
+  },
+  {
+   "name": "북성포구",
+   "category": "장소",
+   "disambig": "북성동1가의 관광지",
+   "url": "https://thealibrary.org/p/a2b238b3-9c8c-48a3-990a-ca7111039fc9"
+  },
+  {
+   "name": "분지섬저수지",
+   "category": "장소",
+   "disambig": "남양읍의 관광지",
+   "url": "https://thealibrary.org/p/f6ff7b9f-6a64-45e2-8bde-6762f42f15ae"
+  },
+  {
+   "name": "불암사",
+   "category": "장소",
+   "disambig": "다압면의 관광지",
+   "url": "https://thealibrary.org/p/69be1bab-d718-4250-b415-3da29420ad6b"
+  },
+  {
+   "name": "브리커피 신용산",
+   "category": "장소",
+   "disambig": "용산동5가의 카페",
+   "url": "https://thealibrary.org/p/4c1cfd88-9e1e-4fd8-9cd9-ef9665fabb8b"
+  },
+  {
+   "name": "브이모텔",
+   "category": "장소",
+   "disambig": "광도면의 숙박·호텔",
+   "url": "https://thealibrary.org/p/3b9cb12b-1ee0-4f29-b003-644b7907dbdc"
+  },
+  {
+   "name": "블루보트게스트하우스 전주점",
+   "category": "장소",
+   "disambig": "경원동1가의 숙박·호텔",
+   "url": "https://thealibrary.org/p/6fb98d25-86d6-4689-b595-5f5bfaae3eda"
+  },
+  {
+   "name": "블루오션펜션",
+   "category": "장소",
+   "disambig": "중산동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/57cfebca-868c-4b92-ba98-1c8df719bf04"
+  },
+  {
+   "name": "비암사 도깨비도로",
+   "category": "장소",
+   "disambig": "전의면의 관광지",
+   "url": "https://thealibrary.org/p/98cda8f5-fc42-421f-bd06-ea033efa8ad7"
+  },
+  {
+   "name": "사강시장",
+   "category": "장소",
+   "disambig": "송산면의 유통·상거래",
+   "url": "https://thealibrary.org/p/f8327a7e-11e1-4d76-97ba-70078ec1ea13"
+  },
+  {
+   "name": "상대종합시장",
+   "category": "장소",
+   "disambig": "상도동의 유통·상거래",
+   "url": "https://thealibrary.org/p/1ce74d84-9b9f-4f01-b149-1b82300ccb95"
+  },
+  {
+   "name": "상원사",
+   "category": "장소",
+   "disambig": "서면의 관광지",
+   "url": "https://thealibrary.org/p/b1b7c735-2ad8-490d-bae5-d0849c87f96a"
+  },
+  {
+   "name": "석왕사",
+   "category": "장소",
+   "disambig": "원미동의 관광지",
+   "url": "https://thealibrary.org/p/51835d67-e270-4c94-929b-20dff836f0e6"
+  },
+  {
+   "name": "석천항",
+   "category": "장소",
+   "disambig": "우정읍의 관광지",
+   "url": "https://thealibrary.org/p/bf522163-3b0a-4801-b431-2bc80a6edbb1"
+  },
+  {
+   "name": "선감어촌체험마을",
+   "category": "장소",
+   "disambig": "선감동의 관광지",
+   "url": "https://thealibrary.org/p/8dd97a61-2eb8-42bb-a679-27449419a36f"
+  },
+  {
+   "name": "선납숲공원",
+   "category": "장소",
+   "disambig": "영천동의 관광지",
+   "url": "https://thealibrary.org/p/13aac79c-bc7d-40ed-a866-bc0b52b5ea3f"
+  },
+  {
+   "name": "선녀바위",
+   "category": "장소",
+   "disambig": "을왕동의 관광지",
+   "url": "https://thealibrary.org/p/f7eae1b6-0fc9-41c0-b1e8-99e527556437"
+  },
+  {
+   "name": "선창포구",
+   "category": "장소",
+   "disambig": "우정읍의 관광지",
+   "url": "https://thealibrary.org/p/fe5a2040-bd6f-4489-af33-8508a49b0e6e"
+  },
+  {
+   "name": "섬뜰아래 호스텔",
+   "category": "장소",
+   "disambig": "무의동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/5bb394b5-8adc-4afb-a401-7026b71157c8"
+  },
+  {
+   "name": "성불사",
+   "category": "장소",
+   "disambig": "안서동의 관광지",
+   "url": "https://thealibrary.org/p/fea67273-770b-4767-b8b0-46fd02a77b3d"
+  },
+  {
+   "name": "성성호수공원",
+   "category": "장소",
+   "disambig": "성성동의 관광지",
+   "url": "https://thealibrary.org/p/2df3941c-2ad0-414d-9db1-0b46bd76c293"
+  },
+  {
+   "name": "성흥사",
+   "category": "장소",
+   "disambig": "대장동의 관광지",
+   "url": "https://thealibrary.org/p/fd792adb-4689-4ced-b3c3-99bae6703614"
+  },
+  {
+   "name": "소다미술관",
+   "category": "장소",
+   "disambig": "안녕동의 미술·공연",
+   "url": "https://thealibrary.org/p/b1c8b257-d957-410b-b8e4-94f7c5adc054"
+  },
+  {
+   "name": "소백산국립공원",
+   "category": "장소",
+   "disambig": "봉현면의 관광지",
+   "url": "https://thealibrary.org/p/dedbcc2d-f0d5-48fa-9caf-33c453ec3c2d"
+  },
+  {
+   "name": "속천항",
+   "category": "장소",
+   "disambig": "제황산동의 관광지",
+   "url": "https://thealibrary.org/p/5d2129a5-9c60-42c4-bc60-f7e0709c08ea"
+  },
+  {
+   "name": "솔밭공원",
+   "category": "장소",
+   "disambig": "송정동의 관광지",
+   "url": "https://thealibrary.org/p/5c22ecad-293e-4b21-ae41-fdca15dae8de"
+  },
+  {
+   "name": "솔향기 펜션",
+   "category": "장소",
+   "disambig": "북방면의 숙박·호텔",
+   "url": "https://thealibrary.org/p/f6cb5b40-8c33-47b8-99d2-f8c7931b9a08"
+  },
+  {
+   "name": "송광사",
+   "category": "장소",
+   "disambig": "송광면의 관광지",
+   "url": "https://thealibrary.org/p/86e286b2-5d0b-42f7-ab1a-e890b5561112"
+  },
+  {
+   "name": "송라저수지",
+   "category": "장소",
+   "disambig": "매송면의 관광지",
+   "url": "https://thealibrary.org/p/7367ca77-7f4d-4b8e-9450-0c67e4c9d2a5"
+  },
+  {
+   "name": "송호서원",
+   "category": "장소",
+   "disambig": "대병면의 관광지",
+   "url": "https://thealibrary.org/p/a4c9a39e-7e58-4672-9eee-381c5a9f248e"
+  },
+  {
+   "name": "수도암",
+   "category": "장소",
+   "disambig": "증산면의 관광지",
+   "url": "https://thealibrary.org/p/d41434b1-947f-4fcc-bb70-85a7c65803f4"
+  },
+  {
+   "name": "수암골전망대",
+   "category": "장소",
+   "disambig": "수동의 관광지",
+   "url": "https://thealibrary.org/p/5bc70cdf-ad68-4a22-913a-4b102a3bbbd4"
+  },
+  {
+   "name": "수촌교회",
+   "category": "장소",
+   "disambig": "장안면의 관광지",
+   "url": "https://thealibrary.org/p/58c30fb7-093a-4a82-a2d5-90236ab56dee"
+  },
+  {
+   "name": "술샘",
+   "category": "장소",
+   "disambig": "양지읍의 관광지",
+   "url": "https://thealibrary.org/p/ccbf7d35-0647-41b6-beff-1a5bd085c24f"
+  },
+  {
+   "name": "스시락",
+   "category": "장소",
+   "disambig": "와동동의 음식점",
+   "url": "https://thealibrary.org/p/0ebb8fbd-2e92-446f-98a1-629849b012e6"
+  },
+  {
+   "name": "스위스파크",
+   "category": "장소",
+   "disambig": "을왕동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/62462db3-f9f2-409c-8802-7280b62e3716"
+  },
+  {
+   "name": "신광사",
+   "category": "장소",
+   "disambig": "천천면의 관광지",
+   "url": "https://thealibrary.org/p/3512aaef-8c9f-424d-8f5f-41d2a8b9fcec"
+  },
+  {
+   "name": "신라스테이 동탄",
+   "category": "장소",
+   "disambig": "반송동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/52e7f725-3c39-4c8e-ba94-9551517b59a4"
+  },
+  {
+   "name": "신흥사",
+   "category": "장소",
+   "disambig": "서신면의 관광지",
+   "url": "https://thealibrary.org/p/7f50561e-8c2d-4c54-ba82-af2b81531453"
+  },
+  {
+   "name": "심원사",
+   "category": "장소",
+   "disambig": "수륜면의 관광지",
+   "url": "https://thealibrary.org/p/fa6aae89-0309-4b97-af53-1e379b35a636"
+  },
+  {
+   "name": "쌍계사",
+   "category": "장소",
+   "disambig": "화개면의 관광지",
+   "url": "https://thealibrary.org/p/8489fece-245b-446c-bde6-04870822aee8"
+  },
+  {
+   "name": "쌍계사",
+   "category": "장소",
+   "disambig": "대부북동의 관광지",
+   "url": "https://thealibrary.org/p/fed28340-2ec5-4066-b51d-af24079c3f95"
+  },
+  {
+   "name": "안산호수공원 무궁화동산",
+   "category": "장소",
+   "disambig": "사동의 관광지",
+   "url": "https://thealibrary.org/p/32cc15fd-4470-4bcd-8777-b86c06202074"
+  },
+  {
+   "name": "애니언파크",
+   "category": "장소",
+   "disambig": "호계동의 관광지",
+   "url": "https://thealibrary.org/p/19e5c202-2325-46b3-874e-f95cb40f4961"
+  },
+  {
+   "name": "양지근린공원",
+   "category": "장소",
+   "disambig": "양지읍의 관광지",
+   "url": "https://thealibrary.org/p/f1750d70-77bb-4715-83ac-bf419b02f30e"
+  },
+  {
+   "name": "양지유황천",
+   "category": "장소",
+   "disambig": "양지읍의 관광지",
+   "url": "https://thealibrary.org/p/d04f8f72-c177-4512-89ab-cb67b4155bb7"
+  },
+  {
+   "name": "양지향교",
+   "category": "장소",
+   "disambig": "양지읍의 관광지",
+   "url": "https://thealibrary.org/p/04bc4714-6790-46fc-805c-c5dda29eb815"
+  },
+  {
+   "name": "양학시장",
+   "category": "장소",
+   "disambig": "학잠동의 유통·상거래",
+   "url": "https://thealibrary.org/p/a89ed5a5-7d29-4722-9af3-3f0f33cdb222"
+  },
+  {
+   "name": "어천저수지",
+   "category": "장소",
+   "disambig": "매송면의 관광지",
+   "url": "https://thealibrary.org/p/8c523a68-0f83-4040-9ca6-b0f59852599b"
+  },
+  {
+   "name": "엔포트호텔",
+   "category": "장소",
+   "disambig": "율량동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/7ca4cd5f-aad5-43d1-b6c5-8b373d56dddf"
+  },
+  {
+   "name": "역전시장",
+   "category": "장소",
+   "disambig": "정동의 유통·상거래",
+   "url": "https://thealibrary.org/p/a570ba3d-d9fc-4ff9-9665-3afff83e943f"
+  },
+  {
+   "name": "연도",
+   "category": "장소",
+   "disambig": "옥도면의 관광지",
+   "url": "https://thealibrary.org/p/84ad4618-6ce6-427f-9598-16a73bd82d21"
+  },
+  {
+   "name": "연무대",
+   "category": "장소",
+   "disambig": "매향동의 관광지",
+   "url": "https://thealibrary.org/p/9bfdb57a-9b79-4788-8233-dce35eb551a3"
+  },
+  {
+   "name": "영남루",
+   "category": "장소",
+   "disambig": "삼룡동의 관광지",
+   "url": "https://thealibrary.org/p/23ff00ec-efcd-4e48-9f25-ab3ae62518e4"
+  },
+  {
+   "name": "예단포선착장",
+   "category": "장소",
+   "disambig": "운북동의 관광지",
+   "url": "https://thealibrary.org/p/6a005bfb-ea6b-42a4-bc54-65b5c0e58276"
+  },
+  {
+   "name": "오목대와 이목대",
+   "category": "장소",
+   "disambig": "풍남동3가의 관광지",
+   "url": "https://thealibrary.org/p/150edd5d-35cc-4c06-860c-366c8e0713cf"
+  },
+  {
+   "name": "오봉산",
+   "category": "장소",
+   "disambig": "득량면의 관광지",
+   "url": "https://thealibrary.org/p/d2161907-4549-47fe-8a5d-8a2e8d844e01"
+  },
+  {
+   "name": "오정대공원",
+   "category": "장소",
+   "disambig": "오정동의 관광지",
+   "url": "https://thealibrary.org/p/e50f0076-fe6a-4259-a230-56d23cba61a9"
+  },
+  {
+   "name": "옥계서원",
+   "category": "장소",
+   "disambig": "연향동의 관광지",
+   "url": "https://thealibrary.org/p/6760762e-906e-44b6-9d41-63a5ec90f801"
+  },
+  {
+   "name": "옥산서원",
+   "category": "장소",
+   "disambig": "옥구읍의 관광지",
+   "url": "https://thealibrary.org/p/f5238a88-3c26-4255-97cb-1ec870c479cb"
+  },
+  {
+   "name": "옥산서원",
+   "category": "장소",
+   "disambig": "안강읍의 관광지",
+   "url": "https://thealibrary.org/p/1a5a886f-5706-4300-96e5-4ae58b7e085d"
+  },
+  {
+   "name": "옥산성지",
+   "category": "장소",
+   "disambig": "상동동의 관광지",
+   "url": "https://thealibrary.org/p/ebc9226e-d610-47e6-bd35-ca7806445e9c"
+  },
+  {
+   "name": "옥천사",
+   "category": "장소",
+   "disambig": "동향면의 관광지",
+   "url": "https://thealibrary.org/p/29f17f64-1b6e-4d28-a230-6adc7a4f9701"
+  },
+  {
+   "name": "와룡암",
+   "category": "장소",
+   "disambig": "주천면의 관광지",
+   "url": "https://thealibrary.org/p/b80e9ce5-880f-46dd-b1c5-ac6367d5ee3a"
+  },
+  {
+   "name": "와우정사",
+   "category": "장소",
+   "disambig": "해곡동의 관광지",
+   "url": "https://thealibrary.org/p/41140a45-d7d7-422c-abb4-7bc30b3c29b5"
+  },
+  {
+   "name": "왕산마리나",
+   "category": "장소",
+   "disambig": "을왕동의 관광지",
+   "url": "https://thealibrary.org/p/4004a194-db12-4dc6-904b-ee7d9f7f7ff6"
+  },
+  {
+   "name": "외돌개",
+   "category": "장소",
+   "disambig": "서홍동의 관광지",
+   "url": "https://thealibrary.org/p/a9078068-fe79-45cf-9ff9-92d79f3c1c85"
+  },
+  {
+   "name": "용궁사",
+   "category": "장소",
+   "disambig": "운남동의 관광지",
+   "url": "https://thealibrary.org/p/f65f7c82-ecc7-4b5b-887d-53a3fc56c52b"
+  },
+  {
+   "name": "용봉사",
+   "category": "장소",
+   "disambig": "홍북읍의 관광지",
+   "url": "https://thealibrary.org/p/86a081af-4ce3-426e-9f15-05b8cefefcf8"
+  },
+  {
+   "name": "용산서원",
+   "category": "장소",
+   "disambig": "가곡동의 관광지",
+   "url": "https://thealibrary.org/p/adbc78e9-be03-4128-b7d3-51dc5f0f140a"
+  },
+  {
+   "name": "용산서원",
+   "category": "장소",
+   "disambig": "내남면의 관광지",
+   "url": "https://thealibrary.org/p/39704cea-15eb-4a35-8853-8223360802d3"
+  },
+  {
+   "name": "용암사",
+   "category": "장소",
+   "disambig": "강경읍의 관광지",
+   "url": "https://thealibrary.org/p/382025fb-ea56-4792-8c40-53089fb3f68d"
+  },
+  {
+   "name": "용암정",
+   "category": "장소",
+   "disambig": "위천면의 관광지",
+   "url": "https://thealibrary.org/p/ebb97a3b-78e4-4ec7-8d5b-14ab542e7740"
+  },
+  {
+   "name": "용인시기후변화체험교육센터",
+   "category": "장소",
+   "disambig": "남동의 미술·공연",
+   "url": "https://thealibrary.org/p/5a516780-3d29-45a5-86de-fdfe0c0699ca"
+  },
+  {
+   "name": "용인향교",
+   "category": "장소",
+   "disambig": "언남동의 관광지",
+   "url": "https://thealibrary.org/p/b7813021-2c47-407d-a4ca-9bd4d37d3de0"
+  },
+  {
+   "name": "용주사",
+   "category": "장소",
+   "disambig": "송산동의 관광지",
+   "url": "https://thealibrary.org/p/c3d0876a-442f-4193-a97b-cebab2d29e05"
+  },
+  {
+   "name": "용지호수공원",
+   "category": "장소",
+   "disambig": "사림동의 관광지",
+   "url": "https://thealibrary.org/p/17d7e360-1763-4365-9b9a-d23793350824"
+  },
+  {
+   "name": "용천사",
+   "category": "장소",
+   "disambig": "각북면의 관광지",
+   "url": "https://thealibrary.org/p/cc0c2356-5597-4fce-aae4-1cc4bb5bb779"
+  },
+  {
+   "name": "용추폭포",
+   "category": "장소",
+   "disambig": "신림면의 관광지",
+   "url": "https://thealibrary.org/p/76e33de3-ff34-4c3c-a996-dab440ecda48"
+  },
+  {
+   "name": "우도",
+   "category": "장소",
+   "disambig": "지곡면의 관광지",
+   "url": "https://thealibrary.org/p/8016d9cd-9744-40ff-9d3e-4800fe3d8daa"
+  },
+  {
+   "name": "우음도",
+   "category": "장소",
+   "disambig": "송산면의 관광지",
+   "url": "https://thealibrary.org/p/1a286dda-0ba0-4a14-a44b-1f2dfc239026"
+  },
+  {
+   "name": "운암산",
+   "category": "장소",
+   "disambig": "동상면의 관광지",
+   "url": "https://thealibrary.org/p/6b47e457-62a4-44b2-8ea7-d18c161e753c"
+  },
+  {
+   "name": "운암서원",
+   "category": "장소",
+   "disambig": "팔용동의 관광지",
+   "url": "https://thealibrary.org/p/0c6db3c0-be87-4f87-9815-09d89ad29d4d"
+  },
+  {
+   "name": "울산 큰애기집",
+   "category": "장소",
+   "disambig": "옥교동의 관광지",
+   "url": "https://thealibrary.org/p/e52a3e09-0057-4b10-9971-fe2b533807bd"
+  },
+  {
+   "name": "워싱턴모텔",
+   "category": "장소",
+   "disambig": "상동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/e39d4107-ffae-475b-961a-01c607026b00"
+  },
+  {
+   "name": "원각사",
+   "category": "장소",
+   "disambig": "남천동의 관광지",
+   "url": "https://thealibrary.org/p/f7756731-27de-4794-b7d0-852f05eb378f"
+  },
+  {
+   "name": "원당종마목장",
+   "category": "장소",
+   "disambig": "원당동의 관광지",
+   "url": "https://thealibrary.org/p/b0ad8324-af2f-4ab8-bcd1-a18ab86ade84"
+  },
+  {
+   "name": "월문나인부띠크무인텔",
+   "category": "장소",
+   "disambig": "팔탄면의 숙박·호텔",
+   "url": "https://thealibrary.org/p/b847f341-4fe8-4d57-b6bf-433d1bf7f558"
+  },
+  {
+   "name": "월미도 해월관광호텔",
+   "category": "장소",
+   "disambig": "북성동1가의 숙박·호텔",
+   "url": "https://thealibrary.org/p/5df2d27b-68c4-458a-8487-b2ddebd214f9"
+  },
+  {
+   "name": "월산대군사당",
+   "category": "장소",
+   "disambig": "신원동의 관광지",
+   "url": "https://thealibrary.org/p/5886f12e-9b77-4124-bd9d-4437187053a2"
+  },
+  {
+   "name": "유리트리트",
+   "category": "장소",
+   "disambig": "서면의 숙박·호텔",
+   "url": "https://thealibrary.org/p/8a4bbe34-16d5-4ef4-bba8-72eba8b91464"
+  },
+  {
+   "name": "음성축산물유통단지",
+   "category": "장소",
+   "disambig": "대소읍의 유통·상거래",
+   "url": "https://thealibrary.org/p/92dcb040-dd28-4a89-bb29-e4be2043b215"
+  },
+  {
+   "name": "이주소곱창",
+   "category": "장소",
+   "disambig": "상봉동의 음식점",
+   "url": "https://thealibrary.org/p/45d9ae1b-3f6a-4d49-9dfd-b1162e55fcfd"
+  },
+  {
+   "name": "이화고택",
+   "category": "장소",
+   "disambig": "풍남동3가의 숙박·호텔",
+   "url": "https://thealibrary.org/p/9016d8bc-3888-49fd-b300-e625d6ff6f1f"
+  },
+  {
+   "name": "인천 송현시장",
+   "category": "장소",
+   "disambig": "송현동의 유통·상거래",
+   "url": "https://thealibrary.org/p/971bdcce-8c1f-4298-93cb-a60464e72638"
+  },
+  {
+   "name": "인천기독교사회복지관",
+   "category": "장소",
+   "disambig": "창영동의 관광지",
+   "url": "https://thealibrary.org/p/9ac64c99-b4ff-4160-9c61-e1970849992f"
+  },
+  {
+   "name": "인천어린이천문대",
+   "category": "장소",
+   "disambig": "왕길동의 관광지",
+   "url": "https://thealibrary.org/p/56818de8-b5ac-488a-8a3b-6e887179f8d6"
+  },
+  {
+   "name": "일송꽃게장",
+   "category": "장소",
+   "disambig": "하산동의 음식점",
+   "url": "https://thealibrary.org/p/167b4f09-f99e-4066-a78b-4ed39dc41a8a"
+  },
+  {
+   "name": "입파도 홍암",
+   "category": "장소",
+   "disambig": "우정읍의 관광지",
+   "url": "https://thealibrary.org/p/ad0faa1d-685d-4d78-a90b-79ba5984c482"
+  },
+  {
+   "name": "장산",
+   "category": "장소",
+   "disambig": "상동읍의 관광지",
+   "url": "https://thealibrary.org/p/e991ca06-6a54-4548-a656-41a8fee27f84"
+  },
+  {
+   "name": "장안남산체육공원",
+   "category": "장소",
+   "disambig": "장안면의 관광지",
+   "url": "https://thealibrary.org/p/4311c8fa-b538-4604-9ea2-d076df981820"
+  },
+  {
+   "name": "장지저수지",
+   "category": "장소",
+   "disambig": "장지동의 관광지",
+   "url": "https://thealibrary.org/p/91c9a68f-801b-4baf-954f-cdab9b163bcc"
+  },
+  {
+   "name": "잼토리 JAMTORY",
+   "category": "장소",
+   "disambig": "대소읍의 관광지",
+   "url": "https://thealibrary.org/p/311874b9-0caf-47d7-8333-2dabf0c5e10a"
+  },
+  {
+   "name": "전북대학교 박물관",
+   "category": "장소",
+   "disambig": "금암동의 미술·공연",
+   "url": "https://thealibrary.org/p/d6fee774-1928-46e3-aa92-ad73ac10d1b4"
+  },
+  {
+   "name": "전북특별자치도립국악원",
+   "category": "장소",
+   "disambig": "덕진동2가의 미술·공연",
+   "url": "https://thealibrary.org/p/8741e399-1d66-4486-af48-e3d767b22a85"
+  },
+  {
+   "name": "전주 남부시장",
+   "category": "장소",
+   "disambig": "전동의 유통·상거래",
+   "url": "https://thealibrary.org/p/43966a9b-e0d3-48eb-a993-70609d48ba37"
+  },
+  {
+   "name": "전주 창작극회 창작소극장",
+   "category": "장소",
+   "disambig": "경원동1가의 미술·공연",
+   "url": "https://thealibrary.org/p/8e0f7068-24a7-4a96-a07d-c325075ee8da"
+  },
+  {
+   "name": "전주 한옥마을 덕수궁",
+   "category": "장소",
+   "disambig": "풍남동3가의 숙박·호텔",
+   "url": "https://thealibrary.org/p/2baea11b-73bd-46ff-aa4c-4d7c3e6a0161"
+  },
+  {
+   "name": "전주게스트하우스 고사동",
+   "category": "장소",
+   "disambig": "고사동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/b2c4e2c3-f633-4ad8-b5b8-3fc79105f170"
+  },
+  {
+   "name": "전주공예품전시관",
+   "category": "장소",
+   "disambig": "풍남동3가의 미술·공연",
+   "url": "https://thealibrary.org/p/2c2152db-e3ba-4776-9657-99a6b5ef6afc"
+  },
+  {
+   "name": "전주대학교 박물관",
+   "category": "장소",
+   "disambig": "효자동3가의 미술·공연",
+   "url": "https://thealibrary.org/p/205c78fb-fc81-48d8-8035-31f5429dd500"
+  },
+  {
+   "name": "정수사",
+   "category": "장소",
+   "disambig": "대구면의 관광지",
+   "url": "https://thealibrary.org/p/48dd9392-75ce-4823-a010-7e67565ac6dc"
+  },
+  {
+   "name": "정암사",
+   "category": "장소",
+   "disambig": "광천읍의 관광지",
+   "url": "https://thealibrary.org/p/06493147-56c7-40aa-afef-0adf56553807"
+  },
+  {
+   "name": "정토사",
+   "category": "장소",
+   "disambig": "옥동의 관광지",
+   "url": "https://thealibrary.org/p/0b9e02ca-043e-4f34-8501-85f9bb9c5e1d"
+  },
+  {
+   "name": "정혜사",
+   "category": "장소",
+   "disambig": "효자동1가의 관광지",
+   "url": "https://thealibrary.org/p/0da8d2ff-8228-46e9-a9ba-412bf6e476e7"
+  },
+  {
+   "name": "제물포고등학교 강당",
+   "category": "장소",
+   "disambig": "전동의 관광지",
+   "url": "https://thealibrary.org/p/eb1f3439-6ae6-4355-8744-120aa2fdde49"
+  },
+  {
+   "name": "제부도",
+   "category": "장소",
+   "disambig": "서신면의 관광지",
+   "url": "https://thealibrary.org/p/1fcef703-b0a1-4c95-90b9-e59d52f2bc93"
+  },
+  {
+   "name": "제부도선착장",
+   "category": "장소",
+   "disambig": "서신면의 관광지",
+   "url": "https://thealibrary.org/p/08652a7a-40b1-4df3-9a99-8a5d13a871c5"
+  },
+  {
+   "name": "제부마리나",
+   "category": "장소",
+   "disambig": "서신면의 관광지",
+   "url": "https://thealibrary.org/p/d2af0e7c-e63f-4693-bf32-aaf32749570f"
+  },
+  {
+   "name": "조암시장",
+   "category": "장소",
+   "disambig": "우정읍의 유통·상거래",
+   "url": "https://thealibrary.org/p/98610b7b-bf65-4d43-ad52-f02d7327cbd1"
+  },
+  {
+   "name": "종가 돼지국밥 연산점",
+   "category": "장소",
+   "disambig": "연산동의 음식점",
+   "url": "https://thealibrary.org/p/ca7d03cd-0377-4096-9331-716695cb6220"
+  },
+  {
+   "name": "죽도",
+   "category": "장소",
+   "disambig": "상전면의 관광지",
+   "url": "https://thealibrary.org/p/b8dc750c-047e-4b55-b54b-ca4f9ad51a56"
+  },
+  {
+   "name": "중흥사",
+   "category": "장소",
+   "disambig": "북한동의 관광지",
+   "url": "https://thealibrary.org/p/cd6a88f4-2c5f-4f15-9aa0-f43499f92ffc"
+  },
+  {
+   "name": "지리산국립공원",
+   "category": "장소",
+   "disambig": "마천면의 관광지",
+   "url": "https://thealibrary.org/p/54bcc250-3f78-42d6-8319-21454af07c66"
+  },
+  {
+   "name": "진주목장 낙농체험",
+   "category": "장소",
+   "disambig": "비봉면의 관광지",
+   "url": "https://thealibrary.org/p/ea469381-adfa-44ac-a359-633f1b3f067c"
+  },
+  {
+   "name": "창원 우도",
+   "category": "장소",
+   "disambig": "명동의 관광지",
+   "url": "https://thealibrary.org/p/24bb76a3-7b5f-42a9-88a3-b8831b2a34a2"
+  },
+  {
+   "name": "창원시 어린이교통공원",
+   "category": "장소",
+   "disambig": "대원동의 관광지",
+   "url": "https://thealibrary.org/p/a3d88f2d-9f70-42bd-be54-36741829b7c3"
+  },
+  {
+   "name": "창원향교",
+   "category": "장소",
+   "disambig": "소답동의 관광지",
+   "url": "https://thealibrary.org/p/4b8b5741-724c-418d-858b-1fd7907a64d7"
+  },
+  {
+   "name": "천안박물관",
+   "category": "장소",
+   "disambig": "삼룡동의 미술·공연",
+   "url": "https://thealibrary.org/p/7ef7abf8-a534-491e-89ca-73275598f39d"
+  },
+  {
+   "name": "천안시농수산물도매시장",
+   "category": "장소",
+   "disambig": "신당동의 유통·상거래",
+   "url": "https://thealibrary.org/p/fbee6140-0684-41e3-a646-eaefdb04e1c5"
+  },
+  {
+   "name": "천양정",
+   "category": "장소",
+   "disambig": "중화산동1가의 관광지",
+   "url": "https://thealibrary.org/p/3dfe23b9-b8e2-4d30-9e26-c11206cca3eb"
+  },
+  {
+   "name": "천태산",
+   "category": "장소",
+   "disambig": "원동면의 관광지",
+   "url": "https://thealibrary.org/p/481a7d18-b024-41ab-b62b-5d339ea300d0"
+  },
+  {
+   "name": "청계사",
+   "category": "장소",
+   "disambig": "청계동의 관광지",
+   "url": "https://thealibrary.org/p/c75fe518-9d3f-408b-a430-28049f34d895"
+  },
+  {
+   "name": "청량사",
+   "category": "장소",
+   "disambig": "명호면의 관광지",
+   "url": "https://thealibrary.org/p/a52b7949-9539-44d6-980b-a7ac93319039"
+  },
+  {
+   "name": "청련사",
+   "category": "장소",
+   "disambig": "강화읍의 관광지",
+   "url": "https://thealibrary.org/p/6d778e71-de74-4408-942d-3116a078ceb3"
+  },
+  {
+   "name": "청련사",
+   "category": "장소",
+   "disambig": "계성면의 관광지",
+   "url": "https://thealibrary.org/p/e519b378-df13-4036-b6d8-734fade516bd"
+  },
+  {
+   "name": "청원사",
+   "category": "장소",
+   "disambig": "원곡면의 관광지",
+   "url": "https://thealibrary.org/p/bec2bcae-b17d-4453-b2fc-56f1da1e09a0"
+  },
+  {
+   "name": "청주 성안길",
+   "category": "장소",
+   "disambig": "서문동의 유통·상거래",
+   "url": "https://thealibrary.org/p/c97058e8-d7c0-4a6c-ba86-943bf0835189"
+  },
+  {
+   "name": "청주 용두사지 철당간",
+   "category": "장소",
+   "disambig": "남문로2가의 관광지",
+   "url": "https://thealibrary.org/p/13f3a845-ff5a-49cf-a959-010e2a234295"
+  },
+  {
+   "name": "청주 충청도병마절도사영문",
+   "category": "장소",
+   "disambig": "남문로2가의 관광지",
+   "url": "https://thealibrary.org/p/e5655635-c9b5-4475-a3f8-fd1a3ac3e354"
+  },
+  {
+   "name": "청주 흥덕사지",
+   "category": "장소",
+   "disambig": "운천동의 관광지",
+   "url": "https://thealibrary.org/p/11404296-d65c-44b5-85ba-3777502c0e0b"
+  },
+  {
+   "name": "청주랜드",
+   "category": "장소",
+   "disambig": "명암동의 관광지",
+   "url": "https://thealibrary.org/p/ae083e48-16a4-4602-8bd4-40a8c2a6b664"
+  },
+  {
+   "name": "청주백제유물전시관",
+   "category": "장소",
+   "disambig": "신봉동의 미술·공연",
+   "url": "https://thealibrary.org/p/5d5803dd-dcfa-4881-878d-43fc0582b53e"
+  },
+  {
+   "name": "청주향교",
+   "category": "장소",
+   "disambig": "대성동의 관광지",
+   "url": "https://thealibrary.org/p/7603292c-10eb-47ef-ada1-3d3cb1e6447d"
+  },
+  {
+   "name": "청하서원",
+   "category": "장소",
+   "disambig": "중인동의 관광지",
+   "url": "https://thealibrary.org/p/76bac7da-4528-4834-b28f-ebf48030c1e4"
+  },
+  {
+   "name": "초록산산림욕장",
+   "category": "장소",
+   "disambig": "양감면의 관광지",
+   "url": "https://thealibrary.org/p/cf7a7680-697c-4f98-b3db-0231fb014128"
+  },
+  {
+   "name": "춤추는 바다분수",
+   "category": "장소",
+   "disambig": "상동의 관광지",
+   "url": "https://thealibrary.org/p/2a0e1c34-28ad-4547-a6e4-52fcbc93e02d"
+  },
+  {
+   "name": "충무사",
+   "category": "장소",
+   "disambig": "해룡면의 관광지",
+   "url": "https://thealibrary.org/p/a83ab491-4ee9-402b-925f-62823eea15cf"
+  },
+  {
+   "name": "충청북도자연과학교육원 과학체험관",
+   "category": "장소",
+   "disambig": "수동의 미술·공연",
+   "url": "https://thealibrary.org/p/4a21364a-3e4c-476a-be35-68a254efdceb"
+  },
+  {
+   "name": "칠보산",
+   "category": "장소",
+   "disambig": "칠성면의 관광지",
+   "url": "https://thealibrary.org/p/f1b164f3-de93-47df-aa79-91a751a41801"
+  },
+  {
+   "name": "코코펜션",
+   "category": "장소",
+   "disambig": "사북읍의 숙박·호텔",
+   "url": "https://thealibrary.org/p/f91f24d4-b235-41e9-8bee-70c1eb48a9f5"
+  },
+  {
+   "name": "큰무리어촌체험마을",
+   "category": "장소",
+   "disambig": "무의동의 관광지",
+   "url": "https://thealibrary.org/p/1e920e0a-8bc5-429d-a1fd-87864e4a01f0"
+  },
+  {
+   "name": "탄도어촌체험마을",
+   "category": "장소",
+   "disambig": "선감동의 관광지",
+   "url": "https://thealibrary.org/p/00360d57-af4f-432a-87a9-564fbe356381"
+  },
+  {
+   "name": "태화산",
+   "category": "장소",
+   "disambig": "영월읍의 관광지",
+   "url": "https://thealibrary.org/p/c68490d2-1241-4b51-8bc0-8e56826d8be4"
+  },
+  {
+   "name": "파로호",
+   "category": "장소",
+   "disambig": "양구읍의 관광지",
+   "url": "https://thealibrary.org/p/25bd9cd9-861d-4012-8664-6d9741ff78ca"
+  },
+  {
+   "name": "팔달문",
+   "category": "장소",
+   "disambig": "팔달로2가의 관광지",
+   "url": "https://thealibrary.org/p/8ff071e6-f57b-401c-8ebc-4c3de60e2328"
+  },
+  {
+   "name": "팔복예술공장",
+   "category": "장소",
+   "disambig": "팔복동4가의 미술·공연",
+   "url": "https://thealibrary.org/p/d45347c2-65d0-48c4-826c-f799b7e52029"
+  },
+  {
+   "name": "팔봉산",
+   "category": "장소",
+   "disambig": "팔봉면의 관광지",
+   "url": "https://thealibrary.org/p/25496187-9a39-478a-a948-e979418c2e54"
+  },
+  {
+   "name": "포충사",
+   "category": "장소",
+   "disambig": "원산동의 관광지",
+   "url": "https://thealibrary.org/p/8153e397-584e-42c1-ad4d-59faa65dbc86"
+  },
+  {
+   "name": "포항 남부종합시장",
+   "category": "장소",
+   "disambig": "상도동의 유통·상거래",
+   "url": "https://thealibrary.org/p/8602aafb-11ed-4e67-a579-75ba5463a653"
+  },
+  {
+   "name": "표충사",
+   "category": "장소",
+   "disambig": "단장면의 관광지",
+   "url": "https://thealibrary.org/p/3ebef7ad-34ac-425c-ab02-412de62a7d8f"
+  },
+  {
+   "name": "풍도",
+   "category": "장소",
+   "disambig": "풍도동의 관광지",
+   "url": "https://thealibrary.org/p/3b26946c-bebc-4868-9107-09d58439e0c3"
+  },
+  {
+   "name": "프로방스율암",
+   "category": "장소",
+   "disambig": "팔탄면의 숙박·호텔",
+   "url": "https://thealibrary.org/p/bb9cef63-59b3-410d-ba50-06ad6d2db93c"
+  },
+  {
+   "name": "하길체육공원",
+   "category": "장소",
+   "disambig": "향남읍의 관광지",
+   "url": "https://thealibrary.org/p/cc4a2140-a878-4835-b52b-25d67a72ed97"
+  },
+  {
+   "name": "하트해변",
+   "category": "장소",
+   "disambig": "죽변면의 관광지",
+   "url": "https://thealibrary.org/p/a9ffb70a-3b18-4f5e-8a52-f177b4440c4e"
+  },
+  {
+   "name": "하피랜드",
+   "category": "장소",
+   "disambig": "팔탄면의 관광지",
+   "url": "https://thealibrary.org/p/78444597-b794-427e-8121-c8978f911d3f"
+  },
+  {
+   "name": "학리항",
+   "category": "장소",
+   "disambig": "일광읍의 관광지",
+   "url": "https://thealibrary.org/p/31103f81-4cd8-412d-9b66-48d45e8f9fa0"
+  },
+  {
+   "name": "학운공원",
+   "category": "장소",
+   "disambig": "비산동의 관광지",
+   "url": "https://thealibrary.org/p/edf5f3e5-8e3a-4695-a725-fd2a7245f5ea"
+  },
+  {
+   "name": "한산사",
+   "category": "장소",
+   "disambig": "남천동의 관광지",
+   "url": "https://thealibrary.org/p/6fa73c89-4854-4a15-b9d8-73ec98e34fe5"
+  },
+  {
+   "name": "한터농원",
+   "category": "장소",
+   "disambig": "양지읍의 관광지",
+   "url": "https://thealibrary.org/p/eeb04de2-60ac-43e1-bcdd-6ce03226c9cf"
+  },
+  {
+   "name": "할아버지동물농장",
+   "category": "장소",
+   "disambig": "우정읍의 관광지",
+   "url": "https://thealibrary.org/p/652fdd93-e029-4d9e-8ce9-ec8da12bbbe1"
+  },
+  {
+   "name": "해림펜션",
+   "category": "장소",
+   "disambig": "일운면의 숙박·호텔",
+   "url": "https://thealibrary.org/p/2df7820f-1549-4e16-9816-9b2ed58db43d"
+  },
+  {
+   "name": "해맞이공원",
+   "category": "장소",
+   "disambig": "효목동의 관광지",
+   "url": "https://thealibrary.org/p/b5a6f178-fae3-4e85-a770-b4afa6238cce"
+  },
+  {
+   "name": "해양생물테마파크",
+   "category": "장소",
+   "disambig": "명동의 관광지",
+   "url": "https://thealibrary.org/p/9ed2a6a3-ffb7-4a11-99dd-8e580d81f210"
+  },
+  {
+   "name": "현충탑",
+   "category": "장소",
+   "disambig": "구동의 관광지",
+   "url": "https://thealibrary.org/p/a662d6a9-1b82-4020-a77a-f5242d17eb10"
+  },
+  {
+   "name": "호룡곡산",
+   "category": "장소",
+   "disambig": "무의동의 관광지",
+   "url": "https://thealibrary.org/p/43306868-8189-42ac-be10-85ad19bc9c82"
+  },
+  {
+   "name": "홍승인고가",
+   "category": "장소",
+   "disambig": "정남면의 관광지",
+   "url": "https://thealibrary.org/p/951e03c7-612c-418f-8c21-b205bfbc7d15"
+  },
+  {
+   "name": "화산서원",
+   "category": "장소",
+   "disambig": "계남면의 관광지",
+   "url": "https://thealibrary.org/p/9c5b5ee4-1f2e-4035-8080-9fb06f45010b"
+  },
+  {
+   "name": "화성 궁평어촌체험휴양마을",
+   "category": "장소",
+   "disambig": "서신면의 관광지",
+   "url": "https://thealibrary.org/p/23ce27b7-68f1-4a0e-ae47-82d726100ef4"
+  },
+  {
+   "name": "화성 융건릉",
+   "category": "장소",
+   "disambig": "안녕동의 관광지",
+   "url": "https://thealibrary.org/p/999cfa1a-c2bf-40ef-8031-207f5ae9ccb3"
+  },
+  {
+   "name": "화성 은행나무마을",
+   "category": "장소",
+   "disambig": "양감면의 관광지",
+   "url": "https://thealibrary.org/p/b7d029ee-4b1d-470b-8239-c1d79d73df9d"
+  },
+  {
+   "name": "화성 정수영 고택",
+   "category": "장소",
+   "disambig": "서신면의 관광지",
+   "url": "https://thealibrary.org/p/d6971c72-60f5-4c4b-a003-9a9551235646"
+  },
+  {
+   "name": "화성가시리마을",
+   "category": "장소",
+   "disambig": "남양읍의 관광지",
+   "url": "https://thealibrary.org/p/e4a6a5cd-bdb1-489c-a33a-8888548451e7"
+  },
+  {
+   "name": "화성시 향토박물관",
+   "category": "장소",
+   "disambig": "향남읍의 미술·공연",
+   "url": "https://thealibrary.org/p/a3f1cf8b-6943-4d0d-8a0f-d3a12a0ea1f5"
+  },
+  {
+   "name": "화성시어린이문화센터",
+   "category": "장소",
+   "disambig": "봉담읍의 관광지",
+   "url": "https://thealibrary.org/p/601e6ce5-6455-4a38-8e06-a36559ff2ed0"
+  },
+  {
+   "name": "화성식염온천",
+   "category": "장소",
+   "disambig": "장안면의 관광지",
+   "url": "https://thealibrary.org/p/9df819a5-a886-4995-af12-754f45a7718e"
+  },
+  {
+   "name": "화수관광농원",
+   "category": "장소",
+   "disambig": "우정읍의 관광지",
+   "url": "https://thealibrary.org/p/02814ed2-1f08-4b28-89f2-c35536e7c67e"
+  },
+  {
+   "name": "환호공원",
+   "category": "장소",
+   "disambig": "환호동의 관광지",
+   "url": "https://thealibrary.org/p/49b86425-605a-4be5-9001-e2c217be28d5"
+  },
+  {
+   "name": "황포돛대 노래비",
+   "category": "장소",
+   "disambig": "남문동의 관광지",
+   "url": "https://thealibrary.org/p/c400cdaf-d74f-4d74-a559-c3e92536320a"
+  },
+  {
+   "name": "흰돌메공원",
+   "category": "장소",
+   "disambig": "남문동의 관광지",
+   "url": "https://thealibrary.org/p/0d3f0f80-fa84-4e79-9050-74f1b301b72e"
+  },
+  {
+   "name": "히흣 도예공방",
+   "category": "장소",
+   "disambig": "성황동의 유통·상거래",
+   "url": "https://thealibrary.org/p/669a0e72-11af-4e58-ab08-dcd71388d6dd"
+  },
+  {
+   "name": "힐사이드온천텔",
+   "category": "장소",
+   "disambig": "팔탄면의 관광지",
+   "url": "https://thealibrary.org/p/8f6aad6b-54ce-4407-83b8-8e2d48040804"
+  },
+  {
+   "name": "Aidan Micho",
+   "category": "인물",
+   "disambig": "미국의 배우 · 코미디언, 「Minimum Wage」 · Micho Brothers",
+   "url": "https://thealibrary.org/p/6f73ad6d-d287-420c-b01b-05996fcab3eb"
+  },
+  {
+   "name": "Alex Cazares",
+   "category": "인물",
+   "disambig": "미국의 성우(1992년생), 「Cyberpunk: Edgerunners」 레베카",
+   "url": "https://thealibrary.org/p/82a1d72f-e79b-4724-a1ff-d60a784c7be3"
+  },
+  {
+   "name": "American High",
+   "category": "단체",
+   "disambig": "고등학교 배경 코미디를 만드는 미국 뉴욕주 제작사",
+   "url": "https://thealibrary.org/p/35846bc5-be26-4cdb-8c58-21dcd984fda2"
+  },
+  {
+   "name": "Ashton Kutcher",
+   "category": "인물",
+   "disambig": "미국의 배우(1978년생), 「That '70s Show」 · 「The Beauty」",
+   "url": "https://thealibrary.org/p/5a503c27-aeff-4f46-860c-63ac8b4c4d18"
+  },
+  {
+   "name": "Dave H. Johnson",
+   "category": "인물",
+   "disambig": "애니메이션 작가 · 성우, 「Garfield」 쇼러너 · 오디 목소리",
+   "url": "https://thealibrary.org/p/9fd601f3-4677-4183-96a4-6f7393dc6bc0"
+  },
+  {
+   "name": "Elemeno Pea",
+   "category": "작품",
+   "disambig": "몰리 스미스 메츨러의 2011년 희곡, 「Sirens」 원작",
+   "url": "https://thealibrary.org/p/ebf80b3c-b0b4-497a-b706-162e16c07b27"
+  },
+  {
+   "name": "Ellen Robertson",
+   "category": "인물",
+   "disambig": "영국 배우 · 작가, 「Britney」 · 「Vladimir」",
+   "url": "https://thealibrary.org/p/b41fe2ef-3db6-4be8-bd3f-c0af4516049a"
+  },
+  {
+   "name": "Erin Doherty",
+   "category": "인물",
+   "disambig": "영국 배우(1992년생), 「The Crown」 앤 공주 · 「Adolescence」",
+   "url": "https://thealibrary.org/p/4e576367-da2f-4c14-a35c-0cb6f7d0fa37"
+  },
+  {
+   "name": "Evan Peters",
+   "category": "인물",
+   "disambig": "미국 배우(1987년생), 「American Horror Story」 · 「Mare of Easttown」",
+   "url": "https://thealibrary.org/p/4133f0ff-b798-4316-b807-ba4eba1e0523"
+  },
+  {
+   "name": "FANTASTICS",
+   "category": "단체",
+   "disambig": "LDH JAPAN 소속 일본 8인조 댄스 · 보컬 그룹(FANTASTICS from EXILE TRIBE, 2018년 메이저 데뷔)",
+   "url": "https://thealibrary.org/p/f1361474-0d30-4c70-af70-50450d19095f"
+  },
+  {
+   "name": "Garfield",
+   "category": "작품",
+   "disambig": "2026년 파라마운트+ 2D 애니메이션 시리즈",
+   "url": "https://thealibrary.org/p/0ad082c4-ac85-4b39-ab8d-53eb31f43e37"
+  },
+  {
+   "name": "Glenn Howerton",
+   "category": "인물",
+   "disambig": "미국 배우(1976년생), 「It's Always Sunny in Philadelphia」 · 「BlackBerry」",
+   "url": "https://thealibrary.org/p/bd86c120-f78c-442e-97aa-2ba1e95eed22"
+  },
+  {
+   "name": "Grace Reiter",
+   "category": "인물",
+   "disambig": "미국의 코미디언 · 배우(2001년생), 「SNL」 · 「Minimum Wage」",
+   "url": "https://thealibrary.org/p/e02755ce-8b54-4c1f-8c04-b36a609414ad"
+  },
+  {
+   "name": "Grant Harvey",
+   "category": "인물",
+   "disambig": "미국의 배우(1984년생), 「Animal Kingdom」",
+   "url": "https://thealibrary.org/p/5faa6315-840d-46c4-8b93-a269f07801db"
+  },
+  {
+   "name": "Hyde Healy",
+   "category": "인물",
+   "disambig": "미국 시트콤 「Minimum Wage」의 배우 · 코미디언(2000년생)",
+   "url": "https://thealibrary.org/p/625fd8f8-f0b7-4e08-ae2f-977552e4bccb"
+  },
+  {
+   "name": "Jeremy Pope",
+   "category": "인물",
+   "disambig": "미국 배우 · 가수(1992년생), 「Hollywood」 · 「The Inspection」",
+   "url": "https://thealibrary.org/p/495fd8d2-3c48-4547-8fc3-467421a7bc69"
+  },
+  {
+   "name": "Jessica Henwick",
+   "category": "인물",
+   "disambig": "영국 배우(1992년생), 「Game of Thrones」 · 「Glass Onion」",
+   "url": "https://thealibrary.org/p/a44cd0c1-fcca-4961-86b1-0331e5ad2f06"
+  },
+  {
+   "name": "Joe Brogie",
+   "category": "인물",
+   "disambig": "미국의 배우 · 성우 · 코미디언, 「Garfield」 존 목소리",
+   "url": "https://thealibrary.org/p/57af48b0-9fc0-4656-9750-1c7f4679942e"
+  },
+  {
+   "name": "John Slattery",
+   "category": "인물",
+   "disambig": "미국 배우 · 감독(1962년생), 「Mad Men」 로저 스털링",
+   "url": "https://thealibrary.org/p/4077b7ec-cd92-4ab8-b241-a883492b6aa8"
+  },
+  {
+   "name": "Julia DiCesare",
+   "category": "인물",
+   "disambig": "미국의 코미디언 · 배우 · 연출가, 「Minimum Wage」",
+   "url": "https://thealibrary.org/p/d9fdd7ac-39e1-4e84-afe6-c01aec31fbae"
+  },
+  {
+   "name": "Kat Cunning",
+   "category": "인물",
+   "disambig": "미국 배우 · 가수(1989년생), 「Trinkets」 · 「Line of Fire」",
+   "url": "https://thealibrary.org/p/8bbd0b2c-762f-41fa-8923-f004bf2d26c0"
+  },
+  {
+   "name": "Kieran Culkin",
+   "category": "인물",
+   "disambig": "미국 배우(1982년생), 「Succession」 · 「A Real Pain」",
+   "url": "https://thealibrary.org/p/505bdfc5-63e5-49d5-83be-116a3ba3d72f"
+  },
+  {
+   "name": "Leo Woodall",
+   "category": "인물",
+   "disambig": "영국 배우(1996년생), 「The White Lotus」 · 「One Day」",
+   "url": "https://thealibrary.org/p/0d724703-cdc0-4ed4-8a82-3ce5717bbb2f"
+  },
+  {
+   "name": "Line of Fire",
+   "category": "작품",
+   "disambig": "2026년 NBC 가족 첩보 액션 드라마",
+   "url": "https://thealibrary.org/p/2ee2e562-d208-44bc-aaed-fbc06253ab9f"
+  },
+  {
+   "name": "LuckyChap Entertainment",
+   "category": "단체",
+   "disambig": "마고 로비가 공동 설립한 영화 · TV 제작사",
+   "url": "https://thealibrary.org/p/e15305e9-27ae-4381-b323-37b80f5c62b6"
+  },
+  {
+   "name": "Luke Burke",
+   "category": "인물",
+   "disambig": "미국 시트콤 「Minimum Wage」의 배우 · 작가",
+   "url": "https://thealibrary.org/p/91632476-5539-414a-833a-b8de30f2f0d7"
+  },
+  {
+   "name": "Merman",
+   "category": "단체",
+   "disambig": "섀런 호건이 공동 설립한 영국의 영화 · TV 제작사",
+   "url": "https://thealibrary.org/p/2d5bb346-babb-4134-8e65-0a1a2f566067"
+  },
+  {
+   "name": "Michelle Ortiz",
+   "category": "인물",
+   "disambig": "미국의 배우 · 작가, 「Garfield」 알린 목소리",
+   "url": "https://thealibrary.org/p/e9de30a3-e9d8-453d-912f-4c1dd4e6a69a"
+  },
+  {
+   "name": "Milly Alcock",
+   "category": "인물",
+   "disambig": "호주 배우(2000년생), 「House of the Dragon」 · 「Supergirl」",
+   "url": "https://thealibrary.org/p/83d46202-fe88-496b-973f-ca4dc8c08de1"
+  },
+  {
+   "name": "Minimum Wage",
+   "category": "작품",
+   "disambig": "2026년 넷플릭스 모큐멘터리 시트콤",
+   "url": "https://thealibrary.org/p/81f746cd-e27c-4863-a787-e6db567f6e94"
+  },
+  {
+   "name": "Missi Pyle",
+   "category": "인물",
+   "disambig": "미국의 배우 · 가수(1972년생), 「Galaxy Quest」 · 「Gone Girl」",
+   "url": "https://thealibrary.org/p/43fab13e-0b75-4512-b636-cdf79f76203c"
+  },
+  {
+   "name": "Molly Bernard",
+   "category": "인물",
+   "disambig": "미국의 배우(1988년생), 「Younger」 · 「Chicago Med」",
+   "url": "https://thealibrary.org/p/5bdbbe57-dabd-4f9c-a80c-391da80715d6"
+  },
+  {
+   "name": "Paris Paramount",
+   "category": "작품",
+   "disambig": "낸시 마이어스의 로맨틱 코미디 영화(2027년 12월 개봉 예정)",
+   "url": "https://thealibrary.org/p/4fba9671-f7e2-4e57-b15a-e3ac9603766a"
+  },
+  {
+   "name": "Peter Krause",
+   "category": "인물",
+   "disambig": "미국 배우(1965년생), 「Six Feet Under」 · 「9-1-1」 · 「Line of Fire」",
+   "url": "https://thealibrary.org/p/63639dd9-0545-44bb-a30b-92cdd0d135ec"
+  },
+  {
+   "name": "Rachel Weisz",
+   "category": "인물",
+   "disambig": "영국 배우(1970년생), 「The Constant Gardener」 · 「Vladimir」",
+   "url": "https://thealibrary.org/p/d2d95d8c-f7a2-4261-af1a-81fddc33e557"
+  },
+  {
+   "name": "Scoot McNairy",
+   "category": "인물",
+   "disambig": "미국의 배우(1977년생), 「Halt and Catch Fire」 · 「Argo」",
+   "url": "https://thealibrary.org/p/30e876bb-f537-4042-869e-0ca018b3c699"
+  },
+  {
+   "name": "Sirens",
+   "category": "작품",
+   "disambig": "2025년 넷플릭스 블랙 코미디 미니시리즈",
+   "url": "https://thealibrary.org/p/bea7deae-f394-4a03-85b9-e39598fa3fa6"
+  },
+  {
+   "name": "Taylor Bloom",
+   "category": "인물",
+   "disambig": "미국 배우, 「Line of Fire」 러스 역",
+   "url": "https://thealibrary.org/p/9fc81470-a0b3-49ee-8e34-d1c04a9db7e9"
+  },
+  {
+   "name": "The Beauty",
+   "category": "작품",
+   "disambig": "2026년 FX 바디 호러 드라마",
+   "url": "https://thealibrary.org/p/85f9f278-115f-4932-8f06-d01eb66f0012"
+  },
+  {
+   "name": "The Life and Deaths of Wilson Shedd",
+   "category": "작품",
+   "disambig": "2026년 팀 블레이크 넬슨 감독의 교도소 드라마 영화",
+   "url": "https://thealibrary.org/p/1ff1e0d3-a26d-47c5-98e1-e7c803cab9f3"
+  },
+  {
+   "name": "Tommy O'Brien",
+   "category": "인물",
+   "disambig": "미국 배우(1992년생), 「Line of Fire」 마이카 역",
+   "url": "https://thealibrary.org/p/4da52c7f-ef9d-4a33-a5e4-e55cec6a4d32"
+  },
+  {
+   "name": "Tony Hale",
+   "category": "인물",
+   "disambig": "미국 배우 · 코미디언(1970년생), 「Arrested Development」 · 「Veep」",
+   "url": "https://thealibrary.org/p/ff0bb35f-d1a1-49a4-be01-ff7cf9f05611"
+  },
+  {
+   "name": "Vladimir",
+   "category": "작품",
+   "disambig": "2026년 넷플릭스 코미디 드라마 리미티드 시리즈",
+   "url": "https://thealibrary.org/p/21a2a35e-0f8b-4453-9f46-72ec48530dc0"
+  },
+  {
+   "name": "William Jackson Harper",
+   "category": "인물",
+   "disambig": "미국의 배우 · 극작가(1980년생), 「The Good Place」 치디",
+   "url": "https://thealibrary.org/p/2de90a59-1ca5-43fa-bbe3-d3b6ed94fde1"
+  },
+  {
+   "name": "かまいたち",
+   "category": "단체",
+   "disambig": "요시모토흥업 소속 일본 2인조 개그 콤비(2004년 결성, 야마우치 켄지 · 하마이에 류이치)",
+   "url": "https://thealibrary.org/p/56cad41d-4a4a-4999-a964-d11bcd51c934"
+  },
+  {
+   "name": "かまいたちの瞬間回答!〜60秒でお悩み解決〜",
+   "category": "작품",
+   "disambig": "후지TV 금요일 밤 9시 정보 버라이어티(2026~, MC 가마이타치)",
+   "url": "https://thealibrary.org/p/6576fd15-8aa3-4eb5-9174-c41cf7f1b945"
+  },
+  {
+   "name": "ニューヨーク",
+   "category": "단체",
+   "disambig": "요시모토흥업 소속 일본 2인조 개그 콤비(2010년 결성, 시마사 가즈야 · 야시키 히로마사)",
+   "url": "https://thealibrary.org/p/bff5e356-728f-4aae-999c-e0cb54122cab"
+  },
+  {
+   "name": "ファンタスティックPARK",
+   "category": "작품",
+   "disambig": "TV아사히 FANTASTICS 심야 관 예능(2025~)",
+   "url": "https://thealibrary.org/p/2a02b5be-2c25-481d-925f-f164cbc45205"
+  },
+  {
+   "name": "世界",
+   "category": "인물",
+   "disambig": "일본의 댄서(1991년생), EXILE 퍼포머 · FANTASTICS 리더",
+   "url": "https://thealibrary.org/p/0ce93cf7-984a-40ad-be40-892937b618f7"
+  },
+  {
+   "name": "中島颯太",
+   "category": "인물",
+   "disambig": "일본의 가수 · 배우(1999년생), FANTASTICS 보컬",
+   "url": "https://thealibrary.org/p/59294879-76e1-4f69-aa01-0a12b40e97a9"
+  },
+  {
+   "name": "久保田紗友",
+   "category": "인물",
+   "disambig": "일본의 배우(2000년생, 삿포로 출신)",
+   "url": "https://thealibrary.org/p/49c1752a-95c6-45c2-846b-442d3ed2226e"
+  },
+  {
+   "name": "佐藤大樹",
+   "category": "인물",
+   "disambig": "일본의 댄서 · 배우(1995년생), EXILE 퍼포머 · FANTASTICS 리더",
+   "url": "https://thealibrary.org/p/2000287d-5e78-4df8-8bf4-21c727fbfb33"
+  },
+  {
+   "name": "吉村崇",
+   "category": "인물",
+   "disambig": "일본의 개그맨 · MC(1980년생), 콤비 平成ノブシコブシ",
+   "url": "https://thealibrary.org/p/d29fdd01-e00c-4589-b0f7-ba617ff81b91"
+  },
+  {
+   "name": "堀夏喜",
+   "category": "인물",
+   "disambig": "일본의 댄서(1997년생), FANTASTICS 퍼포머",
+   "url": "https://thealibrary.org/p/25d5b415-918b-45c4-90ad-f48ada2cb64d"
+  },
+  {
+   "name": "屋敷裕政",
+   "category": "인물",
+   "disambig": "일본의 개그맨(1986년생), 콤비 ニューヨーク",
+   "url": "https://thealibrary.org/p/d4803762-43a5-477d-8b71-eaebd8f446c2"
+  },
+  {
+   "name": "山内健司",
+   "category": "인물",
+   "disambig": "일본의 개그맨(1981년생), 콤비 かまいたち",
+   "url": "https://thealibrary.org/p/f9aad530-4ad8-4b32-8eb9-f86389e3cffd"
+  },
+  {
+   "name": "嶋佐和也",
+   "category": "인물",
+   "disambig": "일본의 개그맨(1986년생), 콤비 ニューヨーク",
+   "url": "https://thealibrary.org/p/3cf8b69a-2107-4b60-8b3e-8f69a9114520"
+  },
+  {
+   "name": "平成ノブシコブシ",
+   "category": "단체",
+   "disambig": "요시모토흥업 소속 일본 2인조 개그 콤비(2000년 결성, 요시무라 타카시 · 도쿠이 겐타)",
+   "url": "https://thealibrary.org/p/89fe7a70-812c-4f3b-8e65-23abf8087ef4"
+  },
+  {
+   "name": "徳井健太",
+   "category": "인물",
+   "disambig": "일본의 개그맨(1980년생), 콤비 平成ノブシコブシ",
+   "url": "https://thealibrary.org/p/4b5c31c6-aae1-4946-91c7-fe5838a0c39c"
+  },
+  {
+   "name": "木村慧人",
+   "category": "인물",
+   "disambig": "일본의 댄서 · 배우(1999년생), FANTASTICS 퍼포머",
+   "url": "https://thealibrary.org/p/94b98746-0d8a-4761-9578-d56406f5ff68"
+  },
+  {
+   "name": "澤本夏輝",
+   "category": "인물",
+   "disambig": "일본의 댄서(1994년생), FANTASTICS 퍼포머",
+   "url": "https://thealibrary.org/p/720fae40-7fb0-4aab-a03f-915fed8b17df"
+  },
+  {
+   "name": "濱家隆一",
+   "category": "인물",
+   "disambig": "일본의 개그맨 · MC(1983년생), 콤비 かまいたち",
+   "url": "https://thealibrary.org/p/069087cd-ff46-4779-a73b-9632ffff7c42"
+  },
+  {
+   "name": "瀬口黎弥",
+   "category": "인물",
+   "disambig": "일본의 댄서 · 배우(1996년생), FANTASTICS 퍼포머",
+   "url": "https://thealibrary.org/p/e483506b-f067-4174-a2f1-4d4e0ca69fd1"
+  },
+  {
+   "name": "知的探求フロンティア タモリ・山中伸弥の!?",
+   "category": "작품",
+   "disambig": "NHK종합 타모리 · 야마나카 신야의 격월 과학 교양 버라이어티(2025~)",
+   "url": "https://thealibrary.org/p/0523cd01-eec1-44c8-8ecb-4d25b2cfa33b"
+  },
+  {
+   "name": "石井杏奈",
+   "category": "인물",
+   "disambig": "일본의 배우 · 댄서(1998년생), E-girls 전 멤버",
+   "url": "https://thealibrary.org/p/c47b1467-8437-424a-825f-148867c5965b"
+  },
+  {
+   "name": "私は整形美人",
+   "category": "작품",
+   "disambig": "웹툰 「내 ID는 강남미인!」의 일본판 후지TV 심야 드라마(2025, 이시이 안나 주연)",
+   "url": "https://thealibrary.org/p/f0e99871-1851-4946-8fd2-1575c6951273"
+  },
+  {
+   "name": "秋元真夏",
+   "category": "인물",
+   "disambig": "일본의 배우 · 탤런트(1993년생), 乃木坂46 전 멤버 · 2대 캡틴",
+   "url": "https://thealibrary.org/p/819da0d5-d6ed-427f-bfcb-6aafd5ae54f0"
+  },
+  {
+   "name": "超調査チューズデイ〜気になる答え今夜出します〜",
+   "category": "작품",
+   "disambig": "후지TV 화요일 저녁 생방송 조사 버라이어티(2026~, MC 카즈레이저 · 뉴욕)",
+   "url": "https://thealibrary.org/p/d7c852a2-236c-4fd8-83b6-2ce8b1eda08b"
+  },
+  {
+   "name": "강현",
+   "category": "인물",
+   "disambig": "대한민국의 기타리스트(1998년생, 본명 강현구), 밴드 원위 멤버",
+   "url": "https://thealibrary.org/p/6a498dc1-6a1d-421b-9d11-fe4039bfb177"
+  },
+  {
+   "name": "건희",
+   "category": "인물",
+   "disambig": "대한민국의 가수(1998년생, 본명 이건희), 원어스 메인보컬",
+   "url": "https://thealibrary.org/p/47997713-dc5e-404a-8945-16f9d00e5bd9"
+  },
+  {
+   "name": "기욱",
+   "category": "인물",
+   "disambig": "대한민국의 래퍼 · 베이시스트(2000년생, 본명 이기욱, 옛 활동명 키아), 밴드 원위 멤버",
+   "url": "https://thealibrary.org/p/cc80e48d-cb48-4613-830d-c504fc4ac9bf"
+  },
+  {
+   "name": "내 ID는 강남미인!",
+   "category": "작품",
+   "disambig": "기맹기의 네이버 웹툰(2016~2017). 한국 · 일본에서 드라마로 만든 원작",
+   "url": "https://thealibrary.org/p/11bd9242-4a7d-41dd-b465-2b73e173423c"
+  },
+  {
+   "name": "동명",
+   "category": "인물",
+   "disambig": "대한민국의 가수 · 연주자, 밴드 원위 멤버(2000년생), 원어스 시온의 쌍둥이 형",
+   "url": "https://thealibrary.org/p/92fd3bbc-33fd-467a-8ba8-ce6999054351"
+  },
+  {
+   "name": "방과후 태리쌤",
+   "category": "작품",
+   "disambig": "2026년 tvN 연극반 리얼리티 예능",
+   "url": "https://thealibrary.org/p/5d5ebb4f-6fe7-4e19-8915-b708d668b470"
+  },
+  {
+   "name": "보이즈 2 플래닛",
+   "category": "작품",
+   "disambig": "2025년 엠넷 보이그룹 결성 서바이벌 오디션",
+   "url": "https://thealibrary.org/p/810c280e-0a47-418b-aa61-d652553dacb4"
+  },
+  {
+   "name": "보이즈 플래닛",
+   "category": "작품",
+   "disambig": "2023년 엠넷 보이그룹 결성 서바이벌 오디션",
+   "url": "https://thealibrary.org/p/ec5d95d8-322c-4d9b-a272-5669c9666b82"
+  },
+  {
+   "name": "서호",
+   "category": "인물",
+   "disambig": "대한민국의 가수(1996년생, 본명 이서호), 원어스 메인보컬",
+   "url": "https://thealibrary.org/p/428928b5-e514-4e38-a720-e350b6fb3927"
+  },
+  {
+   "name": "시온",
+   "category": "인물",
+   "disambig": "대한민국의 가수, 원어스 멤버(2000년생, 본명 손동주) — NCT WISH 시온과 다른 사람",
+   "url": "https://thealibrary.org/p/7267931f-348f-4f44-a44c-862de3160ea3"
+  },
+  {
+   "name": "용훈",
+   "category": "인물",
+   "disambig": "대한민국의 가수 · 연주자(1994년생, 본명 진용훈), 밴드 원위의 리더 · 메인보컬",
+   "url": "https://thealibrary.org/p/ba35361f-99cf-4cfd-bec7-78da288ad0be"
+  },
+  {
+   "name": "이도",
+   "category": "인물",
+   "disambig": "대한민국의 가수 · 래퍼(1997년생, 본명 김건학), 원어스 멤버 — 사회탐구 강사 이도와 다른 사람",
+   "url": "https://thealibrary.org/p/add95f2a-a6f3-4248-b4d6-c326ab44bffc"
+  },
+  {
+   "name": "이채연",
+   "category": "인물",
+   "disambig": "대한민국의 가수 · 배우(2000년생), 아이즈원 출신 솔로",
+   "url": "https://thealibrary.org/p/4a4b635f-4345-447a-89b7-13e843efd1ad"
+  },
+  {
+   "name": "임한별",
+   "category": "인물",
+   "disambig": "대한민국의 가수(1989년생), 먼데이키즈 전 멤버 · 허용별",
+   "url": "https://thealibrary.org/p/db23e18a-ce8d-478f-9ec2-7ea76fd99379"
+  },
+  {
+   "name": "풋풋한 로맨스",
+   "category": "작품",
+   "disambig": "2025년 이채연 · 시온 주연의 뮤직 로맨틱 코미디 드라마",
+   "url": "https://thealibrary.org/p/9539f3e8-e22d-441e-b8be-6638a3da6d8e"
+  },
+  {
+   "name": "하린",
+   "category": "인물",
+   "disambig": "대한민국의 드러머(1998년생, 본명 주하린), 밴드 원위 멤버 — 키라스 하린과 다른 사람",
+   "url": "https://thealibrary.org/p/e9103294-b963-4d65-8931-afdbe5618239"
+  },
+  {
+   "name": "허용별",
+   "category": "단체",
+   "disambig": "허각 · 신용재 · 임한별의 보컬 프로젝트 그룹",
+   "url": "https://thealibrary.org/p/3824992c-99ac-4761-943a-c6d5ac7b09c6"
+  },
+  {
+   "name": "환웅",
+   "category": "인물",
+   "disambig": "대한민국의 가수(1998년생, 본명 여환웅), 원어스 메인댄서",
+   "url": "https://thealibrary.org/p/c1cfa87e-60ac-422a-bc1f-14accd9f282e"
+  },
+  {
+   "name": "Garfield",
+   "category": "작품",
+   "disambig": "짐 데이비스의 1978년 미국 신문 연재 만화",
+   "url": "https://thealibrary.org/p/7139365d-fb44-4fe5-b4cd-fed6c5246cab"
+  },
+  {
+   "name": "Minimum Wage",
+   "category": "작품",
+   "disambig": "American High 의 2024년 숏폼 웹 시리즈, 넷플릭스 시트콤의 원작",
+   "url": "https://thealibrary.org/p/6ea851b4-603a-4af7-853b-133b3918242d"
+  },
+  {
+   "name": "The Beauty",
+   "category": "작품",
+   "disambig": "제러미 혼 · 제이슨 A. 헐리의 2015년 미국 만화, FX 드라마의 원작",
+   "url": "https://thealibrary.org/p/f846d118-0982-4a99-8894-7a0fb00349b4"
+  },
+  {
+   "name": "Vladimir",
+   "category": "작품",
+   "disambig": "줄리아 메이 조나스의 2022년 소설, 넷플릭스 드라마의 원작",
+   "url": "https://thealibrary.org/p/2bbaa906-cea4-4e2c-84ac-182c8d7a1fa6"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-27T05:08:26+00:00"
+ "exported_at": "2026-12-27T06:00:13+00:00"
 }
