@@ -5,8 +5,8 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 308,
-  "new_planets": 253,
+  "updates": 320,
+  "new_planets": 403,
   "bulk_added": 0
  },
  "updates": [
@@ -2781,6 +2781,114 @@
     "Hilton Garden Inn Kocaeli Dilovası"
    ],
    "url": "https://thealibrary.org/p/9105626b-81c0-4683-a7b9-026e7dc78282"
+  },
+  {
+   "title": "「기프트」 8회 전국 8.1%, 순간 최고 8.9%로 자체 최고 경신",
+   "type": "회차",
+   "date": "2026-12-27",
+   "about": [
+    "기프트"
+   ],
+   "url": "https://thealibrary.org/p/a6b0ce78-c603-444f-a6ab-8f7cb5d940a3"
+  },
+  {
+   "title": "「두 번째 시그널」, 12월 28일 밤 10시 8회로 종영",
+   "type": "회차",
+   "date": "2026-12-28",
+   "about": [
+    "두 번째 시그널"
+   ],
+   "url": "https://thealibrary.org/p/8e64a4a1-6130-4a5a-b447-e9e493cb3249"
+  },
+  {
+   "title": "「디즈니 스타라이트 빌리지」, 성수 에스팩토리에서 운영",
+   "type": "행사",
+   "date": "2026-12-08",
+   "about": [
+    "The Walt Disney Company"
+   ],
+   "url": "https://thealibrary.org/p/2c20d073-b447-49e8-ac0a-8585bcd9ef33"
+  },
+  {
+   "title": "「죠죠의 기묘한 모험: 스타더스트 크루세이더즈」 팝업, 0% SEOUL에서 운영",
+   "type": "행사",
+   "date": "2026-12-24",
+   "about": [
+    "마포구"
+   ],
+   "url": "https://thealibrary.org/p/9835954a-9b5f-4627-af92-20820f89b596"
+  },
+  {
+   "title": "디즈니 × 딘토 팝업 「Choose love over fear」, 더현대 서울에서 운영",
+   "type": "행사",
+   "date": "2026-12-24",
+   "about": [
+    "The Walt Disney Company"
+   ],
+   "url": "https://thealibrary.org/p/e3c9b803-5b01-41ed-ae7d-bd1b9b23de76"
+  },
+  {
+   "title": "버츠비 윈터 팝업 「BEE THE BALM」, 무신사 뷰티 스페이스 1에서 운영",
+   "type": "행사",
+   "date": "2026-12-30",
+   "about": [
+    "무신사"
+   ],
+   "url": "https://thealibrary.org/p/8f4084d3-3a53-4619-9047-0a37a7602204"
+  },
+  {
+   "title": "아이유 「Good girl recipe」 뮤직비디오 티저 공개",
+   "type": "경과",
+   "date": "2026-12-28",
+   "about": [
+    "아이유"
+   ],
+   "url": "https://thealibrary.org/p/01e680ce-8c65-4882-9acb-1e8ea0b8e0bf"
+  },
+  {
+   "title": "올데이스테이 × 테지움 「테디베어 빌리지」 팝업, 용산 아이파크몰에서 운영",
+   "type": "행사",
+   "date": "2026-12-17",
+   "about": [
+    "용산구"
+   ],
+   "url": "https://thealibrary.org/p/d5d41489-35f9-4c02-8a19-e4de6a9834de"
+  },
+  {
+   "title": "이토 준지 × 산리오캐릭터즈 × 나이스고스트클럽 홀리데이 팝업, 성수에서 운영",
+   "type": "행사",
+   "date": "2026-12-10",
+   "about": [
+    "Sanrio"
+   ],
+   "url": "https://thealibrary.org/p/96770edc-27f0-43be-a8c6-ed134899ac2c"
+  },
+  {
+   "title": "텔레토비 팝업 「BIG HUGS! 텔레토비와 보내는 포근한 겨울」, 더현대 서울에서 운영",
+   "type": "행사",
+   "date": "2026-12-24",
+   "about": [
+    "더현대 서울"
+   ],
+   "url": "https://thealibrary.org/p/d0c40e9c-73be-437e-a78c-f632e9bcebb4"
+  },
+  {
+   "title": "펍지 성수, 연말 팝업 「PUBG 성수 홀리데이 드랍」 운영",
+   "type": "행사",
+   "date": "2026-12-15",
+   "about": [
+    "펍지 성수"
+   ],
+   "url": "https://thealibrary.org/p/4bea10b7-bf7f-4002-9c76-569a7cf81c27"
+  },
+  {
+   "title": "페이커 · 아이유, 「냉장고를 부탁해」 1월 3 · 10일 동반 출연",
+   "type": "방송출연",
+   "date": "2027-01-03",
+   "about": [
+    "냉장고를 부탁해"
+   ],
+   "url": "https://thealibrary.org/p/66000b50-de75-4e1b-abf0-402e4e9761cc"
   }
  ],
  "new_planets": [
@@ -4301,8 +4409,908 @@
    "category": "인물",
    "disambig": "대한민국의 코미디언(KBS 29기 공채)",
    "url": "https://thealibrary.org/p/e5c89fe2-0b68-4db5-af24-42207c7068eb"
+  },
+  {
+   "name": "addcoffe",
+   "category": "장소",
+   "disambig": "산수동의 카페",
+   "url": "https://thealibrary.org/p/b0aee2a0-0c78-4e8a-ba21-e5fc8293ae62"
+  },
+  {
+   "name": "가야농원",
+   "category": "장소",
+   "disambig": "지산동의 음식점",
+   "url": "https://thealibrary.org/p/1c180160-bb9d-4b02-a270-5994a7af231f"
+  },
+  {
+   "name": "가온나주곰탕 김대중컨벤션센터점",
+   "category": "장소",
+   "disambig": "치평동의 음식점",
+   "url": "https://thealibrary.org/p/cb13b81d-2ef6-42a3-a8d5-26df2522b228"
+  },
+  {
+   "name": "각화제",
+   "category": "장소",
+   "disambig": "각화동의 관광지",
+   "url": "https://thealibrary.org/p/4304f5a5-7623-4ae0-9501-6cd20d8ff4df"
+  },
+  {
+   "name": "고수라김밥 쌍촌점",
+   "category": "장소",
+   "disambig": "쌍촌동의 음식점",
+   "url": "https://thealibrary.org/p/3ddc13b2-22f6-4d66-b258-8b26d91f13d4"
+  },
+  {
+   "name": "고흥소머리국밥",
+   "category": "장소",
+   "disambig": "학동의 음식점",
+   "url": "https://thealibrary.org/p/69ab5191-b96e-42a4-ab37-b35a711cb252"
+  },
+  {
+   "name": "공일백 첨단본점",
+   "category": "장소",
+   "disambig": "쌍암동의 음식점",
+   "url": "https://thealibrary.org/p/a093795a-d6cf-42db-bef6-a73c0abdecd6"
+  },
+  {
+   "name": "광주1번정육식당 수완지구점",
+   "category": "장소",
+   "disambig": "수완동의 음식점",
+   "url": "https://thealibrary.org/p/10f5624f-abb0-4120-8b11-57d16648f5a2"
+  },
+  {
+   "name": "광주백범기념관",
+   "category": "장소",
+   "disambig": "학동의 관광지",
+   "url": "https://thealibrary.org/p/8776ba49-5699-48d8-bcec-76b723fd505c"
+  },
+  {
+   "name": "광주천 천변공원",
+   "category": "장소",
+   "disambig": "임동의 관광지",
+   "url": "https://thealibrary.org/p/2d080acd-15fd-490e-a94e-8923aa7d6a2d"
+  },
+  {
+   "name": "교집홈",
+   "category": "장소",
+   "disambig": "월계동의 카페",
+   "url": "https://thealibrary.org/p/d46b18e2-71da-467b-97b8-8f1b37bfb17f"
+  },
+  {
+   "name": "귀덕리해녀상",
+   "category": "장소",
+   "disambig": "한림읍의 관광지",
+   "url": "https://thealibrary.org/p/52f8bf83-7d14-4a83-932f-b8ae5d81622e"
+  },
+  {
+   "name": "규슈 상무점",
+   "category": "장소",
+   "disambig": "치평동의 음식점",
+   "url": "https://thealibrary.org/p/6ea42178-daa2-4648-bf41-e36882906e63"
+  },
+  {
+   "name": "그레잍 제주아라동 본점",
+   "category": "장소",
+   "disambig": "아라일동의 음식점",
+   "url": "https://thealibrary.org/p/78be4695-e057-4cb0-ae64-5acebb3eff79"
+  },
+  {
+   "name": "그루카페",
+   "category": "장소",
+   "disambig": "소촌동의 카페",
+   "url": "https://thealibrary.org/p/14c1619e-8a70-4930-99d5-41e2fdbc1286"
+  },
+  {
+   "name": "금산식육식당 광주본점",
+   "category": "장소",
+   "disambig": "용두동의 음식점",
+   "url": "https://thealibrary.org/p/8bd055b5-9748-4dc4-a48a-33c58da5e8de"
+  },
+  {
+   "name": "금악정육식당",
+   "category": "장소",
+   "disambig": "한림읍의 음식점",
+   "url": "https://thealibrary.org/p/75cbc9ab-1de2-48f1-b647-8664ebf5f718"
+  },
+  {
+   "name": "김만덕객주",
+   "category": "장소",
+   "disambig": "건입동의 음식점",
+   "url": "https://thealibrary.org/p/5efc5685-df23-4e27-a76c-5df8949220ba"
+  },
+  {
+   "name": "김정문알로에 알로에숲",
+   "category": "장소",
+   "disambig": "성산읍의 관광지",
+   "url": "https://thealibrary.org/p/9ba22025-e909-4528-a826-2f788d3139d8"
+  },
+  {
+   "name": "깻잎통닭",
+   "category": "장소",
+   "disambig": "양산동의 음식점",
+   "url": "https://thealibrary.org/p/324e7787-3783-4758-8616-35bf5d893fe5"
+  },
+  {
+   "name": "나주곰탕 하남점",
+   "category": "장소",
+   "disambig": "하남동의 음식점",
+   "url": "https://thealibrary.org/p/d775329c-bd3d-4731-9163-9d9c10ef4801"
+  },
+  {
+   "name": "남생이못",
+   "category": "장소",
+   "disambig": "조천읍의 관광지",
+   "url": "https://thealibrary.org/p/d26a0db5-fa45-4275-8982-fd176ea756bc"
+  },
+  {
+   "name": "남평부영한우식육식당 계림점",
+   "category": "장소",
+   "disambig": "계림동의 음식점",
+   "url": "https://thealibrary.org/p/aac54128-18d0-4db5-b421-c1a107483be6"
+  },
+  {
+   "name": "다비네식당",
+   "category": "장소",
+   "disambig": "양산동의 음식점",
+   "url": "https://thealibrary.org/p/e06d3a91-d0cc-4c79-afe1-99cda2e85ff6"
+  },
+  {
+   "name": "다소니",
+   "category": "장소",
+   "disambig": "두암동의 카페",
+   "url": "https://thealibrary.org/p/46265cbc-e29b-42d9-bc14-1d6d1a9d4d0a"
+  },
+  {
+   "name": "다온 퓨전한정식",
+   "category": "장소",
+   "disambig": "신용동의 음식점",
+   "url": "https://thealibrary.org/p/bf5b78d0-474d-408e-8d55-40c9c48fcd2e"
+  },
+  {
+   "name": "대동호텔",
+   "category": "장소",
+   "disambig": "일도일동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/c52d7bfd-d8c5-4d05-9f4f-fba348990417"
+  },
+  {
+   "name": "대원축산 식육식당",
+   "category": "장소",
+   "disambig": "매월동의 음식점",
+   "url": "https://thealibrary.org/p/8bb22515-00c5-4e36-bd06-604d583f9091"
+  },
+  {
+   "name": "대정모텔",
+   "category": "장소",
+   "disambig": "대정읍의 숙박·호텔",
+   "url": "https://thealibrary.org/p/4d8f98e0-9c9e-4119-90de-ed385a85bc4a"
+  },
+  {
+   "name": "더애월 본점",
+   "category": "장소",
+   "disambig": "애월읍의 음식점",
+   "url": "https://thealibrary.org/p/b365d541-812e-4994-ae1d-0de666e4e811"
+  },
+  {
+   "name": "더인호텔",
+   "category": "장소",
+   "disambig": "송정동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/1cee3e80-69cd-4577-9707-9247c699d033"
+  },
+  {
+   "name": "더콤마라운지 인천주안점",
+   "category": "장소",
+   "disambig": "주안동의 카페",
+   "url": "https://thealibrary.org/p/05a4f44d-3e02-49be-bdc5-ea4997ae7360"
+  },
+  {
+   "name": "더헤르또 신창점",
+   "category": "장소",
+   "disambig": "신창동의 카페",
+   "url": "https://thealibrary.org/p/bd9f55cb-c418-45a0-9adc-6b13f48414b1"
+  },
+  {
+   "name": "덮다 덮밥 광주 양산점",
+   "category": "장소",
+   "disambig": "양산동의 음식점",
+   "url": "https://thealibrary.org/p/623c0f3d-594d-41da-86a5-c0d1604b00b2"
+  },
+  {
+   "name": "도새기1982 하남점",
+   "category": "장소",
+   "disambig": "하남동의 음식점",
+   "url": "https://thealibrary.org/p/d2ed53d1-6771-4024-b4b9-486f4f662c87"
+  },
+  {
+   "name": "동림유적근린공원",
+   "category": "장소",
+   "disambig": "동천동의 관광지",
+   "url": "https://thealibrary.org/p/ec85fb63-1ff9-46ee-ae6b-72f5c1816fd8"
+  },
+  {
+   "name": "동명책방 꽃이피다",
+   "category": "장소",
+   "disambig": "동명동의 카페",
+   "url": "https://thealibrary.org/p/172fa703-326d-48c6-8040-afeccba99961"
+  },
+  {
+   "name": "듀호텔",
+   "category": "장소",
+   "disambig": "치평동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/debbfb21-d29b-4a58-bfcd-0435accaf0d6"
+  },
+  {
+   "name": "라이크 마이 베이커리",
+   "category": "장소",
+   "disambig": "광천동의 카페",
+   "url": "https://thealibrary.org/p/1ea468e7-e3a0-4a40-9acf-81198daaaa51"
+  },
+  {
+   "name": "로그밸리펜션",
+   "category": "장소",
+   "disambig": "애월읍의 숙박·호텔",
+   "url": "https://thealibrary.org/p/67daaa8d-4d9b-47ca-82aa-56b726d1fb03"
+  },
+  {
+   "name": "로망스궁전",
+   "category": "장소",
+   "disambig": "상대동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/b435edb1-ab2f-4db6-9fac-a1de81922de9"
+  },
+  {
+   "name": "르이데아호텔",
+   "category": "장소",
+   "disambig": "초량동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/ccfc84f5-8ac9-4062-9f45-3c4f7658cb1a"
+  },
+  {
+   "name": "마마당",
+   "category": "장소",
+   "disambig": "동천동의 음식점",
+   "url": "https://thealibrary.org/p/a7ab6b53-63f8-4310-b0c8-c3702f8ac2b9"
+  },
+  {
+   "name": "만나",
+   "category": "장소",
+   "disambig": "학동의 음식점",
+   "url": "https://thealibrary.org/p/c2c9bf38-d7c3-4cc5-84df-e32e67de35a3"
+  },
+  {
+   "name": "매력한우명품관 아울렛점",
+   "category": "장소",
+   "disambig": "마륵동의 음식점",
+   "url": "https://thealibrary.org/p/fb53c2c2-0161-4c00-be56-15eb312695a2"
+  },
+  {
+   "name": "메밀밭에가시리 제주신화월드점",
+   "category": "장소",
+   "disambig": "안덕면의 음식점",
+   "url": "https://thealibrary.org/p/c7d0a309-5d9f-46b3-ae62-e6b880d22a59"
+  },
+  {
+   "name": "메이웨이 광주첨단점",
+   "category": "장소",
+   "disambig": "쌍암동의 음식점",
+   "url": "https://thealibrary.org/p/98e35682-ab8c-4f2a-a8a1-81bda8be0d93"
+  },
+  {
+   "name": "명인면옥 상무점",
+   "category": "장소",
+   "disambig": "치평동의 음식점",
+   "url": "https://thealibrary.org/p/e6e00374-452c-416f-ad57-f6d04ab20c66"
+  },
+  {
+   "name": "명인면옥 수완점",
+   "category": "장소",
+   "disambig": "장덕동의 음식점",
+   "url": "https://thealibrary.org/p/843a8371-e547-4fca-8460-6a28f94c319a"
+  },
+  {
+   "name": "모커리카페",
+   "category": "장소",
+   "disambig": "서귀동의 카페",
+   "url": "https://thealibrary.org/p/83710d51-9864-469e-83bd-3df5ab421eb2"
+  },
+  {
+   "name": "발리모텔",
+   "category": "장소",
+   "disambig": "주문진읍의 숙박·호텔",
+   "url": "https://thealibrary.org/p/4b3a8be0-6ec7-4170-af71-c061bd813833"
+  },
+  {
+   "name": "북촌초등학교",
+   "category": "장소",
+   "disambig": "조천읍의 관광지",
+   "url": "https://thealibrary.org/p/aa14f6f0-2068-4a63-a72c-bbc94a48f2e0"
+  },
+  {
+   "name": "사리원 외도점",
+   "category": "장소",
+   "disambig": "외도일동의 음식점",
+   "url": "https://thealibrary.org/p/93ed8f5e-d5cf-436b-9cf8-099134bf705a"
+  },
+  {
+   "name": "삼다가",
+   "category": "장소",
+   "disambig": "연동의 음식점",
+   "url": "https://thealibrary.org/p/350af987-1ded-4778-a068-2e48ec3a0576"
+  },
+  {
+   "name": "삼성혈해물탕 서귀포점",
+   "category": "장소",
+   "disambig": "서호동의 음식점",
+   "url": "https://thealibrary.org/p/f7722061-11fa-464c-8cd4-31233dd701c2"
+  },
+  {
+   "name": "성불사",
+   "category": "장소",
+   "disambig": "봉강면의 관광지",
+   "url": "https://thealibrary.org/p/b72dd565-e66c-424c-a0f0-d70f8543509d"
+  },
+  {
+   "name": "성불사",
+   "category": "장소",
+   "disambig": "북면의 관광지",
+   "url": "https://thealibrary.org/p/9ff282d2-f9a7-40e5-b97d-9fddff2fbe11"
+  },
+  {
+   "name": "성산 4.3희생자위령비",
+   "category": "장소",
+   "disambig": "성산읍의 관광지",
+   "url": "https://thealibrary.org/p/f32a2203-3adc-4009-a315-773522b30ad2"
+  },
+  {
+   "name": "송령이골",
+   "category": "장소",
+   "disambig": "남원읍의 관광지",
+   "url": "https://thealibrary.org/p/7178e34f-e578-48c2-97cc-2819c17eb003"
+  },
+  {
+   "name": "수월봉 지질트레일",
+   "category": "장소",
+   "disambig": "한경면의 관광지",
+   "url": "https://thealibrary.org/p/dc4f5132-8cf7-47ff-ab9d-ad7f27977e9f"
+  },
+  {
+   "name": "스마일모텔",
+   "category": "장소",
+   "disambig": "연동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/991e7933-7283-4637-a652-bd08964b26e0"
+  },
+  {
+   "name": "슬기식당",
+   "category": "장소",
+   "disambig": "건입동의 음식점",
+   "url": "https://thealibrary.org/p/9d10591b-1a9c-46e0-9015-6c790d06b34f"
+  },
+  {
+   "name": "시카고피자남원점",
+   "category": "장소",
+   "disambig": "남원읍의 카페",
+   "url": "https://thealibrary.org/p/a130c215-b6af-482f-876c-ee5e0c2cc24c"
+  },
+  {
+   "name": "신도시정육식당",
+   "category": "장소",
+   "disambig": "서호동의 음식점",
+   "url": "https://thealibrary.org/p/486e89bc-0ef1-4bec-a40b-3d0cc978d882"
+  },
+  {
+   "name": "아라규동앤우동",
+   "category": "장소",
+   "disambig": "아라일동의 음식점",
+   "url": "https://thealibrary.org/p/ec4e18cc-9cc0-4ee0-abe3-785a590d318b"
+  },
+  {
+   "name": "알프스모텔",
+   "category": "장소",
+   "disambig": "황지동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/4e32d184-c09f-4a36-a58f-1fe6a492ccfd"
+  },
+  {
+   "name": "역전시장",
+   "category": "장소",
+   "disambig": "예산읍의 유통·상거래",
+   "url": "https://thealibrary.org/p/287a2ac1-7d4d-4696-9b9f-6fbac3a14e36"
+  },
+  {
+   "name": "오페라모텔",
+   "category": "장소",
+   "disambig": "진성면의 숙박·호텔",
+   "url": "https://thealibrary.org/p/bb8341c9-9329-4930-bd5a-b4063b5442d6"
+  },
+  {
+   "name": "월대천",
+   "category": "장소",
+   "disambig": "외도이동의 관광지",
+   "url": "https://thealibrary.org/p/02794aec-cb13-4cfc-879c-386d3d4c88b8"
+  },
+  {
+   "name": "이루다 펜션",
+   "category": "장소",
+   "disambig": "대정읍의 숙박·호텔",
+   "url": "https://thealibrary.org/p/3c14da1a-5d04-45fb-9247-48f68762dcc8"
+  },
+  {
+   "name": "이프호텔 진주",
+   "category": "장소",
+   "disambig": "장대동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/a08b07a7-b118-451e-9d44-ef4f83153aa9"
+  },
+  {
+   "name": "잃어버린마을 무등이왓",
+   "category": "장소",
+   "disambig": "안덕면의 관광지",
+   "url": "https://thealibrary.org/p/40690b1a-aa54-4cf5-960b-77fc149ce53b"
+  },
+  {
+   "name": "자연으로 서귀포점",
+   "category": "장소",
+   "disambig": "동홍동의 음식점",
+   "url": "https://thealibrary.org/p/25830b47-7e8f-4741-a34a-6cec27c8ea86"
+  },
+  {
+   "name": "장미빛모텔",
+   "category": "장소",
+   "disambig": "장대동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/ec63c54c-6289-4a95-98f3-14720639d098"
+  },
+  {
+   "name": "제주드론파크",
+   "category": "장소",
+   "disambig": "조천읍의 관광지",
+   "url": "https://thealibrary.org/p/8599e9be-0988-492a-bee2-fa8ef8e610c7"
+  },
+  {
+   "name": "제주백정",
+   "category": "장소",
+   "disambig": "한림읍의 음식점",
+   "url": "https://thealibrary.org/p/ee11fb84-cd73-4e3f-9e4b-8d9db1386f38"
+  },
+  {
+   "name": "제주스테이",
+   "category": "장소",
+   "disambig": "삼도이동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/b22d46e9-3a1b-4535-8790-78c5e11d0d73"
+  },
+  {
+   "name": "제주엘루이호텔",
+   "category": "장소",
+   "disambig": "삼도일동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/df15bc47-eb5e-419f-9297-e831ee762fb4"
+  },
+  {
+   "name": "제주올레길1코스휠체어구간",
+   "category": "장소",
+   "disambig": "구좌읍의 관광지",
+   "url": "https://thealibrary.org/p/0299e888-1b1c-4284-87cc-b4511562f636"
+  },
+  {
+   "name": "제주올레길4코스휠체어구간",
+   "category": "장소",
+   "disambig": "표선면의 관광지",
+   "url": "https://thealibrary.org/p/e5ae5990-0acb-4576-a6a3-ca673517dc7e"
+  },
+  {
+   "name": "제주올레길5코스휠체어구간",
+   "category": "장소",
+   "disambig": "남원읍의 관광지",
+   "url": "https://thealibrary.org/p/1ed7b2da-8ef1-4567-a907-db80c55da1f8"
+  },
+  {
+   "name": "제주코아호텔",
+   "category": "장소",
+   "disambig": "연동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/304cfdb9-5a27-463c-81c6-45ea592b2db7"
+  },
+  {
+   "name": "제주해장국 노형드림타워점",
+   "category": "장소",
+   "disambig": "노형동의 음식점",
+   "url": "https://thealibrary.org/p/e5ee8cd6-8ae3-48d1-a107-65c0a5edfdb2"
+  },
+  {
+   "name": "제주흑돼지 아솥 제주시청점",
+   "category": "장소",
+   "disambig": "이도이동의 음식점",
+   "url": "https://thealibrary.org/p/a031ddb3-df9c-448c-8ec2-dc9c6b6865a3"
+  },
+  {
+   "name": "조천국밥&면사무소",
+   "category": "장소",
+   "disambig": "조천읍의 음식점",
+   "url": "https://thealibrary.org/p/bdf4dd73-0dfb-4c87-b8e5-0e68e08dc931"
+  },
+  {
+   "name": "진아영할머니삶터",
+   "category": "장소",
+   "disambig": "한림읍의 관광지",
+   "url": "https://thealibrary.org/p/771a6480-5a66-4f13-bcfe-a7cecd505e8a"
+  },
+  {
+   "name": "진주 용암사지 승탑",
+   "category": "장소",
+   "disambig": "이반성면의 관광지",
+   "url": "https://thealibrary.org/p/6e5efb00-4a10-48bd-876b-6d70f73c632d"
+  },
+  {
+   "name": "진주 장흥리 숙종사제문비",
+   "category": "장소",
+   "disambig": "집현면의 관광지",
+   "url": "https://thealibrary.org/p/eb185b84-c8de-4e4f-bfba-b04bc42eeab9"
+  },
+  {
+   "name": "진주 창애정",
+   "category": "장소",
+   "disambig": "지수면의 관광지",
+   "url": "https://thealibrary.org/p/a433e3fd-8410-49ba-91f5-8118619e5d8f"
+  },
+  {
+   "name": "진주 평거동 유적",
+   "category": "장소",
+   "disambig": "평거동의 관광지",
+   "url": "https://thealibrary.org/p/ef6f9e3b-6151-4c9c-aeff-9c8e8dde9975"
+  },
+  {
+   "name": "진주mt",
+   "category": "장소",
+   "disambig": "상평동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/55dd2ff6-042c-480f-a5f8-4d469c35fbe7"
+  },
+  {
+   "name": "진주가진리새발자국과공룡발자국 화석산지",
+   "category": "장소",
+   "disambig": "진성면의 관광지",
+   "url": "https://thealibrary.org/p/cc4865a1-293e-4ea7-9d1b-05d3c180e216"
+  },
+  {
+   "name": "진주역 차량정비고",
+   "category": "장소",
+   "disambig": "강남동의 관광지",
+   "url": "https://thealibrary.org/p/8acfb2ff-6442-47af-83f9-e7e6a1dd6cd0"
+  },
+  {
+   "name": "진주허선구 고가",
+   "category": "장소",
+   "disambig": "지수면의 관광지",
+   "url": "https://thealibrary.org/p/a334199e-2f92-4e07-ac3b-cc26aa40c5e2"
+  },
+  {
+   "name": "짱숯불갈비 본점",
+   "category": "장소",
+   "disambig": "연동의 음식점",
+   "url": "https://thealibrary.org/p/71f770c6-4622-4d3a-8314-f9da7ff3d7a5"
+  },
+  {
+   "name": "참피온호텔",
+   "category": "장소",
+   "disambig": "삼도일동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/0a8fddfa-848f-40fb-bc53-4c7404ca3626"
+  },
+  {
+   "name": "천주교 사벌퇴강성당",
+   "category": "장소",
+   "disambig": "사벌국면의 관광지",
+   "url": "https://thealibrary.org/p/ffa2fff6-190c-4b29-98c8-bcbd25ac326f"
+  },
+  {
+   "name": "카페인더박스",
+   "category": "장소",
+   "disambig": "가좌동의 카페",
+   "url": "https://thealibrary.org/p/7ed63f6c-d72f-45b9-9b86-e80634cb0995"
+  },
+  {
+   "name": "코지모텔",
+   "category": "장소",
+   "disambig": "충무공동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/f9e4e5f9-2a44-49f4-b50f-38c82fdef627"
+  },
+  {
+   "name": "코코스키 구월점",
+   "category": "장소",
+   "disambig": "구월동의 음식점",
+   "url": "https://thealibrary.org/p/f1d4e07a-f793-4e46-aff7-257e8a3119ad"
+  },
+  {
+   "name": "콩모텔",
+   "category": "장소",
+   "disambig": "강남동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/c6bfbbc9-2e77-4c91-af6a-63ed563174be"
+  },
+  {
+   "name": "타이니닷",
+   "category": "장소",
+   "disambig": "주안동의 카페",
+   "url": "https://thealibrary.org/p/2e15d42e-5592-40b6-bd6b-3e689fe8a1e8"
+  },
+  {
+   "name": "테마모텔",
+   "category": "장소",
+   "disambig": "근화동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/d7a9e571-e25a-4b26-93ea-679e34204210"
+  },
+  {
+   "name": "토마토호텔",
+   "category": "장소",
+   "disambig": "주안동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/73ed6545-8da3-46b5-895b-b40e01b54c03"
+  },
+  {
+   "name": "토지금고마을박물관",
+   "category": "장소",
+   "disambig": "용현동의 관광지",
+   "url": "https://thealibrary.org/p/f5c88363-1ee4-4ae3-ae91-b0d480663f05"
+  },
+  {
+   "name": "통일공원",
+   "category": "장소",
+   "disambig": "파주읍의 관광지",
+   "url": "https://thealibrary.org/p/ed3f2885-da95-4882-8c6c-714ed611d653"
+  },
+  {
+   "name": "포내 어촌체험마을",
+   "category": "장소",
+   "disambig": "무의동의 관광지",
+   "url": "https://thealibrary.org/p/92dafb27-fe7d-400f-9352-f2c7e3a5db9f"
+  },
+  {
+   "name": "포유모텔",
+   "category": "장소",
+   "disambig": "항동7가의 숙박·호텔",
+   "url": "https://thealibrary.org/p/67bed4f4-60a1-4385-9ce8-34f00228a243"
+  },
+  {
+   "name": "폴개협동조합 드림캠프",
+   "category": "장소",
+   "disambig": "남원읍의 관광지",
+   "url": "https://thealibrary.org/p/109c30f4-54bd-443f-a096-66dd96822abd"
+  },
+  {
+   "name": "폴개협동조합 블루베리농장",
+   "category": "장소",
+   "disambig": "남원읍의 관광지",
+   "url": "https://thealibrary.org/p/7ce08dbb-49ed-4386-a8da-cd6e0ba46d45"
+  },
+  {
+   "name": "폴럭스호텔",
+   "category": "장소",
+   "disambig": "상대동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/f4362dfb-fe1b-4fe7-b4ff-6c42b02ff2bb"
+  },
+  {
+   "name": "폴로 호텔",
+   "category": "장소",
+   "disambig": "논현동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/2299aeb7-f9ae-492b-9e59-ccb2501fca34"
+  },
+  {
+   "name": "폴프랭크카페 영종점",
+   "category": "장소",
+   "disambig": "중산동의 카페",
+   "url": "https://thealibrary.org/p/2651e1fa-e443-42ae-b9d8-eebcebd93cef"
+  },
+  {
+   "name": "프레시아 관광호텔",
+   "category": "장소",
+   "disambig": "길상면의 숙박·호텔",
+   "url": "https://thealibrary.org/p/9e592769-7710-4e61-8219-ae4fcceb7cbe"
+  },
+  {
+   "name": "피렌체모텔",
+   "category": "장소",
+   "disambig": "충무공동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/4509cb09-ec96-438d-9039-7e1f7c3ef806"
+  },
+  {
+   "name": "한림성당",
+   "category": "장소",
+   "disambig": "한림읍의 관광지",
+   "url": "https://thealibrary.org/p/33209598-b618-4778-89e6-b3122c9e41ae"
+  },
+  {
+   "name": "함덕골목 본점",
+   "category": "장소",
+   "disambig": "조천읍의 음식점",
+   "url": "https://thealibrary.org/p/aa1fc0d3-a4b0-412f-985e-c81e73aadeed"
+  },
+  {
+   "name": "해거름마을공원",
+   "category": "장소",
+   "disambig": "한경면의 관광지",
+   "url": "https://thealibrary.org/p/74797e87-1acc-4f04-8620-8dcaece51e63"
+  },
+  {
+   "name": "해민이네 양곱창 서귀포본점",
+   "category": "장소",
+   "disambig": "서호동의 음식점",
+   "url": "https://thealibrary.org/p/10a292fc-f8ce-4352-ba72-63a99a1fc53b"
+  },
+  {
+   "name": "해송횟집",
+   "category": "장소",
+   "disambig": "대포동의 음식점",
+   "url": "https://thealibrary.org/p/e6cb52d0-713e-4fcd-a439-9cca5bf89f7b"
+  },
+  {
+   "name": "현아네밥집",
+   "category": "장소",
+   "disambig": "성산읍의 음식점",
+   "url": "https://thealibrary.org/p/a63d5597-faa4-49a1-b193-72b8fd1b2002"
+  },
+  {
+   "name": "호룡곡산산림욕장",
+   "category": "장소",
+   "disambig": "무의동의 관광지",
+   "url": "https://thealibrary.org/p/123fb652-7c78-4d4f-a5d4-cf1592723050"
+  },
+  {
+   "name": "호텔 나무",
+   "category": "장소",
+   "disambig": "주안동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/f959ad19-77ac-4540-897d-5ba084733daf"
+  },
+  {
+   "name": "호텔 더브이",
+   "category": "장소",
+   "disambig": "장대동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/df93b849-ca4b-40d7-a202-785cbb50f7ef"
+  },
+  {
+   "name": "호텔 디자이너스 인천",
+   "category": "장소",
+   "disambig": "구월동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/66277182-608f-42ea-b9c1-a81635ef99e1"
+  },
+  {
+   "name": "호텔 소울하다 인천점",
+   "category": "장소",
+   "disambig": "계산동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/5a668a87-6ff6-4e98-83f8-916836679734"
+  },
+  {
+   "name": "호텔 시카고",
+   "category": "장소",
+   "disambig": "장대동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/0a277b2a-cf9d-4fa6-bc2b-705af554389a"
+  },
+  {
+   "name": "호텔 일루와",
+   "category": "장소",
+   "disambig": "항동7가의 숙박·호텔",
+   "url": "https://thealibrary.org/p/8600992d-bb20-4a32-a69a-960b64a64d41"
+  },
+  {
+   "name": "호텔 프라하",
+   "category": "장소",
+   "disambig": "용현동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/e3603af9-0955-4119-8a91-15df603673e2"
+  },
+  {
+   "name": "호텔 하루",
+   "category": "장소",
+   "disambig": "연동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/91772e08-5f0f-44d3-ab80-4ef3bee8556d"
+  },
+  {
+   "name": "호텔 휴 인천에어포트",
+   "category": "장소",
+   "disambig": "운서동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/370e2f66-45ea-4fd6-8178-bbc56dcb13a4"
+  },
+  {
+   "name": "호텔ORA",
+   "category": "장소",
+   "disambig": "남북동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/40d34adf-4292-4777-8e1f-0079d2392bab"
+  },
+  {
+   "name": "호텔더원",
+   "category": "장소",
+   "disambig": "심곡동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/df248ba8-1c56-4f4b-9f31-443ea75d8e10"
+  },
+  {
+   "name": "호텔두루와 본관",
+   "category": "장소",
+   "disambig": "부평동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/39cb41b9-aea7-465f-9354-a958b0fcc493"
+  },
+  {
+   "name": "호텔라반다",
+   "category": "장소",
+   "disambig": "주안동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/5bcaa219-661b-4749-ad51-b01b3a0da84e"
+  },
+  {
+   "name": "호텔버스",
+   "category": "장소",
+   "disambig": "간석동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/3e22e009-bb1f-492f-bc11-100fa3812cdf"
+  },
+  {
+   "name": "호텔보보",
+   "category": "장소",
+   "disambig": "상평동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/0c98722e-a328-47f4-8e68-08ee4f5ad96d"
+  },
+  {
+   "name": "호텔빈",
+   "category": "장소",
+   "disambig": "용현동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/426a5228-c8aa-4450-abeb-4d972744c346"
+  },
+  {
+   "name": "호텔써클",
+   "category": "장소",
+   "disambig": "용현동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/e81a3861-e9dd-4e75-ba31-996de54b5beb"
+  },
+  {
+   "name": "호텔썸",
+   "category": "장소",
+   "disambig": "주안동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/67b8d5cc-515a-4a5a-9cd2-935b89764d33"
+  },
+  {
+   "name": "호텔야자 동인천역점",
+   "category": "장소",
+   "disambig": "인현동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/0e295de5-54d6-4126-abf0-b4d25e318ec2"
+  },
+  {
+   "name": "호텔코자자",
+   "category": "장소",
+   "disambig": "석남동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/3b902481-d0b8-4519-8887-92ebe184272c"
+  },
+  {
+   "name": "홍대구루메 인천논현점",
+   "category": "장소",
+   "disambig": "논현동의 음식점",
+   "url": "https://thealibrary.org/p/20d6f409-5b97-497c-b747-0ee9ac2ed4ed"
+  },
+  {
+   "name": "홍열이네 연동노형점",
+   "category": "장소",
+   "disambig": "노형동의 음식점",
+   "url": "https://thealibrary.org/p/d5126113-68c3-49c7-9462-0e765ae6b1f6"
+  },
+  {
+   "name": "화이트모텔",
+   "category": "장소",
+   "disambig": "북성동2가의 숙박·호텔",
+   "url": "https://thealibrary.org/p/73fcb502-a121-4c10-ab37-4940b6ed4574"
+  },
+  {
+   "name": "황금장어 황금한우 제주본점",
+   "category": "장소",
+   "disambig": "노형동의 음식점",
+   "url": "https://thealibrary.org/p/44557a0c-278a-43db-b53c-3ca6fc12b796"
+  },
+  {
+   "name": "황제궁",
+   "category": "장소",
+   "disambig": "조천읍의 음식점",
+   "url": "https://thealibrary.org/p/7c79a8b7-e1c8-4ad5-b24a-c342ea0ae67a"
+  },
+  {
+   "name": "훈장골 영종도점",
+   "category": "장소",
+   "disambig": "운서동의 음식점",
+   "url": "https://thealibrary.org/p/ce73039b-a174-49c0-a64b-87012c9cd26a"
+  },
+  {
+   "name": "휴모텔",
+   "category": "장소",
+   "disambig": "상평동의 숙박·호텔",
+   "url": "https://thealibrary.org/p/309cccd8-6184-4bc9-b41c-12752831f622"
+  },
+  {
+   "name": "휴모텔",
+   "category": "장소",
+   "disambig": "강화읍의 숙박·호텔",
+   "url": "https://thealibrary.org/p/265ea46b-2ef3-4fcd-81a7-83793aba3f5a"
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-28T00:30:25+00:00"
+ "exported_at": "2026-12-28T01:17:43+00:00"
 }
