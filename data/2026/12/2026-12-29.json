@@ -5,7 +5,7 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 361,
+  "updates": 363,
   "new_planets": 279,
   "bulk_added": 0
  },
@@ -3258,6 +3258,24 @@
     "生田竜聖"
    ],
    "url": "https://thealibrary.org/p/78e359c1-cf92-4910-bc3d-f30aec230c68"
+  },
+  {
+   "title": "설현 아버지, 뒤에서 들이받은 운전자를 보상 요구 없이 보냈다는 글 화제",
+   "type": "뉴스",
+   "date": "2026-12-26",
+   "about": [
+    "김설현"
+   ],
+   "url": "https://thealibrary.org/p/eb2d90aa-c5f2-4d02-b30b-e4190f43b849"
+  },
+  {
+   "title": "조선대 학생총회, 정족수 못 채워 소집 11시간여 만에 무산",
+   "type": "뉴스",
+   "date": "2026-12-29",
+   "about": [
+    "조선대학교"
+   ],
+   "url": "https://thealibrary.org/p/9b3c6df6-a138-4b02-aeb9-080bf6df3eda"
   }
  ],
  "new_planets": [
@@ -4937,5 +4955,5 @@
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-28T23:52:43+00:00"
+ "exported_at": "2026-12-29T00:49:11+00:00"
 }
