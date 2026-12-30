@@ -5,7 +5,7 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 450,
+  "updates": 459,
   "new_planets": 236,
   "bulk_added": 0
  },
@@ -4059,6 +4059,87 @@
     "大手前公園"
    ],
    "url": "https://thealibrary.org/p/d8c65010-531f-4204-bffc-0e7da94f9ffc"
+  },
+  {
+   "title": "T1 × OHTNYC 협업 컬렉션 「STARBOUND」 팝업, 더현대 서울에서 개최",
+   "type": "행사",
+   "date": "2026-12-31",
+   "about": [
+    "T1"
+   ],
+   "url": "https://thealibrary.org/p/5fd0f6e2-f9aa-4909-a168-3f98a5b36985"
+  },
+  {
+   "title": "「카드캡터 체리: 클리어 카드」 콜라보 카페, 홍대 CAFE Re:SPONG에서 개최",
+   "type": "행사",
+   "date": "2027-01-07",
+   "about": [
+    "カードキャプターさくら"
+   ],
+   "url": "https://thealibrary.org/p/8854963b-9d35-4b0e-b720-3e8fd1ddadef"
+  },
+  {
+   "title": "「포켓몬 포코피아」 팝업, 현대백화점 판교점에서 개최",
+   "type": "행사",
+   "date": "2027-01-02",
+   "about": [
+    "Pokémon"
+   ],
+   "url": "https://thealibrary.org/p/f969fca4-fd71-4790-9819-9209802dab8a"
+  },
+  {
+   "title": "모형 자동차 「MINI GT」 팝업, 더현대 서울에서 개최",
+   "type": "행사",
+   "date": "2027-01-02",
+   "about": [
+    "더현대 서울"
+   ],
+   "url": "https://thealibrary.org/p/3f7f34d2-d405-42b7-afb7-2a586a50f919"
+  },
+  {
+   "title": "박병은, 2027년 3월 비연예인 연인과 결혼",
+   "type": "결혼",
+   "date": "2026-12-30",
+   "about": [
+    "박병은"
+   ],
+   "url": "https://thealibrary.org/p/8e0c61ae-8bcd-45c4-aac3-b07b9311fe41"
+  },
+  {
+   "title": "방탄소년단, 자카르타 3회차로 2026년 「ARIRANG」 투어 마무리",
+   "type": "콘서트",
+   "date": "2026-12-29",
+   "about": [
+    "방탄소년단"
+   ],
+   "url": "https://thealibrary.org/p/409c9189-9cd7-4f51-bdcc-cbd03114cfbe"
+  },
+  {
+   "title": "블루 아카이브 샬레 스토어 「더 메모리얼」 팝업, AK플라자 홍대에서 개최",
+   "type": "행사",
+   "date": "2027-01-02",
+   "about": [
+    "블루 아카이브"
+   ],
+   "url": "https://thealibrary.org/p/34417d7c-4ff5-474b-8ce0-7bc70b65dac7"
+  },
+  {
+   "title": "안경만두 × 꺅두기 「만두기 24시 사우나」 팝업, 아이파크몰 용산점에서 개최",
+   "type": "행사",
+   "date": "2026-12-30",
+   "about": [
+    "용산구"
+   ],
+   "url": "https://thealibrary.org/p/b858c00b-7935-4b82-9ef5-b3ffc4d99548"
+  },
+  {
+   "title": "지니스램프 × BTS 진 「I AM YOUR JINI」 팝업, 한남동 지니 빌딩에서 개최",
+   "type": "행사",
+   "date": "2026-12-30",
+   "about": [
+    "진"
+   ],
+   "url": "https://thealibrary.org/p/3e3097ee-3dd1-4417-aebf-5a67d396bd16"
   }
  ],
  "new_planets": [
@@ -5480,5 +5561,5 @@
   }
  ],
  "bulk_added": [],
- "exported_at": "2026-12-29T23:45:46+00:00"
+ "exported_at": "2026-12-30T00:15:55+00:00"
 }
