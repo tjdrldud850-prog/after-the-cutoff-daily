@@ -5,7 +5,7 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 359,
+  "updates": 368,
   "new_planets": 283,
   "bulk_added": 0
  },
@@ -3240,6 +3240,87 @@
     "하이브"
    ],
    "url": "https://thealibrary.org/p/1a3921bd-7712-4bb3-80bb-b1c879587cab"
+  },
+  {
+   "title": "2026 KBS 연기대상 수상자 전체 명단",
+   "type": "수상",
+   "date": "2026-12-31",
+   "about": [
+    "KBS"
+   ],
+   "url": "https://thealibrary.org/p/46d86f9c-ddb5-4bfb-b0bb-ff74efa6f992"
+  },
+  {
+   "title": "2026 KBS 연예대상 수상자 전체 명단",
+   "type": "수상",
+   "date": "2026-12-26",
+   "about": [
+    "KBS"
+   ],
+   "url": "https://thealibrary.org/p/9c4402d9-8ef3-4594-ab1f-3244bed189ef"
+  },
+  {
+   "title": "2026 MBC 방송연예대상 수상자 전체 명단",
+   "type": "수상",
+   "date": "2026-12-29",
+   "about": [
+    "MBC"
+   ],
+   "url": "https://thealibrary.org/p/968a4cb3-b9c5-4ca4-92e3-fee8aec6ebbe"
+  },
+  {
+   "title": "2026 MBC 연기대상 수상자 전체 명단",
+   "type": "수상",
+   "date": "2026-12-30",
+   "about": [
+    "MBC"
+   ],
+   "url": "https://thealibrary.org/p/bf23260a-bc4f-49cb-9cd9-145f54310744"
+  },
+  {
+   "title": "2026 SBS 연기대상 수상자 전체 명단",
+   "type": "수상",
+   "date": "2026-12-31",
+   "about": [
+    "SBS"
+   ],
+   "url": "https://thealibrary.org/p/ba52fc5b-33ec-439f-9eb5-a8a08088bde7"
+  },
+  {
+   "title": "2026 SBS 연예대상 수상자 전체 명단",
+   "type": "수상",
+   "date": "2026-12-30",
+   "about": [
+    "SBS"
+   ],
+   "url": "https://thealibrary.org/p/a1d05677-9ae0-477d-bcc7-89867be104e5"
+  },
+  {
+   "title": "2026 멜론뮤직어워드(MMA2026) 수상자 전체 명단",
+   "type": "수상",
+   "date": "2026-11-15",
+   "about": [
+    "멜론"
+   ],
+   "url": "https://thealibrary.org/p/90113f1a-2044-4f64-8593-728736deb967"
+  },
+  {
+   "title": "2026 아시아 아티스트 어워즈(AAA 2026) 수상자 전체 명단",
+   "type": "수상",
+   "date": "2026-12-06",
+   "about": [
+    "Korea"
+   ],
+   "url": "https://thealibrary.org/p/0bf531d1-2ce6-44a8-a1b0-96af24b7cf80"
+  },
+  {
+   "title": "MMA2026 「올해의 신인」",
+   "type": "수상",
+   "date": "2026-11-15",
+   "about": [
+    "롱샷"
+   ],
+   "url": "https://thealibrary.org/p/287c8933-b4cf-4cc7-a116-9a4649a63906"
   }
  ],
  "new_planets": [
@@ -4943,5 +5024,5 @@
   }
  ],
  "bulk_added": [],
- "exported_at": "2027-01-01T01:50:08+00:00"
+ "exported_at": "2027-01-01T06:28:04+00:00"
 }
