@@ -5,8 +5,8 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 354,
-  "new_planets": 281,
+  "updates": 359,
+  "new_planets": 283,
   "bulk_added": 0
  },
  "updates": [
@@ -3195,6 +3195,51 @@
     "ヒグチアイ"
    ],
    "url": "https://thealibrary.org/p/c83ef2c1-9785-4bdc-84ed-8609d1aae70c"
+  },
+  {
+   "title": "「2026 MBC 가요대제전 : 샤라웃」 방송, 2027년 첫 무대는 ATEEZ",
+   "type": "방송출연",
+   "date": "2026-12-31",
+   "about": [
+    "MBC"
+   ],
+   "url": "https://thealibrary.org/p/b34caed3-7deb-4369-b1b1-4dfeeb35ace1"
+  },
+  {
+   "title": "꾸로셰 「코지 홈 에디션」 팝업, 이구홈 성수에서 개최",
+   "type": "행사",
+   "date": "2027-01-11",
+   "about": [
+    "사쿠라"
+   ],
+   "url": "https://thealibrary.org/p/c6bba908-ec84-4e16-84ed-c27c84dc7bcb"
+  },
+  {
+   "title": "레인컴퍼니, 비 미얀마 공연은 정치 세력과 무관한 민간 문화 행사였다고 입장 발표",
+   "type": "경과",
+   "date": "2027-01-01",
+   "about": [
+    "비"
+   ],
+   "url": "https://thealibrary.org/p/6959885a-7d23-400d-bf65-61d66bf296b2"
+  },
+  {
+   "title": "비, 양곤 새해맞이 공연 무대에서 여섯 곡 공연",
+   "type": "경과",
+   "date": "2026-12-31",
+   "about": [
+    "비"
+   ],
+   "url": "https://thealibrary.org/p/eb72fdd2-8f0e-409a-86e5-f949c5030cae"
+  },
+  {
+   "title": "하이브 뮤직그룹 공식 캐릭터 팝업, 용산 사옥에서 개최",
+   "type": "행사",
+   "date": "2027-01-08",
+   "about": [
+    "하이브"
+   ],
+   "url": "https://thealibrary.org/p/1a3921bd-7712-4bb3-80bb-b1c879587cab"
   }
  ],
  "new_planets": [
@@ -4883,8 +4928,20 @@
    "category": "인물",
    "disambig": "대한민국의 방송인(1975년생), 전 농구 국가대표 · 창원 LG 감독",
    "url": "https://thealibrary.org/p/d471e906-16c5-4d23-9029-53e6b15ea7ac"
+  },
+  {
+   "name": "우찬",
+   "category": "인물",
+   "disambig": "대한민국의 가수 · 래퍼(2005년생), 올데이 프로젝트 멤버",
+   "url": "https://thealibrary.org/p/5d39c1c4-c367-4fa1-bfe4-74b4868d0b7b"
+  },
+  {
+   "name": "타잔",
+   "category": "인물",
+   "disambig": "대한민국의 래퍼 · 모델 · 댄서(2002년생), 올데이 프로젝트 멤버",
+   "url": "https://thealibrary.org/p/b8373307-8823-44d0-8401-6f9b20da511c"
   }
  ],
  "bulk_added": [],
- "exported_at": "2027-01-01T01:08:09+00:00"
+ "exported_at": "2027-01-01T01:50:08+00:00"
 }
