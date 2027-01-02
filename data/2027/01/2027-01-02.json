@@ -5,8 +5,8 @@
  "note": "Titles only. Full records — who · when · where · what · why · how · sources — are at each url on Thea.",
  "license": "CC BY 4.0 · Thea (https://thealibrary.org)",
  "counts": {
-  "updates": 220,
-  "new_planets": 190,
+  "updates": 233,
+  "new_planets": 198,
   "bulk_added": 0
  },
  "updates": [
@@ -1989,6 +1989,123 @@
     "Korea"
    ],
    "url": "https://thealibrary.org/p/2c524d2c-1909-4526-ba38-3eb79b33ef27"
+  },
+  {
+   "title": "IVE 리즈, 고향 제주 기름 유출 복구에 성금 기부",
+   "type": "뉴스",
+   "date": "2027-01-01",
+   "about": [
+    "리즈"
+   ],
+   "url": "https://thealibrary.org/p/7d2981b0-9d1f-4dab-9294-2383e83696fb"
+  },
+  {
+   "title": "LNGSHOT × 무신사 팝업 「K-Winter Break」, 무신사 메가스토어 성수에서 운영",
+   "type": "행사",
+   "date": "2026-12-12",
+   "about": [
+    "롱샷"
+   ],
+   "url": "https://thealibrary.org/p/927841fe-57e5-43ab-a9e8-3f0fc7fa21ac"
+  },
+  {
+   "title": "OVUS 프리 데뷔 팝업, 홈즈레드 명동에서 운영",
+   "type": "행사",
+   "date": "2026-12-20",
+   "about": [
+    "OVUS"
+   ],
+   "url": "https://thealibrary.org/p/9116fe07-ac8b-4314-ad43-3ece1002a458"
+  },
+  {
+   "title": "OVUS, 1월 11일 10곡을 실은 정규 1집으로 정식 데뷔",
+   "type": "앨범",
+   "date": "2027-01-11",
+   "about": [
+    "OVUS"
+   ],
+   "url": "https://thealibrary.org/p/dac7cc15-49e8-4903-951f-a5f289b4b683"
+  },
+  {
+   "title": "aespa 윈터, 생일에 군인 · 환자 위해 2억 원 기부",
+   "type": "뉴스",
+   "date": "2027-01-01",
+   "about": [
+    "윈터"
+   ],
+   "url": "https://thealibrary.org/p/6e00dbd9-8fef-4c6b-9817-d74fc32c4749"
+  },
+  {
+   "title": "「에일리언 스테이지」 전시 「표면과 이면」, AK플라자 홍대에서 개최",
+   "type": "전시",
+   "date": "2026-12-18",
+   "about": [
+    "에일리언 스테이지"
+   ],
+   "url": "https://thealibrary.org/p/0c0a1c8c-60c9-4289-955b-e899e44936cf"
+  },
+  {
+   "title": "김우빈, 새해 첫날 서울아산병원에 1억 원 기부",
+   "type": "뉴스",
+   "date": "2027-01-01",
+   "about": [
+    "김우빈"
+   ],
+   "url": "https://thealibrary.org/p/5bf98bb9-3b7e-4d4b-8769-49861d6295fc"
+  },
+  {
+   "title": "김장훈, 제주 구좌읍 해안 기름 제거 봉사 나서",
+   "type": "뉴스",
+   "date": "2027-01-01",
+   "about": [
+    "김장훈"
+   ],
+   "url": "https://thealibrary.org/p/1536c6c4-3540-4d1d-b86d-a9304e411a8d"
+  },
+  {
+   "title": "딘딘, 1월 15일 새 미니앨범 발매 예고",
+   "type": "앨범",
+   "date": "2027-01-15",
+   "about": [
+    "딘딘"
+   ],
+   "url": "https://thealibrary.org/p/d50f21a8-83b2-47e5-9406-214056b4422c"
+  },
+  {
+   "title": "딘딘, 위기 가정 지원에 3000만 원 기부",
+   "type": "뉴스",
+   "date": "2026-12-31",
+   "about": [
+    "딘딘"
+   ],
+   "url": "https://thealibrary.org/p/af62e170-a8b8-47ed-a758-7f9aa2d4abe5"
+  },
+  {
+   "title": "마마무, 서울 앙코르 콘서트로 월드투어 「4WARD」 마무리",
+   "type": "콘서트",
+   "date": "2027-01-02",
+   "about": [
+    "마마무"
+   ],
+   "url": "https://thealibrary.org/p/bd73bcfd-2443-48aa-a9dc-8c20d1309f4c"
+  },
+  {
+   "title": "아이유, 연말 맞아 6개 단체에 3억 원 기부",
+   "type": "뉴스",
+   "date": "2026-12-31",
+   "about": [
+    "아이유"
+   ],
+   "url": "https://thealibrary.org/p/0d6b826e-a1c5-452d-b00b-ce0c4be1d0ab"
+  },
+  {
+   "title": "청월당 신년 운세 팝업 「달빛서원」, 성수 노바포탈에서 나흘간 운영",
+   "type": "행사",
+   "date": "2026-12-31",
+   "about": [
+    "성동구"
+   ],
+   "url": "https://thealibrary.org/p/65b9bd30-bf86-44d9-a828-3dab5f488309"
   }
  ],
  "new_planets": [
@@ -3131,8 +3248,56 @@
    "category": "인물",
    "disambig": "대한민국의 뮤지컬 배우(1994년생) — 배우 겸 모델 홍준기(1992년생)와 다른 사람",
    "url": "https://thealibrary.org/p/6ce51a13-b874-4857-9a78-932d63893ed4"
+  },
+  {
+   "name": "OVUS",
+   "category": "단체",
+   "disambig": "케이디 · 해성 · 린 · 전서의 한국 4인조 보이그룹(2027년 1월 데뷔)",
+   "url": "https://thealibrary.org/p/b012a196-2575-4c53-8819-a04e7848877c"
+  },
+  {
+   "name": "린",
+   "category": "인물",
+   "disambig": "4인조 보이그룹 OVUS 멤버 — 발라드 가수 린 · tripleS 린 · NouerA 린과 다른 사람",
+   "url": "https://thealibrary.org/p/f6065535-6cf9-4d83-9229-a49dc543b407"
+  },
+  {
+   "name": "비비노스",
+   "category": "인물",
+   "disambig": "웹 애니메이션 「에일리언 스테이지」를 만든 한국 애니메이터 · 유튜버",
+   "url": "https://thealibrary.org/p/fbdc2e7e-a15f-4680-af30-65bd603a5d64"
+  },
+  {
+   "name": "에일리언 스테이지",
+   "category": "작품",
+   "disambig": "비비노스가 2022년부터 유튜브에 공개한 한국 웹 애니메이션 시리즈",
+   "url": "https://thealibrary.org/p/d98fdb33-c4a3-4648-a160-a781c22a37ea"
+  },
+  {
+   "name": "오브뮤직엔터테인먼트",
+   "category": "단체",
+   "disambig": "음악 프로듀서 씨엘로가 이끄는 한국 연예 기획사, 보이그룹 OVUS 소속",
+   "url": "https://thealibrary.org/p/f98dd35e-a56e-4c20-8fb8-e3ea22406adf"
+  },
+  {
+   "name": "전서",
+   "category": "인물",
+   "disambig": "4인조 보이그룹 OVUS 멤버",
+   "url": "https://thealibrary.org/p/9de0a71b-8317-46bc-9b40-1cb4491975c6"
+  },
+  {
+   "name": "케이디",
+   "category": "인물",
+   "disambig": "4인조 보이그룹 OVUS 멤버",
+   "url": "https://thealibrary.org/p/5bfa9fb6-6a36-4596-bd20-b425bcd0b23f"
+  },
+  {
+   "name": "해성",
+   "category": "인물",
+   "disambig": "4인조 보이그룹 OVUS 멤버",
+   "url": "https://thealibrary.org/p/3db2d9ff-801c-43c8-bf47-d984e3baf570"
   }
  ],
  "bulk_added": [],
- "exported_at": "2027-01-02T00:28:16+00:00"
+ "exported_at": "2027-01-02T01:38:13+00:00"
 }
